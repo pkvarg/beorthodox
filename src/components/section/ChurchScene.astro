@@ -23,7 +23,7 @@ const scenes = [
   },
   {
     heading: "Anna next door. Tom at work. Maria on Thursdays.",
-    text: "People you pray with. That is your church.",
+    text: 'People you pray with. That is your church. The people with whom you have <strong class="church-scene_accent">the reality of the church</strong>, the reality of the body of Christ.',
   },
   {
     heading: "One Body, joined to the Head.",
@@ -54,7 +54,10 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
         {scenes.map((scene, index) => (
           <div class="church-scene_panel" data-panel={index}>
             <h2 class="church-scene_heading text-style-h3">{scene.heading}</h2>
-            <p class="church-scene_text text-style-large">{scene.text}</p>
+            <p
+              class="church-scene_text text-style-large"
+              set:html={scene.text}
+            />
           </div>
         ))}
         <div class="church-scene_panel" data-panel={scenes.length}>
@@ -112,7 +115,10 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
         {scenes.map((scene) => (
           <li>
             <p class="church-scene_heading text-style-h4">{scene.heading}</p>
-            <p class="church-scene_text text-style-large">{scene.text}</p>
+            <p
+              class="church-scene_text text-style-large"
+              set:html={scene.text}
+            />
           </li>
         ))}
       </ol>
@@ -1133,6 +1139,11 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
 
     .church-scene_heading {
       text-wrap: balance;
+    }
+
+    .church-scene_accent {
+      color: var(--brand-500);
+      font-weight: var(--primary-bold);
     }
 
     .church-scene_text {
