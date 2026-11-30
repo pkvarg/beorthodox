@@ -48,7 +48,7 @@ Whether salvation can be lost, and what the hard passages in Hebrews mean, is a 
 
 ## Why Orthodoxy attracts
 
-The Orthodox Church speaks of theosis: that we become “partakers of the divine nature” (2 Pet 1:4). Many Protestants who hear this for the first time feel they have found what their own church never told them, that salvation is more than a ticket to heaven.
+The Orthodox Church speaks of theosis: that we become “partakers of the divine nature” (2 Pet 1:4). Many Protestants who hear this for the first time feel they have found what their own church never told them, <span class="article-body_accent">that salvation is more than a ticket to heaven.</span>
 
 Here the two meet. Salvation really is union with God’s life, and transformation into Christ’s image.
 
