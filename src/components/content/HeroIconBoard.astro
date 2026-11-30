@@ -26,34 +26,50 @@ const {
 } = Astro.props;
 
 const verse = await slotContent(Astro.slots);
+const intro = await slotContent(Astro.slots, "intro");
 ---
 
 {render && title && (
   <div class:list={["hero-icon-board_wrap", className]} {...rest}>
-    <div class="hero-icon-board_field">
-      <h1 class="hero-icon-board_title text-style-display">{title}</h1>
-      <div class="hero-icon-board_entry">
-        <p class="hero-icon-board_pronunciation">{pronunciation}</p>
-        <p class="hero-icon-board_definition">{definition}</p>
-        {verse && (
-          <blockquote class="hero-icon-board_verse">
-            <p class="hero-icon-board_verse-text">
-              <Fragment set:html={verse} />
-            </p>
-            <cite class="hero-icon-board_reference">{reference}</cite>
-          </blockquote>
-        )}
+    <div class="hero-icon-board_frame">
+      <div class="hero-icon-board_field">
+        <h1 class="hero-icon-board_title text-style-display">{title}</h1>
+        <div class="hero-icon-board_entry">
+          <p class="hero-icon-board_pronunciation">{pronunciation}</p>
+          <p class="hero-icon-board_definition">{definition}</p>
+        </div>
       </div>
     </div>
+    {intro && (
+      <div class="hero-icon-board_intro">
+        <Fragment set:html={intro} />
+      </div>
+    )}
+    {verse && (
+      <blockquote class="hero-icon-board_verse">
+        <p class="hero-icon-board_verse-text">
+          <Fragment set:html={verse} />
+        </p>
+        <cite class="hero-icon-board_reference">{reference}</cite>
+      </blockquote>
+    )}
   </div>
 )}
 
 <style is:global>
   @layer components {
     .hero-icon-board_wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(2.5rem, 5vw, 4rem);
       width: 100%;
       max-width: 60rem;
       margin-inline: auto;
+    }
+
+    .hero-icon-board_frame {
+      width: 100%;
       padding: clamp(0.875rem, 2.6vw, 2.125rem);
       background-color: var(--gold-700);
       color: var(--ink-900);
@@ -112,12 +128,39 @@ const verse = await slotContent(Astro.slots);
       text-wrap: balance;
     }
 
+    .hero-icon-board_intro {
+      padding-block: clamp(1rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-5);
+      max-width: 48rem;
+      text-align: center;
+      color: var(--text);
+      & h2 {
+        font-size: var(--h2);
+        line-height: var(--h2-line-height);
+        text-wrap: balance;
+      }
+      & p {
+        font-size: clamp(1.25rem, 2vw, 1.625rem);
+        line-height: 1.5;
+        text-wrap: pretty;
+      }
+    }
+
+    .hero-icon-board_accent {
+      color: var(--brand-500);
+    }
+
     .hero-icon-board_verse {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: var(--space-4);
-      margin-top: clamp(1.25rem, 3vw, 2.25rem);
+      max-width: 46rem;
+      text-align: center;
+      color: var(--text);
     }
 
     .hero-icon-board_verse-text {
@@ -129,7 +172,7 @@ const verse = await slotContent(Astro.slots);
         font-size: 1.3em;
         font-style: normal;
         font-weight: var(--primary-bold);
-        color: var(--cinnabar-700);
+        color: var(--brand-500);
       }
     }
 
@@ -137,7 +180,8 @@ const verse = await slotContent(Astro.slots);
       font-size: clamp(1.125rem, 1.7vw, 1.5rem);
       font-style: normal;
       font-weight: var(--primary-bold);
-      color: var(--dark-900);
+      color: var(--brand-500);
+      letter-spacing: 0.04em;
     }
   }
 </style>
