@@ -57,6 +57,7 @@ export const LIBRARY: LibraryCategory[] = [
     slug: "the-way-forward",
     name: "The Way Forward",
     subcategories: [
+      "Growing up in Christ: marks, discipleship, backsliding and assurance",
       "Back to the pattern: one Church from house to house today",
     ],
   },
