@@ -12,20 +12,15 @@ const { render = true } = Astro.props;
 {render && (
   <footer class="footer_wrap">
     <div class="footer_inner">
-      <div class="footer_top">
-        <a class="footer_logo" href="/">
-          {SITE_NAME}
-        </a>
-      </div>
-      <div class="footer_bottom">
-        <p class="footer_copyright text-style-small">
-          &copy; <span id="year">{new Date().getFullYear()}</span>&#160;
-          {SITE_NAME}
-        </p>
-        <a class="footer_link footer_privacy text-style-small" href="/privacy">
-          Privacy
-        </a>
-      </div>
+      <a class="footer_logo" href="/">
+        {SITE_NAME}
+      </a>
+      <p class="footer_copyright text-style-small">
+        &copy; <span id="year">{new Date().getFullYear()}</span>
+      </p>
+      <a class="footer_link footer_privacy text-style-small" href="/privacy">
+        Privacy
+      </a>
     </div>
   </footer>
 )}
@@ -43,7 +38,7 @@ const { render = true } = Astro.props;
     .footer_wrap {
       display: flex;
       justify-content: center;
-      padding-block: var(--section-space-small);
+      padding-block: var(--space-6);
       padding-inline: var(--site-margin);
       background-color: var(--background);
       color: var(--text);
@@ -54,22 +49,18 @@ const { render = true } = Astro.props;
       width: 100%;
       max-width: var(--max-width-main);
       display: flex;
-      flex-direction: column;
-      gap: var(--space-6);
-    }
-
-    .footer_top {
-      display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: var(--space-4) var(--space-6);
+      gap: var(--space-4);
     }
 
     .footer_logo {
-      display: block;
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
       font-family: var(--secondary-family);
-      font-size: 1.25rem;
+      font-size: clamp(1.125rem, 2vw, 1.25rem);
+      white-space: nowrap;
       font-weight: var(--secondary-semibold);
       letter-spacing: 0.04em;
       color: var(--brand-500);
@@ -81,15 +72,6 @@ const { render = true } = Astro.props;
       }
     }
 
-    .footer_links {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: var(--space-4);
-      font-size: var(--text-small);
-      font-weight: var(--primary-medium);
-    }
-
     .footer_link {
       color: var(--text-2);
       text-decoration: none;
@@ -99,16 +81,6 @@ const { render = true } = Astro.props;
           color: var(--text);
         }
       }
-    }
-
-    .footer_bottom {
-      padding-top: var(--space-4);
-      border-top: var(--border-width) solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: var(--space-2) var(--space-6);
     }
 
     .footer_privacy {
