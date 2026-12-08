@@ -52,7 +52,7 @@ You do not need to wait for anyone.
 1. Spend time with the Lord yourself, in His word and in prayer, every day.
 2. Find one or two other believers near you: a neighbour, a colleague, a friend.
 3. Open your home, or go to theirs. Read the Bible together and pray.
-4. When you are ready, remember the Lord together around a loaf and a cup.
+4. As you meet, learn from the Scriptures to remember the Lord at His Table, as the first believers did: not as a private group, but as an expression of the one Body, in fellowship with other believers in your city and, where you can, with the help of more experienced brothers and sisters.
 5. Keep your door open to every believer, and your heart open wider still.
 
 That is how Anna, Tom and Maria became a church to one another. It is how the church in Jerusalem lived, from house to house. It can be how you live, starting this week.
