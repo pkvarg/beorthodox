@@ -60,14 +60,14 @@ The New Testament still has sacrifices, but all of them are living.
 
 “We have an altar, whereof they have no right to eat which serve the tabernacle” (Heb 13:10). This verse is often used to defend the altar in a church building. Read it in its place, and it says the opposite.
 
-- <strong class="article-body_accent">The altar is Christ and his cross.</strong> Under the law, the bodies of the sin offerings were not eaten. They were burned “without the camp”. “Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate” (Heb 13:11–12). Our altar is where he died, once, outside Jerusalem.
-- <strong class="article-body_accent">To eat from it is to live by him.</strong> The priests of the temple ate from their altar (1 Cor 9:13). We feed on Christ himself, the one who was offered. The verse just before warns against being taken up with “meats, which have not profited them that have been occupied therein” (Heb 13:9).
+- <strong class="article-body_accent">The altar is Christ and His cross.</strong> Under the law, the bodies of the sin offerings were not eaten. They were burned “without the camp”. “Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate” (Heb 13:11–12). Our altar is where He died, once, outside Jerusalem.
+- <strong class="article-body_accent">To eat from it is to live by Him.</strong> The priests of the temple ate from their altar (1 Cor 9:13). We feed on Christ Himself, the one who was offered. The verse just before warns against being taken up with “meats, which have not profited them that have been occupied therein” (Heb 13:9).
 - <strong class="article-body_accent">You cannot have both.</strong> Those who “serve the tabernacle”, who hold on to the old system of priests, sanctuary and ritual, “have no right to eat” from this altar. Christ is not added to the old religion. He replaces it.
-- <strong class="article-body_accent">So we go out to him.</strong> “Let us go forth therefore unto him without the camp, bearing his reproach. For here have we no continuing city, but we seek one to come” (Heb 13:13–14). The camp was the religious centre of the nation. Christ is found outside it.
+- <strong class="article-body_accent">So we go out to Him.</strong> “Let us go forth therefore unto him without the camp, bearing his reproach. For here have we no continuing city, but we seek one to come” (Heb 13:13–14). The camp was the religious centre of the nation. Christ is found outside it.
 
 The sacrifices that come straight after are not offered on a stone table. They are praise and doing good (Heb 13:15–16).
 
-<p class="article-body_highlight">Our altar is not inside a sanctuary. It is Christ, outside the camp, and we go out to him.</p>
+<p class="article-body_highlight">Our altar is not inside a sanctuary. It is Christ, outside the camp, and we go out to Him.</p>
 
 To go back to holy days and holy things is what Paul feared for the Galatians: “How turn ye again to the weak and beggarly elements … Ye observe days, and months, and times, and years” (Gal 4:9–10).
 
@@ -88,7 +88,7 @@ Those who love the liturgy have their reasons.
 - Worship in heaven looks liturgical, with elders, incense and songs before the throne (Rev 4–5).
 - In Acts 13:2 the prophets and teachers were “ministering to the Lord”, and the Greek word is the root of “liturgy”.
 
-But Revelation is a vision full of symbols, not a pattern for a church service. In Acts 13 a few brothers were praying and fasting, with no altar and no robes. And the incarnation means that God came to us in Christ, not that his grace is bound to objects.
+But Revelation is a vision full of symbols, not a pattern for a church service. In Acts 13 a few brothers were praying and fasting, with no altar and no robes. And the incarnation means that God came to us in Christ, not that His grace is bound to objects.
 
 ## Protestants too
 

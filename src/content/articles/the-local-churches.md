@@ -23,7 +23,7 @@ It would be dishonest to pass over what this movement has given to many, ourselv
 - <strong class="article-body_accent">The ground of locality.</strong> One church in one city, with no name but the city’s. It is the plainest reading of the New Testament (Acts 8:1; 13:1; Rev 1:11).
 - <strong class="article-body_accent">Christ as life.</strong> Not only a Saviour who forgives, but a person who lives in us as the life-giving Spirit (1 Cor 15:45; Col 3:4).
 - <strong class="article-body_accent">Every member functioning.</strong> Meetings where many pray, speak and sing, not only one (1 Cor 14:26).
-- <strong class="article-body_accent">Organic salvation.</strong> Being saved in his life, transformed and conformed to the image of the Son (Rom 5:10; 2 Cor 3:18; Rom 8:29).
+- <strong class="article-body_accent">Organic salvation.</strong> Being saved in His life, transformed and conformed to the image of the Son (Rom 5:10; 2 Cor 3:18; Rom 8:29).
 
 Christian scholars outside the movement have also judged it soundly Christian in its basic faith. In 2006 Fuller Theological Seminary published a statement saying so, and in 2009 the Christian Research Institute, which had once criticised the movement, devoted an issue of its journal to saying it had been wrong in that criticism. Under the title “We Were Wrong!”, its president Hank Hanegraaff wrote that on essential Christian doctrine they stand “shoulder-to-shoulder” with the local churches, while still differing on lesser matters such as aspects of eschatology.
 

@@ -55,9 +55,9 @@ At the first table the believers broke bread to remember the Lord and to show th
 
 Roman Catholic teaching today calls the Mass a true sacrifice: the one sacrifice of Calvary made present again on the altar by a priest. The bread and wine, it teaches, become the body and blood of Christ, a change it calls transubstantiation. The Orthodox also confess a real change, without defining how it happens.
 
-The Lord himself said of his words about eating his flesh: <span class="article-body_accent">“It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life” (John 6:63).</span>
+The Lord Himself said of His words about eating His flesh: <span class="article-body_accent">“It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life” (John 6:63).</span>
 
-And Hebrews is plain about his sacrifice. “This man, after he had offered <span class="article-body_accent">one sacrifice for sins for ever</span>, sat down on the right hand of God” (Heb 10:12). “Where remission of these is, there is <span class="article-body_accent">no more offering for sin</span>” (Heb 10:18).
+And Hebrews is plain about His sacrifice. “This man, after he had offered <span class="article-body_accent">one sacrifice for sins for ever</span>, sat down on the right hand of God” (Heb 10:12). “Where remission of these is, there is <span class="article-body_accent">no more offering for sin</span>” (Heb 10:18).
 
 <p class="article-body_highlight">Christ is not offered again. He sat down.</p>
 

@@ -22,7 +22,7 @@ Each city had one church: the church in Jerusalem, in Antioch, in Corinth (Acts 
 
 In the Old Testament only one family could serve as priests. In the New Testament every believer is one. “Ye are a chosen generation, a royal priesthood” (1 Pet 2:9). He “hath made us kings and priests unto God” (Rev 1:6).
 
-The Lord was clear that there would be no ranks among his people. “Be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren” (Matt 23:8). The rulers of the nations lord it over others, “but it shall not be so among you” (Matt 20:25–26).
+The Lord was clear that there would be no ranks among His people. “Be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren” (Matt 23:8). The rulers of the nations lord it over others, “but it shall not be so among you” (Matt 20:25–26).
 
 ## Elders among brothers
 
@@ -65,7 +65,7 @@ At the centre of their meetings was a simple meal. “Upon the first day of the 
 - <strong class="article-body_accent">Remembrance.</strong> “This do in remembrance of me” (1 Cor 11:24).
 - <strong class="article-body_accent">Fellowship.</strong> “The bread which we break, is it not the communion of the body of Christ?” (1 Cor 10:16).
 - <strong class="article-body_accent">The one Body.</strong> “For we being many are one bread, and one body” (1 Cor 10:17).
-- <strong class="article-body_accent">Until he comes.</strong> “Ye do shew the Lord’s death till he come” (1 Cor 11:26).
+- <strong class="article-body_accent">Until He comes.</strong> “Ye do shew the Lord’s death till he come” (1 Cor 11:26).
 
 No altar, no priestly class, no sacrifice repeated. Brothers and sisters around a table, remembering their Lord, and seeing in one loaf that they belong to one another.
 

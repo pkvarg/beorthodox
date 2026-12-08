@@ -34,7 +34,7 @@ People who make this move give reasons, and there is something true in each of t
 
 Every one of these reasons is about the church. These people are not leaving Christ. They are looking for the church they never found.
 
-That hunger is right. Christ loved the church and gave himself up for her (Eph 5:25–27), and God makes his wisdom known through the church (Eph 3:10).
+That hunger is right. Christ loved the church and gave Himself up for her (Eph 5:25–27), and God makes His wisdom known through the church (Eph 3:10).
 
 <p class="article-body_highlight">The Reformation recovered how a person is saved, but it left the question of what the church is largely untouched. Those who leave have noticed the gap.</p>
 

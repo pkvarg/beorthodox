@@ -53,7 +53,7 @@ So the question to ask about another believer is not which councils they accept.
 
 ## The marks of a Christian
 
-New life does not stay hidden. Where God has given his life, it shows.
+New life does not stay hidden. Where God has given His life, it shows.
 
 - <strong class="article-body_accent">Love for the brothers.</strong> “We know that we have passed from death unto life, because we love the brethren” (1 John 3:14).
 - <strong class="article-body_accent">Hunger for the word.</strong> “As newborn babes, desire the sincere milk of the word, that ye may grow thereby” (1 Pet 2:2).

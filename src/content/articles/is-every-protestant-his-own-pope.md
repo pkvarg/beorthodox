@@ -54,4 +54,4 @@ Nor does it end there. The decrees of councils and popes are also texts, and the
 
 <p class="article-body_highlight">The cure for every man being his own pope is not one pope for all. It is the Body under its Head.</p>
 
-Christ is the Head, the Scriptures are his word, and we learn to hear them together.
+Christ is the Head, the Scriptures are His word, and we learn to hear them together.

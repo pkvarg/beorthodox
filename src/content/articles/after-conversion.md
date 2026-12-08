@@ -30,7 +30,7 @@ If you have lived through any part of this, in any direction, we would be glad t
 
 The Lord spoke about this at a well. “Whosoever drinketh of this water shall thirst again: but whosoever drinketh of the water that I shall give him shall never thirst; but the water that I shall give him shall be in him a well of water springing up into everlasting life” (John 4:13–14).
 
-The woman at the well had tried many sources. Each satisfied for a while, then left her thirsty again. The Lord did not offer her a better well. He offered himself.
+The woman at the well had tried many sources. Each satisfied for a while, then left her thirsty again. The Lord did not offer her a better well. He offered Himself.
 
 God said through Jeremiah: “They have forsaken me the fountain of living waters, and hewed them out cisterns, broken cisterns, that can hold no water” (Jer 2:13).
 
@@ -53,6 +53,6 @@ What he found did not wear off in ten years. It grew.
 
 “As ye have therefore received Christ Jesus the Lord, so walk ye in him: rooted and built up in him, and stablished in the faith” (Col 2:6–7). “It is a good thing that the heart be established with grace” (Heb 13:9).
 
-The answer to the cycle is not finally finding the perfect church. It is a daily, personal life with the Lord: time in his word, prayer, and believers to walk with. That does not depend on candles or on a stage. It depends on Him.
+The answer to the cycle is not finally finding the perfect church. It is a daily, personal life with the Lord: time in His word, prayer, and believers to walk with. That does not depend on candles or on a stage. It depends on Him.
 
-<p class="article-body_highlight">Do not look for the next discovery. Look for him.</p>
+<p class="article-body_highlight">Do not look for the next discovery. Look for Him.</p>

@@ -46,7 +46,7 @@ If the Scriptures come from God, then no institution may teach against them. Pau
 
 This test cuts in every direction.
 
-- <strong class="article-body_accent">Titles.</strong> The Lord told his disciples to call no man on earth father or teacher in this way, “all ye are brethren” (Matt 23:8–10). That speaks to “Father”, and just as much to “Reverend” and “Pastor”.
+- <strong class="article-body_accent">Titles.</strong> The Lord told His disciples to call no man on earth father or teacher in this way, “all ye are brethren” (Matt 23:8–10). That speaks to “Father”, and just as much to “Reverend” and “Pastor”.
 - <strong class="article-body_accent">Priests.</strong> The New Testament never calls elders priests. It calls all believers a royal priesthood (1 Pet 2:9).
 - <strong class="article-body_accent">Mediators.</strong> There is one mediator between God and men, the man Christ Jesus (1 Tim 2:5).
 

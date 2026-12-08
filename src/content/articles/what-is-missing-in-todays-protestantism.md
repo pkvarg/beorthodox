@@ -38,7 +38,7 @@ A meeting where everyone takes part needs people who come with something. When P
 - <strong class="article-body_accent">The Lord’s Table moved to the edge.</strong> The first believers continued “in breaking of bread, and in prayers” (Acts 2:42). In many churches today the Table comes four times a year, squeezed in after a long service.
 - <strong class="article-body_accent">History went missing.</strong> Many Protestants know nothing between the book of Acts and Martin Luther. When someone tells them that the early church had bishops and liturgy, they have no answer, and the story sounds convincing.
 - <strong class="article-body_accent">Teaching stayed shallow.</strong> Believers remain on milk for years (Heb 5:12–14). Sermons aim to please. “They will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears” (2 Tim 4:3).
-- <strong class="article-body_accent">Salvation stopped at forgiveness.</strong> We preach how Christ died for us, and say little about how he lives in us. Paul says: “much more, being reconciled, we shall be saved by his life” (Rom 5:10). We looked at both sides in [What is it to be saved?](/library/the-biblical-foundation/what-is-it-to-be-saved)
+- <strong class="article-body_accent">Salvation stopped at forgiveness.</strong> We preach how Christ died for us, and say little about how He lives in us. Paul says: “much more, being reconciled, we shall be saved by his life” (Rom 5:10). We looked at both sides in [What is it to be saved?](/library/the-biblical-foundation/what-is-it-to-be-saved)
 
 <p class="article-body_highlight">A congregation that watches is not yet a body that functions.</p>
 
