@@ -6,9 +6,9 @@ subcategory: "The Local Churches (Watchman Nee, Witness Lee, “the Lord’s Rec
 order: 2
 ---
 
-Much of what this series says about the church was said, earlier and more fully, by Watchman Nee and Witness Lee. One church in each city. Christ as life. Every member functioning. Salvation as both judicial and organic. We have borrowed their words in several articles and credited them gladly.
+Much of what this series says about the church was said, earlier and more fully, by Watchman Nee and Witness Lee. One church in each city. Christ as life. Every member functioning. Salvation as both judicial and organic. Several articles in this series use their terms, and credit them.
 
-That is exactly why we must look at the movement that grew from their ministry with the same honesty we have used for Rome and Constantinople. The measure cannot change because the people are closer to us.
+That is exactly why we must look at the movement that grew from their ministry with the same honesty we have used for Rome and Constantinople. The measure cannot change from one group to another.
 
 ## Where it came from
 
@@ -18,7 +18,7 @@ His co-worker Witness Lee carried the work to Taiwan in 1949 and to the United S
 
 ## What is valuable
 
-It would be dishonest to pass over what this movement has given to many, ourselves included.
+It would be dishonest to pass over what this movement has given to many.
 
 - <strong class="article-body_accent">The ground of locality.</strong> One church in one city, with no name but the city’s. It is the plainest reading of the New Testament (Acts 8:1; 13:1; Rev 1:11).
 - <strong class="article-body_accent">Christ as life.</strong> Not only a Saviour who forgives, but a person who lives in us as the life-giving Spirit (1 Cor 15:45; Col 3:4).
@@ -71,11 +71,11 @@ Today anyone can publish. A post, a video or a comment can be read by thousands,
 - <strong class="article-body_accent">Go to the brother first.</strong> “If thy brother shall trespass against thee, go and tell him his fault between thee and him alone” (Matt 18:15). Not to the public first.
 - <strong class="article-body_accent">Speak to build up.</strong> “Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying” (Eph 4:29). “Let every man be swift to hear, slow to speak” (James 1:19).
 
-That applies to this website too. In this series we disagree, sometimes sharply, with Rome, with Constantinople, with Protestant practice and here with a movement that is dear to us. We have tried to state every side at its strongest and to judge teachings, not people. Where we have failed, we want to be corrected.
+That applies to this website too. In this series we disagree, sometimes sharply, with Rome, with Constantinople, with Protestant practice and here with the local churches. We have tried to state every side at its strongest and to judge teachings, not people. Where we have failed, we want to be corrected.
 
 <p class="article-body_highlight">As children of God, we must be careful. Truth is never an excuse for carelessness with our brothers.</p>
 
-<p class="article-body_highlight">Whom Christ has received, we receive. That rule does not change when the one we disagree with is a brother in our own fellowship.</p>
+<p class="article-body_highlight">Whom Christ has received, we receive. That rule does not change when the one we disagree with is a brother in the same fellowship.</p>
 
 ## The core question
 
@@ -85,8 +85,8 @@ Nee warned against exactly this. The ground of the church is the city, not a wor
 
 <p class="article-body_highlight">The ground of the church is the city and Christ the Head, not a ministry, however rich.</p>
 
-## A word to ourselves
+## The same measure for all
 
-None of this is written from a safe distance. Many of us owe more to this ministry than to any other. We still read it, and still credit it.
+None of this is written to dismiss the ministry of Nee and Lee. Much of it is rich, and this series has drawn on it openly.
 
-But the test that applies to Rome, to Constantinople and to every Protestant denomination applies to us too. The church is the believers in a city, joined to Christ the Head, receiving one another as Christ received them. Any movement, ours included, is only as healthy as it is willing to be measured by that.
+But the test that applies to Rome, to Constantinople and to every Protestant denomination applies here too. The church is the believers in a city, joined to Christ the Head, receiving one another as Christ received them. Any movement is only as healthy as it is willing to be measured by that.

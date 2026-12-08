@@ -26,7 +26,7 @@ But Paul says more. “If, when we were enemies, we were reconciled to God by th
 - <strong class="article-body_accent">Transformed.</strong> “Be ye transformed by the renewing of your mind” (Rom 12:2). Beholding the glory of the Lord, we “are changed into the same image from glory to glory” (2 Cor 3:18).
 - <strong class="article-body_accent">Made like the Son.</strong> God’s aim is that we be “conformed to the image of his Son” (Rom 8:29).
 
-Witness Lee called these two sides the judicial and the organic side of salvation, and we gladly borrow his words. The first is what Christ did for us. The second is what Christ, as the life-giving Spirit, does in us.
+Witness Lee called these two sides the judicial and the organic side of salvation, and his terms are useful here. The first is what Christ did for us. The second is what Christ, as the life-giving Spirit, does in us.
 
 ## Three tenses
 

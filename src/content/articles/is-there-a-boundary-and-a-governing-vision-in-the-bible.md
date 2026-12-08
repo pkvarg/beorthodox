@@ -35,7 +35,7 @@ Moses, the prophets and the psalms all spoke of Him (Luke 24:44). God, who spoke
 
 The Bible also tells us where everything is going. God has made known the mystery of His will: to head up all things in Christ (Eph 1:9–10). And He intends to show His manifold wisdom through the church, according to His eternal purpose (Eph 3:9–11).
 
-Paul sets this against “endless genealogies”, which produce questions rather than God’s own administration, <span class="article-body_accent">His economy</span>, which is in faith (1 Tim 1:4). The word economy is Paul’s own. The early Greek-speaking Christians made it their usual name for God’s plan in Christ, and the Orthodox Church has kept it to this day. In our time Witness Lee brought it back before many of us as the vision that governs the whole Bible, and we gladly credit him for that.
+Paul sets this against “endless genealogies”, which produce questions rather than God’s own administration, <span class="article-body_accent">His economy</span>, which is in faith (1 Tim 1:4). The word economy is Paul’s own. The early Greek-speaking Christians made it their usual name for God’s plan in Christ, and the Orthodox Church has kept it to this day. In our time Witness Lee brought it to the fore as the vision that governs the whole Bible, and he deserves credit for that.
 
 The whole Bible runs along this line. It opens with the tree of life in a garden (Gen 2:9) and closes with the tree of life in a city (Rev 22:2). It opens with man made in God’s image (Gen 1:26) and closes with a bride, a body and a city filled with His glory (Rev 21).
 
