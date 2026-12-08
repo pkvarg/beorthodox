@@ -35,6 +35,9 @@ const content = await slotContent(Astro.slots);
     <RichText variant="large">
       <Fragment set:html={content} />
     </RichText>
+    <p class="article-body_note text-style-small">
+      Scripture quotations are from the King James Version.
+    </p>
     <a class="article-body_back text-style-small" href={backHref} data-back>
       {backLabel}
     </a>
@@ -107,6 +110,10 @@ const content = await slotContent(Astro.slots);
 
     .article-body_accent {
       color: var(--brand-500);
+    }
+
+    .article-body_note {
+      color: var(--text-2);
     }
 
     .article-body_title {

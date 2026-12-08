@@ -106,7 +106,7 @@ Receiving is not pride. Refusing to receive, and trying to pay instead, is.
 
 None of this means salvation stops at being sure of heaven. The early Greek-speaking Christians had a word for where it is going: <em lang="el">theosis</em>. It is an amazing teaching, and much of the Protestant world has never heard it.
 
-Athanasius, in the fourth century, put it in one famous sentence: God became man so that man might become god. He did not mean that we become God in His Godhead, to be worshipped. He meant what Peter says: that we become “partakers of the divine nature” (2 Pet 1:4). Witness Lee said it carefully: man becomes God in life and in nature, but not in the Godhead.
+Athanasius, in the fourth century, put it in one famous sentence: “He was made man that we might be made God” (On the Incarnation 54). He did not mean that we become God in His Godhead, to be worshipped. He meant what Peter says: that we become “partakers of the divine nature” (2 Pet 1:4). Witness Lee said it carefully: man becomes God in life and in nature, but not in the Godhead.
 
 The Bible traces the whole road.
 
@@ -131,3 +131,8 @@ And God wants us to be sure of it. “These things have I written unto you that 
 <p class="article-body_highlight">You do not need to believe everything correctly to be saved. You need to believe in Him.</p>
 
 Everything else, all the growing, the learning and the practice of the church, comes after. Not to earn what we have been given, but because the life we have been given wants to grow.
+
+## Sources
+
+- [Athanasius, On the Incarnation](https://www.newadvent.org/fathers/2802.htm)
+- Early Christian writers are quoted from the public-domain translations edited by Philip Schaff (Ante-Nicene and Nicene Fathers), as published by New Advent.

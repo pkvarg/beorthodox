@@ -36,7 +36,7 @@ Israel is the clearest example. The Jews were entrusted with the oracles of God 
 
 “My sheep hear my voice” (John 10:27). A child recognizes its mother, and that does not make the child the mother.
 
-History says the same. The first list that matches our twenty-seven New Testament books is in a letter Athanasius wrote in 367. The synods of Hippo (393) and Carthage (397) were regional gatherings. For Roman Catholics the list was defined as dogma only at the Council of Trent in 1546. The Orthodox churches have never issued one binding list, and their Bibles do not all contain the same books.
+History says the same. The first list that matches our twenty-seven New Testament books is in a letter Athanasius wrote in 367. Local councils followed, at Rome (382), Hippo (393) and Carthage (397). For Roman Catholics the list was defined as binding dogma only at the Council of Trent in 1546. The Orthodox churches have no single binding list for the whole Bible, and their Old Testaments do not all contain the same books.
 
 So which Church gave us which Bible? The books were already being read, copied and obeyed across the churches for centuries <span class="article-body_accent">before anyone ruled on them.</span>
 
@@ -51,3 +51,7 @@ This test cuts in every direction.
 - <strong class="article-body_accent">Mediators.</strong> There is one mediator between God and men, the man Christ Jesus (1 Tim 2:5).
 
 We owe a great deal to the believers who copied, guarded and handed on these books, often at the cost of their lives. We honour them best by doing what they did: hearing the Scriptures as the voice of God, and letting them judge every one of us.
+
+## Sources
+
+- [Development of the New Testament canon](https://en.wikipedia.org/wiki/Development_of_the_New_Testament_canon) (Wikipedia)

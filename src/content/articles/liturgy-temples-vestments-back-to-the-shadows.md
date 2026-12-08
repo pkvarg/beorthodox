@@ -38,7 +38,7 @@ A Samaritan woman once asked the Lord where the right place of worship was: her 
 
 God has a temple now, but it is not made of stone. “Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?” (1 Cor 3:16). We are “lively stones … built up a spiritual house” (1 Pet 2:5).
 
-For three hundred years the church had no sacred buildings at all. It met in homes. A building can be a useful room. It is never the house of God.
+For most of its first three centuries the church met in homes. The earliest church building yet found, at Dura-Europos in Syria, from around 240, is simply a house adapted for meetings. A building can be a useful room. It is never the house of God.
 
 ## Priests and robes
 
@@ -97,3 +97,9 @@ This is not only an Orthodox or Catholic problem. Order is good: “Let all thin
 Stage lights, a worship band and a smoke machine can become a new altar just as easily as candles and incense. A building called “the church” is the same mistake in a different style.
 
 <p class="article-body_highlight">The question for any meeting is not how old or how beautiful it is. It is whether Christ, as the Spirit, is at the centre.</p>
+
+## Sources
+
+- [1 Clement](https://www.newadvent.org/fathers/1010.htm)
+- [Dura-Europos church](https://en.wikipedia.org/wiki/Dura-Europos_church) (Wikipedia)
+- [Vestment](https://en.wikipedia.org/wiki/Vestment) (Wikipedia)

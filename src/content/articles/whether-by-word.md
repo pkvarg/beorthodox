@@ -49,7 +49,7 @@ John says why the Gospels were written: “these are written, that ye might beli
 
 Not long after the apostles, oral tradition was put to the test.
 
-Around the year 155, Polycarp of Smyrna, who had known the apostle John, visited Anicetus, bishop of Rome. They disagreed about when to keep Easter. Polycarp followed the custom he had kept with John. Anicetus followed the custom of the elders before him in Rome. Each appealed to what had been handed down, and neither could convince the other. They parted in peace.
+In the middle of the second century, Polycarp of Smyrna, who had known the apostle John, visited Anicetus, bishop of Rome. They disagreed about when to keep Easter. Polycarp followed the custom he had kept with John. Anicetus followed the custom of the elders before him in Rome. Each appealed to what had been handed down, and neither could convince the other. They parted in peace.
 
 A generation later, Victor of Rome tried to cut off the churches of Asia over the same question.
 
@@ -76,3 +76,10 @@ The apostles certainly taught by word. Much of what they said was never written 
 The question is not whether the apostles spoke. It is whether we have any reliable way to hear what they said apart from what they wrote.
 
 <p class="article-body_highlight">Hold the traditions, as Paul said. They are in your hands: in the Scriptures.</p>
+
+## Sources
+
+- [Irenaeus, Against Heresies, Book 3](https://www.newadvent.org/fathers/0103301.htm)
+- [Eusebius, Church History, Book 5](https://www.newadvent.org/fathers/250105.htm)
+- [Basil the Great, On the Holy Spirit](https://www.newadvent.org/fathers/3203.htm)
+- Early Christian writers are quoted from the public-domain translations edited by Philip Schaff (Ante-Nicene and Nicene Fathers), as published by New Advent.

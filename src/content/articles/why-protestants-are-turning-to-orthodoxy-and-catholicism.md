@@ -6,7 +6,7 @@ subcategory: Why Protestants are turning to Orthodoxy and Catholicism
 order: 1
 ---
 
-On Palm Sunday, 9 April 2017, Hank Hanegraaff was received into the Greek Orthodox Church at St. Nektarios in Charlotte, North Carolina, together with his wife and two of their children. For decades he had been known on American radio as “the Bible Answer Man”. Within days a radio network dropped his programme.
+On Palm Sunday, 9 April 2017, Hank Hanegraaff was received into the Greek Orthodox Church at St. Nektarios in Charlotte, North Carolina, together with his wife and two of their children. For decades he had been known on American radio as “the Bible Answer Man”. Soon afterwards a radio network dropped his programme.
 
 Why would a man whose whole ministry was answering from the Bible, and who knew what it would cost him, look for the answer in an ancient church?
 
@@ -49,3 +49,9 @@ The faith was delivered once for all to the saints (Jude 3). Scripture is enough
 We are not attacking anyone who has made this move, and we do not doubt their sincerity. Many of them are reacting to real failures, and that has to be heard first. We want to speak the truth in love (Eph 4:15), with gentleness and respect (1 Pet 3:15).
 
 If you have felt the pull toward an ancient church, what exactly were you looking for?
+
+## Sources
+
+- [John Henry Newman, An Essay on the Development of Christian Doctrine, Introduction](https://www.newmanreader.org/works/development/introduction.html)
+- [Pew Research Center, Religious Landscape Study: religious switching (2025)](https://www.pewresearch.org/religion/2025/02/26/religious-switching/)
+- [Hank Hanegraaff](https://en.wikipedia.org/wiki/Hank_Hanegraaff), [Scott Hahn](https://en.wikipedia.org/wiki/Scott_Hahn), [Peter Gillquist](https://en.wikipedia.org/wiki/Peter_E._Gillquist), [Francis Beckwith](https://en.wikipedia.org/wiki/Francis_J._Beckwith), [Ulf Ekman](https://en.wikipedia.org/wiki/Ulf_Ekman) (Wikipedia)

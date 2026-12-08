@@ -12,7 +12,7 @@ That is exactly why we must look at the movement that grew from their ministry w
 
 ## Where it came from
 
-Watchman Nee began to preach in China in the 1920s. In talks given in 1937, later published as _The Normal Christian Church Life_, he set out the pattern of the New Testament church: one church in each city, elders in every church, apostles who travel but do not rule the churches. In 1952 he was imprisoned by the Communist government, and he died in prison in 1972.
+Watchman Nee began to preach in China in the 1920s. In a book first published in 1939 as _Concerning Our Missions_, and later as _The Normal Christian Church Life_, he set out the pattern of the New Testament church: one church in each city, with elders in every church, and the work of the apostles kept distinct from the local churches. In 1952 he was imprisoned by the Communist government, and he died in prison in 1972.
 
 His co-worker Witness Lee carried the work to Taiwan in 1949 and to the United States in 1962. The churches that grew from it call themselves simply “the church in” their city, and speak of the whole work as “the Lord’s recovery”. Living Stream Ministry, in California, publishes the ministry of both men.
 
@@ -34,7 +34,7 @@ Christian scholars outside the movement have also judged it soundly Christian in
 Alongside the truths came claims that go beyond them.
 
 - <strong class="article-body_accent">The ministry of the age.</strong> Witness Lee taught that in each age the Lord has one leading ministry, and that in this age it is the ministry carried in the recovery.
-- <strong class="article-body_accent">One publication.</strong> In the late 1980s the churches were urged to use only the ministry’s publications, so that all would speak the same thing.
+- <strong class="article-body_accent">One publication.</strong> The churches have been urged to use only the ministry’s publications, so that all would speak the same thing. A 2005 booklet from Living Stream Ministry set this out, calling it fellowship rather than a mandate.
 - <strong class="article-body_accent">The only expression.</strong> In practice “the recovery” is often spoken of as if it were the Body of Christ on earth today, and other believers as those who have not yet seen.
 
 ## Four biblical tests
@@ -42,7 +42,7 @@ Alongside the truths came claims that go beyond them.
 These are the same tests we applied to the ancient churches.
 
 - <strong class="article-body_accent">Do we gather around a ministry?</strong> In Corinth some said “I am of Paul”, others “I am of Apollos” (1 Cor 1:12). Paul did not answer that his own ministry was the right one. He said: “Who then is Paul, and who is Apollos, but ministers by whom ye believed?” (1 Cor 3:5). A ministry, however rich, is a servant of the churches, not their centre.
-- <strong class="article-body_accent">Are the elders local, or steered from outside?</strong> Paul and Barnabas “ordained them elders in every church” (Acts 14:23), and Nee himself taught that apostles do not rule the churches. When decisions, training and even the contents of meetings come from a central source, the local church becomes a branch.
+- <strong class="article-body_accent">Are the elders local, or steered from outside?</strong> Paul and Barnabas “ordained them elders in every church” (Acts 14:23), and Nee himself taught that the work of the apostles must be kept distinct from the local churches. When decisions, training and even the contents of meetings come from a central source, the local church becomes a branch.
 - <strong class="article-body_accent">Is the fellowship mutual?</strong> In the meeting “let the prophets speak two or three, and let the other judge” (1 Cor 14:29). When every member repeats the same printed portion, the members function, but the content is pre-packaged.
 - <strong class="article-body_accent">How are those who disagree treated?</strong> The answer depends on what the disagreement is. The New Testament names three different cases, and treats them very differently.
 
@@ -58,7 +58,7 @@ If that is what happened, it was a biblical response to division. The danger is 
 
 ### When words do damage
 
-The movement has also gone to court against Christian authors who called it a cult. For the local churches this was a last resort. In China, books by Western Christians that labelled the movement a cult were taken up by the authorities and used against believers there. Brothers and sisters who met in these churches lost their jobs and were imprisoned, and the label written in a Western study helped to justify it. Private appeals to the authors to correct what they had written did not succeed, and only then did the churches turn to the courts.
+The movement has also gone to court against Christian authors who called it a cult. For the local churches this was a last resort. In China, a book written for the state-backed Three-Self Patriotic Movement, to justify a nationwide campaign against the movement, drew on an American book that called it a cult. More than two thousand members were arrested, and many received long sentences. Members also lost their jobs after such books appeared. The churches went to court only after their attempts to speak with the authors and publishers were rebuffed.
 
 Whatever one thinks of those cases, the lesson reaches far beyond them. A Christian writer in one country called other believers a cult, and believers in another country paid for it with their work and their freedom.
 
@@ -90,3 +90,9 @@ Nee warned against exactly this. The ground of the church is the city, not a wor
 None of this is written to dismiss the ministry of Nee and Lee. Much of it is rich, and this series has drawn on it openly.
 
 But the test that applies to Rome, to Constantinople and to every Protestant denomination applies here too. The church is the believers in a city, joined to Christ the Head, receiving one another as Christ received them. Any movement is only as healthy as it is willing to be measured by that.
+
+## Sources
+
+- [Hank Hanegraaff, “We Were Wrong!”, Christian Research Journal 32:6 (2009)](https://www.equip.org/articles/we-were-wrong/)
+- [Local Church controversies](https://en.wikipedia.org/wiki/Local_Church_controversies) (Wikipedia)
+- [Local churches](<https://en.wikipedia.org/wiki/Local_churches_(affiliation)>), [Watchman Nee](https://en.wikipedia.org/wiki/Watchman_Nee), [Witness Lee](https://en.wikipedia.org/wiki/Witness_Lee), [Living Stream Ministry](https://en.wikipedia.org/wiki/Living_Stream_Ministry) (Wikipedia)

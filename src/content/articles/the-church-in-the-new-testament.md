@@ -36,7 +36,7 @@ The word translated overseer or bishop is the Greek <em lang="el">episkopos</em>
 
 In the New Testament an <em lang="el">episkopos</em> was not a ruler over many churches. He was one of several elders in one place, watching over the flock among whom he lived (1 Pet 5:2). The idea of one bishop above the elders, and later over a whole region, <span class="article-body_accent">came after the apostles.</span>
 
-Its first clear voice is Ignatius, bishop of Antioch, in letters he wrote around the year 110 on his way to martyrdom in Rome. He urged the churches to obey one bishop as they would obey God, with the elders under him. “Let no man do anything connected with the Church without the bishop,” he wrote to Smyrna.
+Its first clear voice is Ignatius, bishop of Antioch, in letters he wrote early in the second century on his way to martyrdom in Rome. He urged the churches to obey one bishop as they would obey God, with the elders under him. “Let no man do anything connected with the Church without the bishop,” he wrote to Smyrna.
 
 Ignatius stood alone among the writers of his time. The others still spoke of overseers the way the New Testament does:
 
@@ -74,3 +74,11 @@ No altar, no priestly class, no sacrifice repeated. Brothers and sisters around 
 None of this needs a building, a budget or a title. It needs believers who love the Lord and one another, who open their homes, and who each bring something when they come together.
 
 That is not a lost ideal for historians. It can be practised in a living room this week. We come back to it at the end of the series.
+
+## Sources
+
+- [Ignatius, Letter to the Smyrnaeans](https://www.newadvent.org/fathers/0109.htm)
+- [1 Clement](https://www.newadvent.org/fathers/1010.htm)
+- [The Didache](https://www.newadvent.org/fathers/0714.htm)
+- [Polycarp, Letter to the Philippians](https://www.newadvent.org/fathers/0136.htm)
+- Early Christian writers are quoted from the public-domain translations edited by Philip Schaff (Ante-Nicene and Nicene Fathers), as published by New Advent.

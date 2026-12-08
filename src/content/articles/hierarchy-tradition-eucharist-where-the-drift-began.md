@@ -20,13 +20,13 @@ In Corinth the danger came from the other side. The believers lined up behind th
 
 ## One bishop over the elders
 
-As we saw in the article on the New Testament church, the first clear voice for a single bishop above the elders was Ignatius of Antioch, writing around the year 110.
+As we saw in the article on the New Testament church, the first clear voice for a single bishop above the elders was Ignatius of Antioch, writing early in the second century.
 
 Ignatius was a brave man who died for Christ, and he wrote out of real concern. False teachers were telling the churches that Christ had not truly come in the flesh. To protect them, Ignatius urged them to gather around one bishop.
 
-- <strong class="article-body_accent">The bishop in the place of God.</strong> He wrote that the bishop presides in the place of God, and the elders in the place of the council of the apostles (Magnesians 6).
+- <strong class="article-body_accent">The bishop in the place of God.</strong> He wrote that the bishop presides in the place of God, and the elders in the place of the assembly of the apostles (Magnesians 6).
 - <strong class="article-body_accent">Nothing without the bishop.</strong> “Let no man do anything connected with the Church without the bishop” (Smyrnaeans 8).
-- <strong class="article-body_accent">The catholic church.</strong> In the same letter he wrote, “wherever Jesus Christ is, there is the Catholic Church”, the earliest known use of the phrase.
+- <strong class="article-body_accent">The catholic church.</strong> In the same letter he wrote, “wherever Jesus Christ is, there is the Catholic Church”, one of the earliest known uses of the phrase.
 
 <p class="article-body_highlight">Ignatius wanted to protect the unity of the church. He did it by tying unity to a man, instead of to Christ the Head.</p>
 
@@ -76,3 +76,9 @@ The apostles do belong to the foundation. The church is “built upon the founda
 None of this happened overnight, and none of it happened because people wanted to deceive. Sincere men, facing real dangers, reached for order and safety. Each step seemed small. Taken together, they moved the church from a family of brothers around their Lord to a hierarchy around an altar.
 
 <p class="article-body_highlight">Early does not mean apostolic. The measure is not how old a practice is, but whether the apostles taught it.</p>
+
+## Sources
+
+- [Ignatius, Letter to the Magnesians](https://www.newadvent.org/fathers/0105.htm)
+- [Ignatius, Letter to the Smyrnaeans](https://www.newadvent.org/fathers/0109.htm)
+- Early Christian writers are quoted from the public-domain translations edited by Philip Schaff (Ante-Nicene and Nicene Fathers), as published by New Advent.
