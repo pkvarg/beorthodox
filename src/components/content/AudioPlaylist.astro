@@ -1,0 +1,241 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { LIBRARY } from "@/data/library.ts";
+import { articleAudioUrl, getAudioArticles } from "@/utils/library.ts";
+
+type Props = HTMLAttributes<"div"> & {
+  /** Set to `false` to omit the component. */
+  render?: boolean;
+};
+
+const { render = true, class: className, ...rest } = Astro.props;
+
+const tracks = (await getAudioArticles()).map((article) => ({
+  title: article.data.title,
+  duration: article.data.audio,
+  src: articleAudioUrl(article),
+  href: `/library/${article.data.category}/${article.id}`,
+  category:
+    LIBRARY.find((category) => category.slug === article.data.category)?.name ??
+    "",
+}));
+const [firstTrack] = tracks;
+---
+
+{render && firstTrack && (
+  <div class:list={["audio-playlist_wrap", className]} {...rest}>
+    <div class="audio-playlist_player">
+      <p class="audio-playlist_now text-style-small" aria-live="polite">
+        <span class="audio-playlist_now-label">Now playing</span>
+        <span data-playlist-now>{firstTrack.title}</span>
+      </p>
+      <audio controls preload="none" src={firstTrack.src} data-playlist-audio>
+        <a href={firstTrack.src}>Download the recording</a>
+      </audio>
+      <p class="audio-playlist_meta text-style-small">
+        Plays the whole series in order. Narrated with an AI voice.
+      </p>
+    </div>
+    <ol class="audio-playlist_list">
+      {tracks.map((track, index) => (
+        <li class="audio-playlist_item">
+          <button
+            type="button"
+            class="audio-playlist_track"
+            data-playlist-track={index}
+            data-src={track.src}
+            data-title={track.title}
+            aria-current={index === 0 ? "true" : undefined}
+          >
+            <span class="audio-playlist_number">{index + 1}</span>
+            <span class="audio-playlist_text">
+              <span class="audio-playlist_title">{track.title}</span>
+              <span class="audio-playlist_category text-style-small">
+                {track.category}
+              </span>
+            </span>
+            <span class="audio-playlist_duration text-style-small">
+              {track.duration}
+            </span>
+          </button>
+          <a class="audio-playlist_read text-style-small" href={track.href}>
+            Read
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+)}
+
+<script>
+  document
+    .querySelectorAll<HTMLElement>(".audio-playlist_wrap")
+    .forEach((playlist) => {
+      const audio = playlist.querySelector<HTMLAudioElement>(
+        "[data-playlist-audio]",
+      );
+      const now = playlist.querySelector<HTMLElement>("[data-playlist-now]");
+      const tracks = Array.from(
+        playlist.querySelectorAll<HTMLButtonElement>("[data-playlist-track]"),
+      );
+      if (!audio || !now || tracks.length === 0) return;
+
+      let current = 0;
+
+      const select = (index: number, play: boolean) => {
+        const track = tracks[index];
+        if (!track?.dataset.src) return;
+        current = index;
+        tracks.forEach((item) => item.removeAttribute("aria-current"));
+        track.setAttribute("aria-current", "true");
+        now.textContent = track.dataset.title ?? "";
+        if (audio.getAttribute("src") !== track.dataset.src) {
+          audio.src = track.dataset.src;
+        }
+        if ("mediaSession" in navigator) {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: track.dataset.title ?? "",
+            artist: "Be Orthodox",
+          });
+        }
+        if (play) void audio.play();
+      };
+
+      tracks.forEach((track, index) => {
+        track.addEventListener("click", () => {
+          if (index === current && !audio.paused) {
+            audio.pause();
+            return;
+          }
+          select(index, true);
+        });
+      });
+
+      audio.addEventListener("ended", () => {
+        if (current < tracks.length - 1) select(current + 1, true);
+      });
+
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.setActionHandler("nexttrack", () => {
+          if (current < tracks.length - 1) select(current + 1, true);
+        });
+        navigator.mediaSession.setActionHandler("previoustrack", () => {
+          select(Math.max(current - 1, 0), true);
+        });
+      }
+    });
+</script>
+
+<style is:global>
+  @layer components {
+    .audio-playlist_wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+      width: 100%;
+      max-width: 48rem;
+      margin-inline: auto;
+    }
+
+    .audio-playlist_player {
+      position: sticky;
+      top: calc(var(--nav-height) + var(--space-2));
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      padding: var(--space-4);
+      border: var(--border-width) solid var(--brand-500);
+      background-color: var(--background);
+      & audio {
+        width: 100%;
+        color-scheme: dark;
+        accent-color: var(--brand-500);
+      }
+    }
+
+    .audio-playlist_now {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 var(--space-2);
+      color: var(--brand-500);
+    }
+
+    .audio-playlist_now-label,
+    .audio-playlist_meta {
+      color: var(--text-2);
+    }
+
+    .audio-playlist_list {
+      border-top: var(--border-width) solid var(--border);
+    }
+
+    .audio-playlist_item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      border-bottom: var(--border-width) solid var(--border);
+    }
+
+    .audio-playlist_track {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-4);
+      padding-block: var(--space-4);
+      text-align: start;
+      color: inherit;
+      cursor: pointer;
+      transition: color var(--hover-duration) var(--hover-ease);
+      @media (hover: hover) {
+        &:hover {
+          color: var(--brand-500);
+        }
+      }
+      &[aria-current="true"] {
+        color: var(--brand-500);
+      }
+    }
+
+    .audio-playlist_number {
+      flex: none;
+      min-width: 2ch;
+      color: var(--brand-500);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .audio-playlist_text {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .audio-playlist_title {
+      font-family: var(--secondary-family);
+      font-weight: var(--secondary-semibold);
+    }
+
+    .audio-playlist_category,
+    .audio-playlist_duration {
+      color: var(--text-2);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .audio-playlist_duration {
+      flex: none;
+    }
+
+    .audio-playlist_read {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      color: var(--brand-500);
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+      text-decoration-thickness: var(--border-width);
+    }
+  }
+</style>

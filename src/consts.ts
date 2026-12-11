@@ -17,3 +17,5 @@ export const NOINDEX_ROUTES: string[] = [
 export const ANALYTICS_SCRIPT_URL = "https://analytics.pictusweb.com/script.js";
 /** Website id the analytics script reports under. */
 export const ANALYTICS_WEBSITE_ID = "3a0b52af-85c1-44d3-8854-6050f3a79312";
+/** Public origin of the R2 bucket that serves article recordings. */
+export const AUDIO_BASE_URL = "https://audiobeortho.pictusweb.sk";

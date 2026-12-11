@@ -4,6 +4,8 @@ description: Without a pope, can the Bible mean anything we like? Scripture has 
 category: the-question-of-authority
 subcategory: Is there a boundary and a governing vision in the Bible?
 order: 3
+audio: "4:15"
+audioFile: is-there-a-boundary-and-a-governing-vision-in-the-Bible.mp3
 ---
 
 If there is no pope and no council to give the final word, is everyone free to make the Bible say whatever he likes?

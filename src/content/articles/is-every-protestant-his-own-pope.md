@@ -4,6 +4,7 @@ description: The charge of private interpretation, what is true in it, and why t
 category: the-question-of-authority
 subcategory: Is every Protestant his own pope?
 order: 2
+audio: "3:55"
 ---
 
 The charge is familiar. Take away the pope and the councils, and every believer becomes his own pope. Each one reads the Bible alone, decides alone what it means, and the result is <span class="article-body_accent">thousands of denominations.</span>

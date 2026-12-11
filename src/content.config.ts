@@ -10,6 +10,11 @@ const articles = defineCollection({
     category: z.string(),
     subcategory: z.string().optional(),
     order: z.number().default(0),
+    audio: z
+      .string()
+      .regex(/^\d+:\d{2}$/)
+      .optional(),
+    audioFile: z.string().optional(),
   }),
 });
 

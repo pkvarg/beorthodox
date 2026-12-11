@@ -4,6 +4,7 @@ description: Why believers are leaving Protestant churches for Rome and Constant
 category: the-phenomenon
 subcategory: Why Protestants are turning to Orthodoxy and Catholicism
 order: 1
+audio: "4:15"
 ---
 
 On Palm Sunday, 9 April 2017, Hank Hanegraaff was received into the Greek Orthodox Church at St. Nektarios in Charlotte, North Carolina, together with his wife and two of their children. For decades he had been known on American radio as “the Bible Answer Man”. Soon afterwards a radio network dropped his programme.

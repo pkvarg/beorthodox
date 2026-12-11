@@ -1,0 +1,22 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
+import Heading from "@/components/typography/Heading.astro";
+import AudioPlaylist from "@/components/content/AudioPlaylist.astro";
+---
+
+<Layout
+  theme="dark"
+  title="Listen"
+  description="Listen to the Be Orthodox series, one recording after another."
+>
+  <Section paddingTop="small" paddingBottom="large" gap="6">
+    <ContentWrapper centered={true}>
+      <Heading variant="h2" tag="h1">
+        Listen
+      </Heading>
+    </ContentWrapper>
+    <AudioPlaylist />
+  </Section>
+</Layout>

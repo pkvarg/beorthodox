@@ -4,6 +4,7 @@ description: The church received and recognized the Scriptures. It did not write
 category: the-question-of-authority
 subcategory: “Who gave you the Bible? The Church!”
 order: 1
+audio: "4:27"
 ---
 
 Almost every story of someone leaving for Rome or Constantinople reaches the same moment. Somebody asks, “Who gave you the Bible?” and answers for you: “The Church did.”

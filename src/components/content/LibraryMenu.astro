@@ -1,7 +1,7 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 import { LIBRARY, articleCountLabel } from "@/data/library.ts";
-import { getCategoryArticles } from "@/utils/library.ts";
+import { getAudioArticles, getCategoryArticles } from "@/utils/library.ts";
 
 type Props = HTMLAttributes<"nav"> & {
   /** Set to `false` to omit the component. */
@@ -24,6 +24,7 @@ const categories = await Promise.all(
     };
   }),
 );
+const recordings = (await getAudioArticles()).length;
 ---
 
 {render && categories.length > 0 && (
@@ -43,6 +44,21 @@ const categories = await Promise.all(
           </a>
         </li>
       ))}
+      {recordings > 0 && (
+        <li>
+          <a
+            class="library-menu_link library-menu_listen"
+            href="/library/listen"
+          >
+            <span class="library-menu_name text-style-h5">
+              Listen to the series
+            </span>
+            <span class="library-menu_count text-style-main">
+              {recordings} {recordings === 1 ? "recording" : "recordings"}
+            </span>
+          </a>
+        </li>
+      )}
     </ul>
   </nav>
 )}

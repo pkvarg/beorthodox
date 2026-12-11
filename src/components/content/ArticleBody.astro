@@ -12,6 +12,10 @@ type Props = HTMLAttributes<"article"> & {
   backLabel: string;
   /** Back link destination when the visitor did not arrive from this site. */
   backHref: string;
+  /** Address of the spoken recording. Omit for articles without one. */
+  audioSrc?: string;
+  /** Length of the recording, e.g. `4:15`. */
+  audioDuration?: string;
 };
 
 const {
@@ -19,6 +23,8 @@ const {
   title,
   backLabel,
   backHref,
+  audioSrc,
+  audioDuration,
   class: className,
   ...rest
 } = Astro.props;
@@ -32,6 +38,22 @@ const content = await slotContent(Astro.slots);
       {backLabel}
     </a>
     <h1 class="article-body_title text-style-h3">{title}</h1>
+    {audioSrc && (
+      <figure class="article-body_audio">
+        <figcaption class="article-body_audio-label text-style-small">
+          Listen to this article
+          {audioDuration && (
+            <span class="article-body_audio-meta"> · {audioDuration}</span>
+          )}
+        </figcaption>
+        <audio controls preload="none" src={audioSrc}>
+          <a href={audioSrc}>Download the recording</a>
+        </audio>
+        <p class="article-body_audio-meta text-style-small">
+          Narrated with an AI voice.
+        </p>
+      </figure>
+    )}
     <RichText variant="large">
       <Fragment set:html={content} />
     </RichText>
@@ -110,6 +132,31 @@ const content = await slotContent(Astro.slots);
 
     .article-body_accent {
       color: var(--brand-500);
+    }
+
+    .article-body_audio {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2);
+      margin: 0;
+      padding: var(--space-4);
+      border: var(--border-width) solid var(--brand-500);
+      & p {
+        margin-top: 0;
+      }
+      & audio {
+        width: 100%;
+        color-scheme: dark;
+        accent-color: var(--brand-500);
+      }
+    }
+
+    .article-body_audio-label {
+      color: var(--brand-500);
+    }
+
+    .article-body_audio-meta {
+      color: var(--text-2);
     }
 
     .article-body_note {
