@@ -35,7 +35,7 @@ People who make this move give reasons, and there is something true in each of t
 
 Every one of these reasons is about the church. These people are not leaving Christ. They are looking for the church they never found.
 
-That hunger is right. Christ loved the church and gave Himself up for her (Eph 5:25–27), and God makes His wisdom known through the church (Eph 3:10).
+That hunger is right. Christ loved the church and gave Himself up for her (Ephesians 5:25–27), and God makes His wisdom known through the church (Ephesians 3:10).
 
 <p class="article-body_highlight">The Reformation recovered how a person is saved, but it left the question of what the church is largely untouched. Those who leave have noticed the gap.</p>
 
@@ -45,9 +45,9 @@ So the question is this: is the answer to that hunger
 
 <p class="article-body_highlight">the oldest institution, or the original pattern given in Scripture?</p>
 
-The faith was delivered once for all to the saints (Jude 3). Scripture is enough to make the man of God complete (2 Tim 3:16–17). The first believers continued in the apostles’ teaching and fellowship, in the breaking of bread and in prayers (Acts 2:42). That is the measuring line.
+The faith was delivered once for all to the saints (Jude 3). Scripture is enough to make the man of God complete (2 Timothy 3:16–17). The first believers continued in the apostles’ teaching and fellowship, in the breaking of bread and in prayers (Acts 2:42). That is the measuring line.
 
-We are not attacking anyone who has made this move, and we do not doubt their sincerity. Many of them are reacting to real failures, and that has to be heard first. We want to speak the truth in love (Eph 4:15), with gentleness and respect (1 Pet 3:15).
+We are not attacking anyone who has made this move, and we do not doubt their sincerity. Many of them are reacting to real failures, and that has to be heard first. We want to speak the truth in love (Ephesians 4:15), with gentleness and respect (1 Peter 3:15).
 
 If you have felt the pull toward an ancient church, what exactly were you looking for?
 

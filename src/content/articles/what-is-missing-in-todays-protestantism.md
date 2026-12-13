@@ -26,19 +26,19 @@ Small groups come closer. In a living room it is more natural to pray aloud, to 
 
 The deeper question is not the size of the room. Do we have the sense that the meeting is ours? That every one of us is responsible for it, not only the leader?
 
-A meeting where everyone takes part needs people who come with something. When Paul says “every one of you hath a psalm, hath a doctrine” (1 Cor 14:26), he assumes they brought it from home. “Let the word of Christ dwell in you richly … teaching and admonishing one another” (Col 3:16). The word has to dwell in us before it can flow out of us.
+A meeting where everyone takes part needs people who come with something. When Paul says “every one of you hath a psalm, hath a doctrine” (1 Corinthians 14:26), he assumes they brought it from home. “Let the word of Christ dwell in you richly … teaching and admonishing one another” (Colossians 3:16). The word has to dwell in us before it can flow out of us.
 
 <p class="article-body_highlight">To have such a meeting, we need to be prepared: revived in spirit, spending personal time with the Lord, in the Bible, and pursuing the truth.</p>
 
 ## What is missing today
 
-- <strong class="article-body_accent">The priest became a pastor.</strong> The robes came off, but one man still does almost everything: he preaches, leads, baptises, buries and decides. The Bible gives shepherds “for the perfecting of the saints, for the work of the ministry” (Eph 4:12). Too often the saints watch while one man does the work.
-- <strong class="article-body_accent">The church became an event.</strong> For many, church is a place you go on Sunday morning, with a programme, a band and a sermon. But “ye are the body of Christ, and members in particular” (1 Cor 12:27). A body is not something you attend.
-- <strong class="article-body_accent">The believer became a customer.</strong> We speak of “my church” the way we speak of “my gym”. If the music or the preacher no longer suits us, we move on. The eye cannot say to the hand, “I have no need of thee” (1 Cor 12:21), but in a market it can.
+- <strong class="article-body_accent">The priest became a pastor.</strong> The robes came off, but one man still does almost everything: he preaches, leads, baptises, buries and decides. The Bible gives shepherds “for the perfecting of the saints, for the work of the ministry” (Ephesians 4:12). Too often the saints watch while one man does the work.
+- <strong class="article-body_accent">The church became an event.</strong> For many, church is a place you go on Sunday morning, with a programme, a band and a sermon. But “ye are the body of Christ, and members in particular” (1 Corinthians 12:27). A body is not something you attend.
+- <strong class="article-body_accent">The believer became a customer.</strong> We speak of “my church” the way we speak of “my gym”. If the music or the preacher no longer suits us, we move on. The eye cannot say to the hand, “I have no need of thee” (1 Corinthians 12:21), but in a market it can.
 - <strong class="article-body_accent">The Lord’s Table moved to the edge.</strong> The first believers continued “in breaking of bread, and in prayers” (Acts 2:42). In many churches today the Table comes four times a year, squeezed in after a long service.
 - <strong class="article-body_accent">History went missing.</strong> Many Protestants know nothing between the book of Acts and Martin Luther. When someone tells them that the early church had bishops and liturgy, they have no answer, and the story sounds convincing.
-- <strong class="article-body_accent">Teaching stayed shallow.</strong> Believers remain on milk for years (Heb 5:12–14). Sermons aim to please. “They will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears” (2 Tim 4:3).
-- <strong class="article-body_accent">Salvation stopped at forgiveness.</strong> We preach how Christ died for us, and say little about how He lives in us. Paul says: “much more, being reconciled, we shall be saved by his life” (Rom 5:10). We looked at both sides in [What is it to be saved?](/library/the-biblical-foundation/what-is-it-to-be-saved)
+- <strong class="article-body_accent">Teaching stayed shallow.</strong> Believers remain on milk for years (Hebrews 5:12–14). Sermons aim to please. “They will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears” (2 Timothy 4:3).
+- <strong class="article-body_accent">Salvation stopped at forgiveness.</strong> We preach how Christ died for us, and say little about how He lives in us. Paul says: “much more, being reconciled, we shall be saved by his life” (Romans 5:10). We looked at both sides in [What is it to be saved?](/library/the-biblical-foundation/what-is-it-to-be-saved)
 
 <p class="article-body_highlight">A congregation that watches is not yet a body that functions.</p>
 

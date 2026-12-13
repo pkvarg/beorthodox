@@ -17,17 +17,17 @@ It is a serious argument and it deserves a serious answer. The real aim is the l
 
 <p class="article-body_highlight">God gave the Scriptures. The church received them.</p>
 
-All Scripture is God-breathed (2 Tim 3:16). No prophecy came by the will of man; men spoke from God as they were carried along by the Holy Spirit (2 Pet 1:20–21). The household of God is built on the foundation of the apostles and prophets (Eph 2:20), <span class="article-body_accent">not on those who came after them.</span>
+All Scripture is God-breathed (2 Timothy 3:16). No prophecy came by the will of man; men spoke from God as they were carried along by the Holy Spirit (2 Peter 1:20–21). The household of God is built on the foundation of the apostles and prophets (Ephesians 2:20), <span class="article-body_accent">not on those who came after them.</span>
 
-The books were also recognized long before any council met. Peter counts Paul’s letters with “the other Scriptures” (2 Pet 3:15–16). Paul quotes a saying found in Luke’s Gospel as Scripture (1 Tim 5:18; Luke 10:7). This happened while the apostles were still alive.
+The books were also recognized long before any council met. Peter counts Paul’s letters with “the other Scriptures” (2 Peter 3:15–16). Paul quotes a saying found in Luke’s Gospel as Scripture (1 Timothy 5:18; Luke 10:7). This happened while the apostles were still alive.
 
 ## Written to the churches, not by them
 
-The letters of the New Testament are addressed to churches: to the church of God in Corinth (1 Cor 1:2), to the churches of Galatia (Gal 1:2), to the seven churches in Asia (Rev 1:4, 11). They were read aloud and passed on from one church to the next (Col 4:16; 1 Thess 5:27). “He that hath an ear, let him hear what the Spirit saith unto the churches” (Rev 2:7).
+The letters of the New Testament are addressed to churches: to the church of God in Corinth (1 Corinthians 1:2), to the churches of Galatia (Galatians 1:2), to the seven churches in Asia (Revelation 1:4, 11). They were read aloud and passed on from one church to the next (Colossians 4:16; 1 Thessalonians 5:27). “He that hath an ear, let him hear what the Spirit saith unto the churches” (Revelation 2:7).
 
 The one who receives a letter is not its author. A letter carrier gains no authority over the letter he delivers.
 
-Israel is the clearest example. The Jews were entrusted with the oracles of God (Rom 3:2). Yet the Lord Jesus judged their leaders by those same Scriptures (Mark 7:8–13; Matt 22:29).
+Israel is the clearest example. The Jews were entrusted with the oracles of God (Romans 3:2). Yet the Lord Jesus judged their leaders by those same Scriptures (Mark 7:8–13; Matthew 22:29).
 
 <p class="article-body_highlight">To keep the Scriptures is not to be above them.</p>
 
@@ -43,13 +43,13 @@ So which Church gave us which Bible? The books were already being read, copied a
 
 ## Scripture judges every teacher
 
-If the Scriptures come from God, then no institution may teach against them. Paul says that even an apostle or an angel who brings another gospel is to be rejected (Gal 1:8–9). The Bereans were praised for testing Paul’s own preaching by the Scriptures (Acts 17:11). “Prove all things; hold fast that which is good” (1 Thess 5:21).
+If the Scriptures come from God, then no institution may teach against them. Paul says that even an apostle or an angel who brings another gospel is to be rejected (Galatians 1:8–9). The Bereans were praised for testing Paul’s own preaching by the Scriptures (Acts 17:11). “Prove all things; hold fast that which is good” (1 Thessalonians 5:21).
 
 This test cuts in every direction.
 
-- <strong class="article-body_accent">Titles.</strong> The Lord told His disciples to call no man on earth father or teacher in this way, “all ye are brethren” (Matt 23:8–10). That speaks to “Father”, and just as much to “Reverend” and “Pastor”.
-- <strong class="article-body_accent">Priests.</strong> The New Testament never calls elders priests. It calls all believers a royal priesthood (1 Pet 2:9).
-- <strong class="article-body_accent">Mediators.</strong> There is one mediator between God and men, the man Christ Jesus (1 Tim 2:5).
+- <strong class="article-body_accent">Titles.</strong> The Lord told His disciples to call no man on earth father or teacher in this way, “all ye are brethren” (Matthew 23:8–10). That speaks to “Father”, and just as much to “Reverend” and “Pastor”.
+- <strong class="article-body_accent">Priests.</strong> The New Testament never calls elders priests. It calls all believers a royal priesthood (1 Peter 2:9).
+- <strong class="article-body_accent">Mediators.</strong> There is one mediator between God and men, the man Christ Jesus (1 Timothy 2:5).
 
 We owe a great deal to the believers who copied, guarded and handed on these books, often at the cost of their lives. We honour them best by doing what they did: hearing the Scriptures as the voice of God, and letting them judge every one of us.
 

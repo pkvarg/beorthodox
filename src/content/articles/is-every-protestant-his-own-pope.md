@@ -9,11 +9,11 @@ audio: "3:55"
 
 The charge is familiar. Take away the pope and the councils, and every believer becomes his own pope. Each one reads the Bible alone, decides alone what it means, and the result is <span class="article-body_accent">thousands of denominations.</span>
 
-A verse is usually quoted with it: “no prophecy of the scripture is of any private interpretation” (2 Pet 1:20).
+A verse is usually quoted with it: “no prophecy of the scripture is of any private interpretation” (2 Peter 1:20).
 
 ## What the verse says
 
-Read the next verse. “For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost” (2 Pet 1:21). Peter is speaking about where prophecy came from, not about who is allowed to read it. The prophets did not make it up.
+Read the next verse. “For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost” (2 Peter 1:21). Peter is speaking about where prophecy came from, not about who is allowed to read it. The prophets did not make it up.
 
 So the verse does not settle the question. The charge still has to be answered.
 
@@ -33,15 +33,15 @@ But that was never the teaching that Scripture is the highest authority. It is a
 
 Who decides what is essential? The usual answer is the saying “in essentials unity, in non-essentials liberty”, often credited to Augustine, though it comes from the seventeenth century. But we do not have to decide. Scripture tells us what it holds first.
 
-- <strong class="article-body_accent">Of first importance.</strong> Christ died for our sins, was buried and rose again the third day (1 Cor 15:3–4).
+- <strong class="article-body_accent">Of first importance.</strong> Christ died for our sins, was buried and rose again the third day (1 Corinthians 15:3–4).
 - <strong class="article-body_accent">The person of Christ.</strong> Jesus Christ is come in the flesh (1 John 4:2–3; 2 John 7–10).
-- <strong class="article-body_accent">The gospel of grace.</strong> Any other gospel is to be refused (Gal 1:8–9).
-- <strong class="article-body_accent">A holy life.</strong> Open sin is a reason to refuse fellowship (1 Cor 5:11).
-- <strong class="article-body_accent">Disputable matters.</strong> Food and days are left to each one’s conscience (Rom 14:1–6).
+- <strong class="article-body_accent">The gospel of grace.</strong> Any other gospel is to be refused (Galatians 1:8–9).
+- <strong class="article-body_accent">A holy life.</strong> Open sin is a reason to refuse fellowship (1 Corinthians 5:11).
+- <strong class="article-body_accent">Disputable matters.</strong> Food and days are left to each one’s conscience (Romans 14:1–6).
 
 ## Reading with all the saints
 
-The New Testament never pictures a believer understanding alone. We comprehend <span class="article-body_accent">“with all saints”</span> (Eph 3:18). Every believer has the anointing that teaches (1 John 2:20, 27), and when one speaks, the others weigh what is said (1 Cor 14:29).
+The New Testament never pictures a believer understanding alone. We comprehend <span class="article-body_accent">“with all saints”</span> (Ephesians 3:18). Every believer has the anointing that teaches (1 John 2:20, 27), and when one speaks, the others weigh what is said (1 Corinthians 14:29).
 
 Acts 15 shows it at work. A real dispute arose. The apostles and elders came together, heard the testimony, and James settled it by quoting the prophets (Acts 15:15–17).
 

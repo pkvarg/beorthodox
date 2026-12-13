@@ -6,7 +6,7 @@ subcategory: "Hierarchy, tradition, Eucharist: where the drift began"
 order: 2
 ---
 
-“Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle” (2 Thess 2:15).
+“Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle” (2 Thessalonians 2:15).
 
 For Roman Catholics and the Orthodox this is one of the strongest verses in the Bible. It deserves a careful answer, not a quick one.
 
@@ -14,7 +14,7 @@ For Roman Catholics and the Orthodox this is one of the strongest verses in the 
 
 Paul names two ways the Thessalonians were taught: by word, spoken to them in person, and by epistle, written to them. So, the argument goes, the apostles handed on two things. The church keeps both: the written Scriptures, and an unwritten Tradition passed down from the apostles through the bishops.
 
-Roman Catholic teaching treats this Tradition as a second stream beside Scripture. The Orthodox speak of one Holy Tradition, of which Scripture is the highest part. Both add other verses: “keep the ordinances, as I delivered them to you” (1 Cor 11:2), “the tradition which he received of us” (2 Thess 3:6), and the “many other things which Jesus did” that were never written (John 21:25).
+Roman Catholic teaching treats this Tradition as a second stream beside Scripture. The Orthodox speak of one Holy Tradition, of which Scripture is the highest part. Both add other verses: “keep the ordinances, as I delivered them to you” (1 Corinthians 11:2), “the tradition which he received of us” (2 Thessalonians 3:6), and the “many other things which Jesus did” that were never written (John 21:25).
 
 ## What has been placed under “by word”
 
@@ -31,7 +31,7 @@ Over the centuries far more was placed under the same heading.
 
 ## One gospel, two ways of giving it
 
-In the very same letter Paul writes: “Remember ye not, that, when I was yet with you, I told you these things?” (2 Thess 2:5). What he had told them in person was the same teaching he was now writing to them about.
+In the very same letter Paul writes: “Remember ye not, that, when I was yet with you, I told you these things?” (2 Thessalonians 2:5). What he had told them in person was the same teaching he was now writing to them about.
 
 Paul is not describing two different bodies of teaching. He is describing one gospel, given in two ways: spoken when he was with them, written when he was away. Nothing in the verse suggests a hidden second deposit that the letters leave out.
 
@@ -67,7 +67,7 @@ First spoken, then written down, by the will of God, for us.
 
 Rome and Constantinople both appeal to apostolic tradition. Yet they disagree about the pope, about the creed, and about the dogmas concerning Mary. An unwritten source that leads to two churches who do not recognise each other cannot be the final judge of the faith.
 
-And where a tradition contradicts what is written, it cannot be the apostles’ word, because they did not contradict themselves. “Thou shalt not make unto thee any graven image … Thou shalt not bow down thyself to them” (Ex 20:4–5). “Though we, or an angel from heaven, preach any other gospel unto you … let him be accursed” (Gal 1:8).
+And where a tradition contradicts what is written, it cannot be the apostles’ word, because they did not contradict themselves. “Thou shalt not make unto thee any graven image … Thou shalt not bow down thyself to them” (Exodus 20:4–5). “Though we, or an angel from heaven, preach any other gospel unto you … let him be accursed” (Galatians 1:8).
 
 ## What we gladly admit
 
