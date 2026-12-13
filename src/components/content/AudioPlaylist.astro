@@ -1,7 +1,13 @@
 ---
 import type { HTMLAttributes } from "astro/types";
-import { LIBRARY } from "@/data/library.ts";
-import { articleAudioUrl, getAudioArticles } from "@/utils/library.ts";
+import { findCategory } from "@/data/library.ts";
+import { localeFromUrl } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+import {
+  articleAudioUrl,
+  articleHref,
+  getAudioArticles,
+} from "@/utils/library.ts";
 
 type Props = HTMLAttributes<"div"> & {
   /** Set to `false` to omit the component. */
@@ -9,15 +15,15 @@ type Props = HTMLAttributes<"div"> & {
 };
 
 const { render = true, class: className, ...rest } = Astro.props;
+const locale = localeFromUrl(Astro.url);
+const t = useTranslations(locale);
 
-const tracks = (await getAudioArticles()).map((article) => ({
+const tracks = (await getAudioArticles(locale)).map((article) => ({
   title: article.data.title,
   duration: article.data.audio,
   src: articleAudioUrl(article),
-  href: `/library/${article.data.category}/${article.id}`,
-  category:
-    LIBRARY.find((category) => category.slug === article.data.category)?.name ??
-    "",
+  href: articleHref(article),
+  category: findCategory(article.data.category)?.name[locale] ?? "",
 }));
 const [firstTrack] = tracks;
 ---
@@ -26,15 +32,13 @@ const [firstTrack] = tracks;
   <div class:list={["audio-playlist_wrap", className]} {...rest}>
     <div class="audio-playlist_player">
       <p class="audio-playlist_now text-style-small" aria-live="polite">
-        <span class="audio-playlist_now-label">Now playing</span>
+        <span class="audio-playlist_now-label">{t("playlist.nowPlaying")}</span>
         <span data-playlist-now>{firstTrack.title}</span>
       </p>
       <audio controls preload="none" src={firstTrack.src} data-playlist-audio>
-        <a href={firstTrack.src}>Download the recording</a>
+        <a href={firstTrack.src}>{t("audio.download")}</a>
       </audio>
-      <p class="audio-playlist_meta text-style-small">
-        Plays the whole series in order. Narrated with an AI voice.
-      </p>
+      <p class="audio-playlist_meta text-style-small">{t("playlist.meta")}</p>
     </div>
     <ol class="audio-playlist_list">
       {tracks.map((track, index) => (
@@ -59,7 +63,7 @@ const [firstTrack] = tracks;
             </span>
           </button>
           <a class="audio-playlist_read text-style-small" href={track.href}>
-            Read
+            {t("playlist.read")}
           </a>
         </li>
       ))}

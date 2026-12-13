@@ -1,0 +1,105 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import ArticleBody from "@/components/content/ArticleBody.astro";
+import Button from "@/components/Button.astro";
+---
+
+<Layout
+  theme="dark"
+  title="Súkromie"
+  description="Čo táto stránka zaznamenáva o návštevníkoch a ako zmeniť svoju voľbu."
+  alternate="/privacy"
+>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf size="narrow">
+      <ArticleBody
+        title="Súkromie"
+        backLabel="Späť"
+        backHref="/sk/"
+        scriptureNote={false}
+      >
+        <p>
+          Všetko na tejto stránke si môžete prečítať bez toho, aby ste nám
+          o&nbsp;sebe poskytli akékoľvek údaje. Nie sú tu žiadne účty, formuláre
+          ani reklama.
+        </p>
+
+        <h2>Kto prevádzkuje túto stránku</h2>
+        <p>
+          Stránku prevádzkuje a&nbsp;prevádzkovateľom vašich údajov je Peter
+          Varga, Bratislava, Slovensko. Kontakt:
+          <a href="mailto:info@pictusweb.sk">info@pictusweb.sk</a>
+        </p>
+        <p>
+          Stránka slúži výhradne na vzdelávacie účely. Prevádzkuje ju súkromná
+          osoba, nie registrovaná cirkev ani firma.
+        </p>
+
+        <h2>Anonymná analytika</h2>
+        <p>
+          Radi by sme vedeli, ktoré stránky sa čítajú, aby sme videli, čo je
+          užitočné. Používame na to analytický nástroj, ktorý prevádzkujeme sami
+          na adrese analytics.pictusweb.com. Nezdieľame ho s&nbsp;reklamnými
+          spoločnosťami.
+        </p>
+        <p>
+          Nástroj sa spustí iba vtedy, ak v&nbsp;lište v&nbsp;dolnej časti
+          stránky zvolíte Súhlasím. Ak odmietnete alebo neodpoviete, nikdy sa
+          nenačíta.
+        </p>
+        <p>Keď beží, zaznamenáva:</p>
+        <ul>
+          <li>ktorá stránka bola otvorená a&nbsp;kedy</li>
+          <li>stránku, z&nbsp;ktorej ste prišli, ak nejaká bola</li>
+          <li>váš prehliadač, operačný systém a&nbsp;typ zariadenia</li>
+          <li>váš jazyk a&nbsp;krajinu</li>
+          <li>technické chyby, ktoré na stránke nastanú</li>
+        </ul>
+        <p>
+          Nezaznamenáva vaše meno, e-mailovú adresu ani nič, čo napíšete.
+          Nenastavuje žiadne cookies a&nbsp;nesleduje vás na iných stránkach.
+          Nedokážeme z&nbsp;neho zistiť, kto ste.
+        </p>
+
+        <h2>Čo sa ukladá vo vašom prehliadači</h2>
+        <p>
+          Táto stránka nenastavuje žiadne cookies. Aby si zapamätala, či ste
+          analytiku prijali alebo odmietli, uloží jeden malý záznam do lokálneho
+          úložiska vášho prehliadača. Zostáva vo vašom zariadení
+          a&nbsp;neposiela sa nám.
+        </p>
+
+        <h2>Vaša voľba</h2>
+        <p>
+          Analytika beží iba s&nbsp;vaším súhlasom, ako to vyžaduje všeobecné
+          nariadenie o&nbsp;ochrane údajov (GDPR), a&nbsp;svoj názor môžete
+          kedykoľvek zmeniť. Tlačidlo nižšie lištu opäť zobrazí.
+        </p>
+        <p>
+          <Button emphasis="secondary" data-consent-reset>
+            Zmeniť moju voľbu
+          </Button>
+        </p>
+
+        <h2>Hosting</h2>
+        <p>
+          Stránka je umiestnená u&nbsp;poskytovateľa hostingu v&nbsp;Európskej
+          únii. Ako každý webový server uchováva kvôli bezpečnosti bežné
+          prístupové záznamy, ktoré obsahujú IP adresu každej požiadavky. Písma
+          sa načítavajú z&nbsp;tejto stránky, nie od tretej strany.
+        </p>
+
+        <h2>Vaše práva</h2>
+        <p>
+          Podľa GDPR môžete požiadať o&nbsp;informácie, aké údaje o&nbsp;vás
+          uchovávame, požiadať o&nbsp;ich opravu alebo vymazanie a&nbsp;podať
+          sťažnosť dozornému orgánu pre ochranu údajov. Ak chcete uplatniť
+          niektoré z&nbsp;týchto práv, napíšte na{" "}
+          <a href="mailto:info@pictusweb.sk">info@pictusweb.sk</a>.
+        </p>
+      </ArticleBody>
+    </Leaf>
+  </Section>
+</Layout>

@@ -1,5 +1,7 @@
 ---
 import { SITE_NAME } from "@/consts.ts";
+import { homePath, localeFromUrl, routePath } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
 
 interface Props {
   /** Set to `false` to omit the component. */
@@ -7,19 +9,24 @@ interface Props {
 }
 
 const { render = true } = Astro.props;
+const locale = localeFromUrl(Astro.url);
+const t = useTranslations(locale);
 ---
 
 {render && (
   <footer class="footer_wrap">
     <div class="footer_inner">
-      <a class="footer_logo" href="/">
+      <a class="footer_logo" href={homePath(locale)}>
         {SITE_NAME}
       </a>
       <p class="footer_copyright text-style-small">
         &copy; <span id="year">{new Date().getFullYear()}</span>
       </p>
-      <a class="footer_link footer_privacy text-style-small" href="/privacy">
-        Privacy
+      <a
+        class="footer_link footer_privacy text-style-small"
+        href={routePath(locale, "privacy")}
+      >
+        {t("footer.privacy")}
       </a>
     </div>
   </footer>

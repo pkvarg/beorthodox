@@ -1,7 +1,19 @@
 ---
 import type { HTMLAttributes } from "astro/types";
-import { LIBRARY, articleCountLabel } from "@/data/library.ts";
-import { getAudioArticles, getCategoryArticles } from "@/utils/library.ts";
+import { LIBRARY } from "@/data/library.ts";
+import {
+  articleCountLabel,
+  localeFromUrl,
+  recordingCountLabel,
+  routePath,
+} from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+import {
+  articleHref,
+  categoryHref,
+  getAudioArticles,
+  getCategoryArticles,
+} from "@/utils/library.ts";
 
 type Props = HTMLAttributes<"nav"> & {
   /** Set to `false` to omit the component. */
@@ -9,29 +21,31 @@ type Props = HTMLAttributes<"nav"> & {
 };
 
 const { render = true, class: className, ...rest } = Astro.props;
+const locale = localeFromUrl(Astro.url);
+const t = useTranslations(locale);
 
 const categories = await Promise.all(
   LIBRARY.map(async (category) => {
-    const articles = await getCategoryArticles(category.slug);
+    const articles = await getCategoryArticles(locale, category.key);
     const [onlyArticle] = articles;
     return {
-      ...category,
+      name: category.name[locale],
       count: articles.length,
       href:
         articles.length === 1 && onlyArticle
-          ? `/library/${category.slug}/${onlyArticle.id}`
-          : `/library/${category.slug}`,
+          ? articleHref(onlyArticle)
+          : categoryHref(locale, category),
     };
   }),
 );
-const recordings = (await getAudioArticles()).length;
+const recordings = (await getAudioArticles(locale)).length;
 const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 ---
 
 {render && categories.length > 0 && (
   <nav
     class:list={["library-menu_wrap", className]}
-    aria-label="Library"
+    aria-label={t("library.title")}
     {...rest}
   >
     <ol class="library-menu_list">
@@ -44,22 +58,22 @@ const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
             <span class="library-menu_name text-style-h5">{category.name}</span>
             <span class="library-menu_leader" aria-hidden="true" />
             <span class="library-menu_count text-style-small">
-              {articleCountLabel(category.count)}
+              {articleCountLabel(locale, category.count)}
             </span>
           </a>
         </li>
       ))}
     </ol>
     {recordings > 0 && (
-      <a class="library-menu_listen" href="/library/listen">
+      <a class="library-menu_listen" href={routePath(locale, "listen")}>
         <span class="library-menu_listen-name text-style-h5">
           <svg class="library-menu_play" viewBox="0 0 22 22" aria-hidden="true">
             <path d="M5 3l14 8-14 8z" fill="currentColor" />
           </svg>
-          Listen to the series
+          {t("library.listen")}
         </span>
         <span class="library-menu_listen-count text-style-small">
-          {recordings} {recordings === 1 ? "recording" : "recordings"}
+          {recordingCountLabel(locale, recordings)}
         </span>
       </a>
     )}

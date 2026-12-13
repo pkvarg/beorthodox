@@ -1,0 +1,30 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import AudioPlaylist from "@/components/content/AudioPlaylist.astro";
+import { otherLocale, routePath, type Locale } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+import { getAudioArticles } from "@/utils/library.ts";
+
+type Props = { locale: Locale };
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const hasRecordings = (await getAudioArticles(locale)).length > 0;
+---
+
+<Layout
+  theme="dark"
+  title={t("listen.title")}
+  description={t("listen.description")}
+  alternate={routePath(otherLocale(locale), "listen")}
+>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference={t("verse.romans1017.ref")}>
+      <Fragment slot="note">{t("verse.romans1017.text")}</Fragment>
+      <h1 class="text-style-h3">{t("listen.title")}</h1>
+      {hasRecordings ? <AudioPlaylist /> : <p>{t("playlist.empty")}</p>}
+    </Leaf>
+  </Section>
+</Layout>

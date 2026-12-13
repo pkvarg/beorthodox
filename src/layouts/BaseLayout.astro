@@ -7,6 +7,7 @@ import ConstructionBanner from "@/components/global/ConstructionBanner.astro";
 import Footer from "@/components/global/Footer.astro";
 import CookieConsent from "@/components/global/CookieConsent.astro";
 import type { SeoProps } from "@/types.ts";
+import { LANG_TAG, localeFromUrl } from "@/i18n/index.ts";
 
 type Props = SeoProps & {
   /** Theme for the whole page. `inherit` leaves the root defaults in place. */
@@ -20,10 +21,14 @@ type Props = SeoProps & {
 };
 
 const { theme = "inherit", overlap = false, ...seo } = Astro.props;
+const locale = localeFromUrl(Astro.url);
 ---
 
 <!doctype html>
-<html lang="en" class:list={[theme !== "inherit" && `theme-${theme}`]}>
+<html
+  lang={LANG_TAG[locale]}
+  class:list={[theme !== "inherit" && `theme-${theme}`]}
+>
   <head>
     <BaseHead {...seo} />
     <slot name="head" />
@@ -31,7 +36,7 @@ const { theme = "inherit", overlap = false, ...seo } = Astro.props;
   <body>
     <SkipLink />
     <ConstructionBanner />
-    <Nav overlap={overlap} />
+    <Nav overlap={overlap} alternate={seo.alternate} />
     <main id="main" tabindex="-1">
       <slot />
     </main>

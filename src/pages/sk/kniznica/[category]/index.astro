@@ -1,0 +1,13 @@
+---
+import CategoryView from "@/views/CategoryView.astro";
+import type { LibraryCategory } from "@/data/library.ts";
+import { categoryStaticPaths } from "@/utils/routes.ts";
+
+export const getStaticPaths = () => categoryStaticPaths("sk");
+
+type Props = { category: LibraryCategory };
+
+const { category } = Astro.props;
+---
+
+<CategoryView locale="sk" category={category} />

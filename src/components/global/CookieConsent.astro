@@ -1,6 +1,8 @@
 ---
 import Button from "@/components/Button.astro";
 import { ANALYTICS_SCRIPT_URL, ANALYTICS_WEBSITE_ID } from "@/consts.ts";
+import { localeFromUrl, routePath } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
 
 interface Props {
   /** Set to `false` to omit the component. */
@@ -8,12 +10,14 @@ interface Props {
 }
 
 const { render = true } = Astro.props;
+const locale = localeFromUrl(Astro.url);
+const t = useTranslations(locale);
 ---
 
 {render && (
   <section
     class="cookie-consent_wrap theme-dark"
-    aria-label="Cookies and analytics"
+    aria-label={t("consent.label")}
     data-consent-bar
     data-analytics-src={ANALYTICS_SCRIPT_URL}
     data-website-id={ANALYTICS_WEBSITE_ID}
@@ -21,14 +25,13 @@ const { render = true } = Astro.props;
   >
     <div class="cookie-consent_inner">
       <p class="cookie-consent_text text-style-small">
-        We would like to use anonymous analytics to see which pages are read. It
-        starts only if you accept, it sets no cookies, and it does not tell us
-        who you are. <a href="/privacy">Read more about privacy</a>
+        {t("consent.text")}{" "}
+        <a href={routePath(locale, "privacy")}>{t("consent.more")}</a>
       </p>
       <div class="cookie-consent_actions">
-        <Button data-consent-choice="accepted">Accept</Button>
+        <Button data-consent-choice="accepted">{t("consent.accept")}</Button>
         <Button emphasis="secondary" data-consent-choice="declined">
-          Decline
+          {t("consent.decline")}
         </Button>
       </div>
     </div>

@@ -1,0 +1,14 @@
+---
+import ArticleView from "@/views/ArticleView.astro";
+import type { LibraryCategory } from "@/data/library.ts";
+import type { Article } from "@/utils/library.ts";
+import { articleStaticPaths } from "@/utils/routes.ts";
+
+export const getStaticPaths = () => articleStaticPaths("sk");
+
+type Props = { article: Article; category: LibraryCategory };
+
+const { article, category } = Astro.props;
+---
+
+<ArticleView locale="sk" article={article} category={category} />

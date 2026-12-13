@@ -1,0 +1,28 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import LibraryMenu from "@/components/content/LibraryMenu.astro";
+import { otherLocale, routePath, type Locale } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+
+type Props = { locale: Locale };
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+---
+
+<Layout
+  theme="dark"
+  title={t("library.title")}
+  description={t("library.description")}
+  alternate={routePath(otherLocale(locale), "library")}
+>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference={t("verse.timothy316.ref")}>
+      <Fragment slot="note">{t("verse.timothy316.text")}</Fragment>
+      <h1 class="text-style-h3">{t("library.title")}</h1>
+      <LibraryMenu />
+    </Leaf>
+  </Section>
+</Layout>

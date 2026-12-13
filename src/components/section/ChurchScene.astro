@@ -1,4 +1,6 @@
 ---
+import { localeFromUrl, typeset } from "@/i18n/index.ts";
+
 type Props = {
   /** Set to `false` to omit the component. */
   render?: boolean;
@@ -6,28 +8,112 @@ type Props = {
 
 const { render = true } = Astro.props;
 
-const scenes = [
-  {
-    heading: "Where is the church?",
-    text: "Many people look for it in a building.",
+const locale = localeFromUrl(Astro.url);
+
+const COPY = {
+  en: {
+    label: "Who is the church?",
+    picture: "Small round people standing in a ring around a warm light",
+    scenes: [
+      {
+        heading: "Where is the church?",
+        text: "Many people look for it in a building.",
+      },
+      {
+        heading: "A building never prayed with anyone.",
+        text: "It can make announcements. It cannot sit with you.",
+      },
+      {
+        heading: "The church is people.",
+        text: "Living people, born of God.",
+      },
+      {
+        heading: "Anna next door. Tom at work. Maria on Thursdays.",
+        text: 'People you pray with. That is your church. The people with whom you have <strong class="church-scene_accent">the reality of the church</strong>, the reality of the body of Christ.',
+      },
+      {
+        heading: "One Body, joined to the Head.",
+        text: "Christ is the Head. We are His body, in every city.",
+      },
+    ],
+    canvas: {
+      institution: "INSTITUTION",
+      our: "OUR",
+      names: ["Anna", "Tom", "Maria"],
+      notices: [
+        "DOCTRINES",
+        "DOGMAS",
+        "PRACTICES",
+        "RITES",
+        "RULES",
+        "TRADITIONS",
+        "CANONS",
+        "DECREES",
+        "TITLES",
+        "CEREMONIES",
+        "HIERARCHY",
+        "COUNCILS",
+        "STATUTES",
+        "CALENDAR",
+        "PROCEDURES",
+      ],
+    },
   },
-  {
-    heading: "A building never prayed with anyone.",
-    text: "It can make announcements. It cannot sit with you.",
+  sk: {
+    label: "Kto je cirkev?",
+    picture: "Malí okrúhli ľudia stoja v kruhu okolo teplého svetla",
+    scenes: [
+      {
+        heading: "Kde je cirkev?",
+        text: "Mnohí ju hľadajú v budove.",
+      },
+      {
+        heading: "Budova sa ešte s nikým nemodlila.",
+        text: "Môže vydávať oznámenia. Nemôže si k vám prisadnúť.",
+      },
+      {
+        heading: "Cirkev sú ľudia.",
+        text: "Živí ľudia, narodení z Boha.",
+      },
+      {
+        heading: "Anna od vedľa. Tomáš v práci. Mária vo štvrtok.",
+        text: 'Ľudia, s ktorými sa modlíte. To je vaša cirkev. Ľudia, s ktorými máte <strong class="church-scene_accent">skutočnosť cirkvi</strong>, skutočnosť Kristovho tela.',
+      },
+      {
+        heading: "Jedno telo, spojené s Hlavou.",
+        text: "Kristus je Hlava. My sme Jeho telo, v každom meste.",
+      },
+    ],
+    canvas: {
+      institution: "INŠTITÚCIA",
+      our: "NAŠE",
+      names: ["Anna", "Tomáš", "Mária"],
+      notices: [
+        "DOKTRÍNY",
+        "DOGMY",
+        "ZVYKLOSTI",
+        "OBRADY",
+        "PRAVIDLÁ",
+        "TRADÍCIE",
+        "KÁNONY",
+        "DEKRÉTY",
+        "TITULY",
+        "CEREMÓNIE",
+        "HODNOSTI",
+        "KONCILY",
+        "STANOVY",
+        "SVIATKY",
+        "PROCEDÚRY",
+      ],
+    },
   },
-  {
-    heading: "The church is people.",
-    text: "Living people, born of God.",
-  },
-  {
-    heading: "Anna next door. Tom at work. Maria on Thursdays.",
-    text: 'People you pray with. That is your church. The people with whom you have <strong class="church-scene_accent">the reality of the church</strong>, the reality of the body of Christ.',
-  },
-  {
-    heading: "One Body, joined to the Head.",
-    text: "Christ is the Head. We are His body, in every city.",
-  },
-];
+};
+
+const copy = COPY[locale];
+const scenes = copy.scenes.map((scene) => ({
+  heading: typeset(locale, scene.heading),
+  text: typeset(locale, scene.text),
+}));
 
 const ringDots = Array.from({ length: 12 }, (_, index) => {
   const angle = (index / 12) * Math.PI * 2;
@@ -42,8 +128,9 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
 {render && (
   <section
     class="church-scene_wrap"
-    aria-label="Who is the church?"
+    aria-label={copy.label}
     data-church-scene
+    data-canvas-copy={JSON.stringify(copy.canvas)}
   >
     <div class="church-scene_stage">
       <canvas class="church-scene_canvas" aria-hidden="true"></canvas>
@@ -65,7 +152,7 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
         class="church-scene_picture"
         viewBox="0 0 320 240"
         role="img"
-        aria-label="Small round people standing in a ring around a warm light"
+        aria-label={copy.picture}
       >
         <defs>
           <radialGradient id="church-scene-glow">
@@ -167,6 +254,13 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
   const wrap = document.querySelector<HTMLElement>("[data-church-scene]");
   const canvas = wrap?.querySelector<HTMLCanvasElement>(".church-scene_canvas");
   const stage = wrap?.querySelector<HTMLElement>(".church-scene_stage");
+  type CanvasCopy = {
+    institution: string;
+    our: string;
+    names: string[];
+    notices: string[];
+  };
+  const canvasCopy: CanvasCopy = JSON.parse(wrap?.dataset.canvasCopy ?? "{}");
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
   ).matches;
@@ -347,7 +441,7 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
       context.font = `600 58px ${titleFont}`;
       context.textAlign = "center";
       context.textBaseline = "middle";
-      context.fillText("INSTITUTION", 256, 68);
+      context.fillText(canvasCopy.institution, 256, 68);
     });
     const platePivot = new Group();
     platePivot.position.set(-0.8, 3.62, 1.36);
@@ -389,23 +483,7 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
     const crackVertices = crackPoints.length / 3;
     building.add(cracks);
 
-    const notices = [
-      "DOCTRINES",
-      "DOGMAS",
-      "PRACTICES",
-      "RITES",
-      "RULES",
-      "TRADITIONS",
-      "CANONS",
-      "DECREES",
-      "TITLES",
-      "CEREMONIES",
-      "HIERARCHY",
-      "COUNCILS",
-      "STATUTES",
-      "CALENDAR",
-      "PROCEDURES",
-    ];
+    const notices = canvasCopy.notices;
     const fitText = (
       context: CanvasRenderingContext2D,
       text: string,
@@ -430,8 +508,8 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
         context.fillStyle = "#2a1a10";
         context.textAlign = "center";
         context.textBaseline = "middle";
-        fitText(context, "OUR", 600, 36, 320);
-        context.fillText("OUR", 192, 74);
+        fitText(context, canvasCopy.our, 600, 36, 320);
+        context.fillText(canvasCopy.our, 192, 74);
         fitText(context, notice, 700, 58, 320);
         context.fillText(notice, 192, 128);
         context.fillStyle = "#b7ab92";
@@ -527,7 +605,7 @@ const ringDots = Array.from({ length: 12 }, (_, index) => {
     ];
     scene.add(...propMeshes);
 
-    const tagNames = ["Anna", "Tom", "Maria"];
+    const tagNames = canvasCopy.names;
     const tags = tagNames.map((name) => {
       const texture = textTexture(384, 128, (context) => {
         context.fillStyle = "#d7b458";

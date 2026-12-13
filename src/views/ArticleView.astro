@@ -1,0 +1,52 @@
+---
+import { render } from "astro:content";
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import ArticleBody from "@/components/content/ArticleBody.astro";
+import type { LibraryCategory } from "@/data/library.ts";
+import { homePath, type Locale } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+import {
+  articleAudioUrl,
+  articleHref,
+  categoryHref,
+  findTranslation,
+  getCategoryArticles,
+  type Article,
+} from "@/utils/library.ts";
+
+type Props = { locale: Locale; article: Article; category: LibraryCategory };
+
+const { locale, article, category } = Astro.props;
+const t = useTranslations(locale);
+const { Content } = await render(article);
+const siblings = await getCategoryArticles(locale, category.key);
+const backHref =
+  siblings.length === 1
+    ? `${homePath(locale)}#library`
+    : categoryHref(locale, category);
+const translation = await findTranslation(article);
+---
+
+<Layout
+  theme="dark"
+  title={article.data.title}
+  description={article.data.description}
+  type="article"
+  alternate={translation ? articleHref(translation) : undefined}
+>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf size="narrow">
+      <ArticleBody
+        title={article.data.title}
+        backLabel={t("article.back")}
+        backHref={backHref}
+        audioSrc={articleAudioUrl(article)}
+        audioDuration={article.data.audio}
+      >
+        <Content />
+      </ArticleBody>
+    </Leaf>
+  </Section>
+</Layout>

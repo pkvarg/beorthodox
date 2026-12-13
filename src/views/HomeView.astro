@@ -1,0 +1,80 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import HeroIconBoard from "@/components/content/HeroIconBoard.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import LibraryMenu from "@/components/content/LibraryMenu.astro";
+import ChurchScene from "@/components/section/ChurchScene.astro";
+import { homePath, otherLocale, typeset, type Locale } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+
+type Props = { locale: Locale };
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+const COPY = {
+  en: {
+    pronunciation: "or·tho·dox /ˈɔːθədɒks/",
+    definition:
+      "Holding the right belief. Of the usual, expected kind; done in the normal way.",
+    verseReference: "John 4:24",
+    verse:
+      "God is a Spirit: and they that worship him must worship him in <strong>spirit</strong> and in <strong>truth</strong>.",
+    introHeading: "Everyone wants to be right",
+    introLead:
+      "<strong>No one sets out to believe a lie.</strong> Each of us needs to know that what we hold is true, and none of us wants to find out that we were deceived.",
+    introBody:
+      "We are not calling anyone to Eastern Orthodoxy, Roman Catholicism or Protestantism. We want simply to be Christians, disciples of Christ. We do not argue for a religion, a system or an organization. What we care about is to be in spirit and in truth.",
+  },
+  sk: {
+    pronunciation: "or·to·dox·ný /ˈɔrtɔdɔksniː/",
+    definition:
+      "Zastávajúci správnu vieru. Obvyklý, očakávaný; robený bežným spôsobom.",
+    verseReference: "Ján 4,24",
+    verse:
+      "Boh je Duch a tí, ktorí sa mu klaňajú, musia sa mu klaňať v <strong>duchu</strong> a v <strong>pravde</strong>.",
+    introHeading: "Každý chce mať pravdu",
+    introLead:
+      "<strong>Nikto sa nerozhodne veriť lži.</strong> Každý z nás potrebuje vedieť, že to, čoho sa drží, je pravda, a nikto z nás nechce zistiť, že bol oklamaný.",
+    introBody:
+      "Nevoláme nikoho k pravosláviu, rímskemu katolicizmu ani protestantizmu. Chceme byť jednoducho kresťanmi, Kristovými učeníkmi. Neobhajujeme náboženstvo, systém ani organizáciu. Záleží nám na tom, aby sme boli v duchu a v pravde.",
+  },
+};
+
+const copy = Object.fromEntries(
+  Object.entries(COPY[locale]).map(([key, value]) => [
+    key,
+    typeset(locale, value),
+  ]),
+) as (typeof COPY)["en"];
+---
+
+<Layout theme="dark" alternate={homePath(otherLocale(locale))}>
+  <Section paddingTop="even" paddingBottom="medium">
+    <HeroIconBoard
+      title="Be Orthodox"
+      pronunciation={copy.pronunciation}
+      definition={copy.definition}
+      reference={copy.verseReference}
+    >
+      <Fragment set:html={copy.verse} />
+    </HeroIconBoard>
+  </Section>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference={t("verse.john832.ref")}>
+      <Fragment slot="note">{t("verse.john832.text")}</Fragment>
+      <h2>{copy.introHeading}</h2>
+      <p class="leaf_dropcap" set:html={copy.introLead} />
+      <p>{copy.introBody}</p>
+    </Leaf>
+  </Section>
+  <ChurchScene />
+  <Section id="library" paddingTop="medium" paddingBottom="large">
+    <Leaf reference={t("verse.timothy316.ref")}>
+      <Fragment slot="note">{t("verse.timothy316.text")}</Fragment>
+      <h2>{t("home.contents")}</h2>
+      <LibraryMenu />
+    </Leaf>
+  </Section>
+</Layout>

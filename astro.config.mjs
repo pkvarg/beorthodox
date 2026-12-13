@@ -18,7 +18,7 @@ export default defineConfig({
       provider: fontProviders.google(),
       weights: [600],
       styles: ["normal"],
-      subsets: ["latin"],
+      subsets: ["latin", "latin-ext"],
       fallbacks: ["Times New Roman", "serif"],
     },
     {

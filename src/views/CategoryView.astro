@@ -1,0 +1,98 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
+import Heading from "@/components/typography/Heading.astro";
+import Paragraph from "@/components/typography/Paragraph.astro";
+import RichText from "@/components/typography/RichText.astro";
+import ButtonWrapper from "@/components/wrapper/ButtonWrapper.astro";
+import Button from "@/components/Button.astro";
+import Leaf from "@/components/content/Leaf.astro";
+import type { LibraryCategory } from "@/data/library.ts";
+import {
+  articleCountLabel,
+  otherLocale,
+  routePath,
+  type Locale,
+} from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+import {
+  articleHref,
+  categoryHref,
+  getCategoryArticles,
+} from "@/utils/library.ts";
+
+type Props = { locale: Locale; category: LibraryCategory };
+
+const { locale, category } = Astro.props;
+const t = useTranslations(locale);
+const name = category.name[locale];
+const articles = await getCategoryArticles(locale, category.key);
+const general = articles.filter((article) => !article.data.subcategory);
+const bySubcategory = category.subcategories[locale].map((subcategory) => ({
+  name: subcategory,
+  articles: articles.filter(
+    (article) => article.data.subcategory === subcategory,
+  ),
+}));
+---
+
+<Layout
+  theme="dark"
+  title={name}
+  description={`${name}: ${t("category.description")}`}
+  alternate={categoryHref(otherLocale(locale), category)}
+>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf size="narrow">
+      <ContentWrapper>
+        <Heading variant="h2" tag="h1">
+          {name}
+        </Heading>
+        <Paragraph variant="large">
+          {articles.length === 0
+            ? t("category.empty")
+            : articleCountLabel(locale, articles.length)}
+        </Paragraph>
+      </ContentWrapper>
+      <RichText
+        render={general.length > 0 || bySubcategory.length > 0}
+        variant="large"
+        maxWidth={60}
+      >
+        {general.length > 0 && (
+          <ul>
+            {general.map((article) => (
+              <li>
+                <a href={articleHref(article)}>{article.data.title}</a>
+              </li>
+            ))}
+          </ul>
+        )}
+        {bySubcategory.map((subcategory) => (
+          <>
+            <h2 class="text-style-h5">{subcategory.name}</h2>
+            {subcategory.articles.length > 0 && (
+              <ul>
+                {subcategory.articles.map((article) => (
+                  <li>
+                    <a href={articleHref(article)}>{article.data.title}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </>
+        ))}
+      </RichText>
+      <ButtonWrapper>
+        <Button
+          element="link"
+          href={routePath(locale, "library")}
+          variant="link"
+        >
+          {t("category.all")}
+        </Button>
+      </ButtonWrapper>
+    </Leaf>
+  </Section>
+</Layout>

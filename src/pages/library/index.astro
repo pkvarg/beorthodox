@@ -1,22 +1,5 @@
 ---
-import Layout from "@/layouts/BaseLayout.astro";
-import Section from "@/components/wrapper/Section.astro";
-import Leaf from "@/components/content/Leaf.astro";
-import LibraryMenu from "@/components/content/LibraryMenu.astro";
+import LibraryView from "@/views/LibraryView.astro";
 ---
 
-<Layout
-  theme="dark"
-  title="Library"
-  description="The Be Orthodox library, by category."
->
-  <Section paddingTop="small" paddingBottom="large">
-    <Leaf reference="2 Timothy 3:16">
-      <Fragment slot="note">
-        All scripture is given by inspiration of God.
-      </Fragment>
-      <h1 class="text-style-h3">Library</h1>
-      <LibraryMenu />
-    </Leaf>
-  </Section>
-</Layout>
+<LibraryView locale="en" />

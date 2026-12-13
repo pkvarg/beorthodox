@@ -15,6 +15,7 @@ const articles = defineCollection({
       .regex(/^\d+:\d{2}$/)
       .optional(),
     audioFile: z.string().optional(),
+    translationOf: z.string().optional(),
   }),
 });
 

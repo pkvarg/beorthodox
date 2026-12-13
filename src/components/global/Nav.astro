@@ -1,32 +1,56 @@
 ---
 import NavLink from "@/components/global/NavLink.astro";
 import { SITE_NAME } from "@/consts.ts";
+import {
+  LANG_TAG,
+  homePath,
+  localeFromUrl,
+  otherLocale,
+  routePath,
+} from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
 
 interface Props {
   /** Set to `false` to omit the component. */
   render?: boolean;
   /** Fix the nav over the page. */
   overlap?: boolean;
+  /** Same page in the other language. Falls back to its home page. */
+  alternate?: string;
 }
 
-const { render = true, overlap = false } = Astro.props;
+const { render = true, overlap = false, alternate } = Astro.props;
+
+const locale = localeFromUrl(Astro.url);
+const t = useTranslations(locale);
+const switchLocale = otherLocale(locale);
+const switchHref = alternate ?? homePath(switchLocale);
 
 const links: { href: string; label: string }[] = [
-  { href: "/library", label: "Library" },
+  { href: routePath(locale, "library"), label: t("nav.library") },
 ];
 ---
 
 {render && (
   <header class:list={["nav_wrap", overlap && "overlap"]}>
     <div class="nav_inner">
-      <a class="nav_logo" href="/">
+      <a class="nav_logo" href={homePath(locale)}>
         {SITE_NAME}
+      </a>
+      <a
+        class="nav_language"
+        href={switchHref}
+        hreflang={LANG_TAG[switchLocale]}
+        lang={LANG_TAG[switchLocale]}
+        aria-label={t("nav.switchLabel")}
+      >
+        {t("nav.switch")}
       </a>
       {links.length > 0 && (
         <button
           class="nav_toggle"
           type="button"
-          aria-label="Menu"
+          aria-label={t("nav.menu")}
           aria-expanded="false"
           aria-controls="nav-menu"
         >
@@ -154,6 +178,24 @@ const links: { href: string; label: string }[] = [
       }
     }
 
+    .nav_language {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2.75rem;
+      min-height: 2.75rem;
+      margin-inline-start: auto;
+      font-size: var(--text-small);
+      letter-spacing: 0.08em;
+      color: var(--brand-500);
+      transition: opacity var(--hover-duration) var(--hover-ease);
+      @media (hover: hover) {
+        &:hover {
+          opacity: 0.6;
+        }
+      }
+    }
+
     .nav_toggle {
       --_icon-width: 1.5rem;
       --_bar-gap: 0.5rem;
@@ -271,7 +313,13 @@ const links: { href: string; label: string }[] = [
         display: none;
       }
 
+      .nav_language {
+        order: 1;
+        margin-inline-start: 0;
+      }
+
       .nav_menu {
+        margin-inline-start: auto;
         position: static;
         display: block;
         visibility: visible;

@@ -4,14 +4,18 @@ type Props = {
   render?: boolean;
 };
 
+import { localeFromUrl } from "@/i18n/index.ts";
+import { useTranslations } from "@/i18n/ui.ts";
+
 const { render = true } = Astro.props;
+const t = useTranslations(localeFromUrl(Astro.url));
 ---
 
 {render && (
-  <aside class="construction-banner_wrap" aria-label="Site status">
+  <aside class="construction-banner_wrap" aria-label={t("banner.label")}>
     <p class="construction-banner_text text-style-small">
-      This site is under construction. So are we.{" "}
-      <span class="construction-banner_verse">(Phil 1:6)</span>
+      {t("banner.text")}{" "}
+      <span class="construction-banner_verse">{t("banner.verse")}</span>
     </p>
   </aside>
 )}
