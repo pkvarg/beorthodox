@@ -141,7 +141,8 @@ const content = await slotContent(Astro.slots);
       margin: 0;
       padding: var(--space-4);
       border: var(--border-width) solid var(--brand-500);
-      & p {
+      text-align: center;
+      & > p:not(:first-child) {
         margin-top: 0;
       }
       & audio {
