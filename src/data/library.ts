@@ -87,7 +87,7 @@ export const LIBRARY: LibraryCategory[] = [
       ],
       sk: [
         "Čo chýba dnešnému protestantizmu?",
-        "Miestne cirkvi (Watchman Nee, Witness Lee, „Pánovo obnovenie“)",
+        "Miestne cirkvi (Watchman Nee, Witness Lee, „Pánova obnova“)",
         "Po obrátení: spokojnosť, alebo 7- až 10-ročný cyklus?",
       ],
     },

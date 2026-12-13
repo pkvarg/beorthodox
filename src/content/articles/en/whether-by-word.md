@@ -1,5 +1,5 @@
 ---
-title: "Whether by word: the argument from unwritten tradition"
+title: "Whether by word, or our epistle"
 description: The strongest verse for an unwritten Tradition beside Scripture, what has been placed under it, and why the apostles’ spoken word reaches us only through what they wrote.
 category: the-deviation
 subcategory: "Hierarchy, tradition, Eucharist: where the drift began"

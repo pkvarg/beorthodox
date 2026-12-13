@@ -47,7 +47,7 @@ The apostles taught by word and by letter. The faith was “once delivered unto 
 
 Anything that came later must be measured by what was written then.
 
-The strongest verse for an unwritten tradition is 2 Thessalonians 2:15. We look at it closely in [Whether by word](/library/the-deviation/whether-by-word).
+The strongest verse for an unwritten tradition is 2 Thessalonians 2:15. We look at it closely in [Whether by word, or our epistle](/library/the-deviation/whether-by-word).
 
 ## The Lord’s Supper becomes a sacrifice
 
