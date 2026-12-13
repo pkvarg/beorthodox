@@ -4,6 +4,10 @@
   --light-100: #ffffff;
   --light-200: #ebebeb;
   --light-300: #d9d9d9;
+  --leaf-300: #d8d5ce;
+  --leaf-400: #b3b0a9;
+  --leaf-500: #8f8c85;
+  --leaf-700: #55534f;
   --dark-700: #2e2a24;
   --dark-800: #17150f;
   --dark-900: #000000;
@@ -11,6 +15,7 @@
   --gold-500: #d7b458;
   --gold-600: #c39c3b;
   --gold-700: #b8902f;
+  --gold-800: #8a6510;
   --gold-900: #5c3d0c;
   --cinnabar-600: #8e1b12;
   --cinnabar-700: #7a160e;

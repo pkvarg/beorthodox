@@ -1,9 +1,8 @@
 ---
 import Layout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
-import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
-import Heading from "@/components/typography/Heading.astro";
 import HeroIconBoard from "@/components/content/HeroIconBoard.astro";
+import Leaf from "@/components/content/Leaf.astro";
 import LibraryMenu from "@/components/content/LibraryMenu.astro";
 import ChurchScene from "@/components/section/ChurchScene.astro";
 ---
@@ -16,33 +15,37 @@ import ChurchScene from "@/components/section/ChurchScene.astro";
       definition="Holding the right belief. Of the usual, expected kind; done in the normal way."
       reference="John 4:24"
     >
-      <Fragment slot="intro">
-        <h2>Everyone wants to be right</h2>
-        <p>
-          <span class="hero-icon-board_accent">
-            No one sets out to believe a lie.
-          </span>{" "}
-          Each of us needs to know that what we hold is true, and none of us
-          wants to find out that we were deceived.
-        </p>
-        <p>
-          We are not calling anyone to Eastern Orthodoxy, Roman Catholicism or
-          Protestantism. We want simply to be Christians, disciples of Christ.
-          We do not argue for a religion, a system or an organization. What we
-          care about is to be in spirit and in truth.
-        </p>
-      </Fragment>
       God is a Spirit: and they that worship him must worship him in
       <strong>spirit</strong> and in <strong>truth</strong>.
     </HeroIconBoard>
   </Section>
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference="John 8:32">
+      <Fragment slot="note">
+        And ye shall know the truth, and the truth shall make you free.
+      </Fragment>
+      <h2>Everyone wants to be right</h2>
+      <p class="leaf_dropcap">
+        <strong>No one sets out to believe a lie.</strong> Each of us needs to
+        know that what we hold is true, and none of us wants to find out that we
+        were deceived.
+      </p>
+      <p>
+        We are not calling anyone to Eastern Orthodoxy, Roman Catholicism or
+        Protestantism. We want simply to be Christians, disciples of Christ. We
+        do not argue for a religion, a system or an organization. What we care
+        about is to be in spirit and in truth.
+      </p>
+    </Leaf>
+  </Section>
   <ChurchScene />
-  <Section id="library" paddingTop="medium" paddingBottom="large" gap="6">
-    <ContentWrapper centered={true}>
-      <Heading variant="h3" tag="h2">
-        Library
-      </Heading>
-    </ContentWrapper>
-    <LibraryMenu />
+  <Section id="library" paddingTop="medium" paddingBottom="large">
+    <Leaf reference="2 Timothy 3:16">
+      <Fragment slot="note">
+        All scripture is given by inspiration of God.
+      </Fragment>
+      <h2>Contents</h2>
+      <LibraryMenu />
+    </Leaf>
   </Section>
 </Layout>

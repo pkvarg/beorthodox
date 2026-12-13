@@ -25,6 +25,7 @@ const categories = await Promise.all(
   }),
 );
 const recordings = (await getAudioArticles()).length;
+const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 ---
 
 {render && categories.length > 0 && (
@@ -33,54 +34,52 @@ const recordings = (await getAudioArticles()).length;
     aria-label="Library"
     {...rest}
   >
-    <ul class="library-menu_list">
-      {categories.map((category) => (
+    <ol class="library-menu_list">
+      {categories.map((category, index) => (
         <li>
           <a class="library-menu_link" href={category.href}>
+            <span class="library-menu_numeral" aria-hidden="true">
+              {NUMERALS[index] ?? index + 1}
+            </span>
             <span class="library-menu_name text-style-h5">{category.name}</span>
-            <span class="library-menu_count text-style-main">
+            <span class="library-menu_leader" aria-hidden="true" />
+            <span class="library-menu_count text-style-small">
               {articleCountLabel(category.count)}
             </span>
           </a>
         </li>
       ))}
-      {recordings > 0 && (
-        <li>
-          <a
-            class="library-menu_link library-menu_listen"
-            href="/library/listen"
-          >
-            <span class="library-menu_name text-style-h5">
-              Listen to the series
-            </span>
-            <span class="library-menu_count text-style-main">
-              {recordings} {recordings === 1 ? "recording" : "recordings"}
-            </span>
-          </a>
-        </li>
-      )}
-    </ul>
+    </ol>
+    {recordings > 0 && (
+      <a class="library-menu_listen" href="/library/listen">
+        <span class="library-menu_listen-name text-style-h5">
+          <svg class="library-menu_play" viewBox="0 0 22 22" aria-hidden="true">
+            <path d="M5 3l14 8-14 8z" fill="currentColor" />
+          </svg>
+          Listen to the series
+        </span>
+        <span class="library-menu_listen-count text-style-small">
+          {recordings} {recordings === 1 ? "recording" : "recordings"}
+        </span>
+      </a>
+    )}
   </nav>
 )}
 
 <style is:global>
   @layer components {
     .library-menu_wrap {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
       width: 100%;
-      max-width: 48rem;
-      margin-inline: auto;
-    }
-
-    .library-menu_list {
-      border-top: var(--border-width) solid var(--border);
     }
 
     .library-menu_link {
       display: flex;
       align-items: baseline;
-      justify-content: space-between;
-      gap: var(--space-2) var(--space-5);
-      padding-block: var(--space-4);
+      gap: var(--space-3);
+      padding-block: var(--space-3);
       border-bottom: var(--border-width) solid var(--border);
       transition: color var(--hover-duration) var(--hover-ease);
       @media (hover: hover) {
@@ -90,17 +89,80 @@ const recordings = (await getAudioArticles()).length;
       }
     }
 
+    .library-menu_numeral {
+      flex: none;
+      min-width: 2.5rem;
+      font-family: var(--secondary-family);
+      color: var(--brand-500);
+    }
+
     .library-menu_name {
       min-width: 0;
       font-family: var(--secondary-family);
       font-weight: var(--secondary-semibold);
     }
 
+    .library-menu_leader {
+      flex: 1;
+      min-width: 1rem;
+      border-bottom: 0.125rem dotted var(--text-2);
+      transform: translateY(-0.3em);
+    }
+
+    @media (max-width: 40rem) {
+      .library-menu_leader {
+        display: none;
+      }
+      .library-menu_name {
+        flex: 1;
+      }
+      .library-menu_numeral {
+        min-width: 1.75rem;
+      }
+    }
+
     .library-menu_count {
       flex: none;
-      color: var(--brand-500);
+      color: var(--text-2);
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
+    }
+
+    .library-menu_listen {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2) var(--space-4);
+      padding: var(--space-4) var(--space-5);
+      background-color: var(--dark-800);
+      color: var(--gold-500);
+      border: 0.125rem solid var(--gold-700);
+      transition: color var(--hover-duration) var(--hover-ease);
+      @media (hover: hover) {
+        &:hover {
+          color: var(--gold-300);
+        }
+      }
+    }
+
+    .library-menu_listen-name {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-family: var(--secondary-family);
+      font-weight: var(--secondary-semibold);
+    }
+
+    .library-menu_play {
+      flex: none;
+      width: 1.375rem;
+      height: 1.375rem;
+    }
+
+    .library-menu_listen-count {
+      color: var(--light-300);
+      white-space: nowrap;
     }
   }
 </style>

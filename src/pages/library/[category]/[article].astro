@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import Layout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
+import Leaf from "@/components/content/Leaf.astro";
 import ArticleBody from "@/components/content/ArticleBody.astro";
 import { LIBRARY, type LibraryCategory } from "@/data/library.ts";
 import {
@@ -43,14 +44,16 @@ const backHref =
   type="article"
 >
   <Section paddingTop="small" paddingBottom="large">
-    <ArticleBody
-      title={article.data.title}
-      backLabel="Back"
-      backHref={backHref}
-      audioSrc={articleAudioUrl(article)}
-      audioDuration={article.data.audio}
-    >
-      <Content />
-    </ArticleBody>
+    <Leaf size="narrow">
+      <ArticleBody
+        title={article.data.title}
+        backLabel="Back"
+        backHref={backHref}
+        audioSrc={articleAudioUrl(article)}
+        audioDuration={article.data.audio}
+      >
+        <Content />
+      </ArticleBody>
+    </Leaf>
   </Section>
 </Layout>

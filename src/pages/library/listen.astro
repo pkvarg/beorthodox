@@ -1,8 +1,7 @@
 ---
 import Layout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
-import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
-import Heading from "@/components/typography/Heading.astro";
+import Leaf from "@/components/content/Leaf.astro";
 import AudioPlaylist from "@/components/content/AudioPlaylist.astro";
 ---
 
@@ -11,12 +10,13 @@ import AudioPlaylist from "@/components/content/AudioPlaylist.astro";
   title="Listen"
   description="Listen to the Be Orthodox series, one recording after another."
 >
-  <Section paddingTop="small" paddingBottom="large" gap="6">
-    <ContentWrapper centered={true}>
-      <Heading variant="h2" tag="h1">
-        Listen
-      </Heading>
-    </ContentWrapper>
-    <AudioPlaylist />
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference="Romans 10:17">
+      <Fragment slot="note">
+        So then faith cometh by hearing, and hearing by the word of God.
+      </Fragment>
+      <h1 class="text-style-h3">Listen</h1>
+      <AudioPlaylist />
+    </Leaf>
   </Section>
 </Layout>

@@ -1,8 +1,7 @@
 ---
 import Layout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
-import ContentWrapper from "@/components/wrapper/ContentWrapper.astro";
-import Heading from "@/components/typography/Heading.astro";
+import Leaf from "@/components/content/Leaf.astro";
 import LibraryMenu from "@/components/content/LibraryMenu.astro";
 ---
 
@@ -11,12 +10,13 @@ import LibraryMenu from "@/components/content/LibraryMenu.astro";
   title="Library"
   description="The Be Orthodox library, by category."
 >
-  <Section paddingTop="small" paddingBottom="large" gap="6">
-    <ContentWrapper centered={true}>
-      <Heading variant="h2" tag="h1">
-        Library
-      </Heading>
-    </ContentWrapper>
-    <LibraryMenu />
+  <Section paddingTop="small" paddingBottom="large">
+    <Leaf reference="2 Timothy 3:16">
+      <Fragment slot="note">
+        All scripture is given by inspiration of God.
+      </Fragment>
+      <h1 class="text-style-h3">Library</h1>
+      <LibraryMenu />
+    </Leaf>
   </Section>
 </Layout>
