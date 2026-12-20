@@ -3,7 +3,7 @@ title: "After conversion: satisfaction, or a 7–10 year cycle?"
 description: What happens years after someone joins an ancient church, or any new movement? A pattern we have noticed, offered as a question, and what truly lasts.
 category: assessing-the-present
 subcategory: "After conversion: satisfaction, or a 7–10 year cycle?"
-order: 3
+order: 6
 ---
 
 Conversion stories are told at the beginning. The incense, the icons, the first liturgy, the sense of finally coming home. We rarely hear the same people speak ten years later.

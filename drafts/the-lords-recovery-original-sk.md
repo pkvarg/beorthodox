@@ -1,10 +1,10 @@
 ---
-title: "Miestne cirkvi (Watchman Nee, Witness Lee, „Pánova obnova“)"
+title: "Pánova obnova"
 description: Hnutie, ktoré znovu objavilo veľkú časť cirkvi Novej zmluvy, a skúška, ktorou musí prejsť ako všetci ostatní. Môžu sa tí, ktorí hovoria o Tele, správať ako denominácia?
 category: assessing-the-present
-subcategory: "Miestne cirkvi (Watchman Nee, Witness Lee, „Pánova obnova“)"
+subcategory: "Pánova obnova"
 order: 2
-translationOf: the-local-churches
+translationOf: the-lords-recovery
 ---
 
 Veľa z toho, čo táto séria hovorí o cirkvi, povedali skôr a úplnejšie Watchman Nee a Witness Lee. Jedna cirkev v každom meste. Kristus ako život. Každý člen funguje. Spasenie právne aj organické. Viaceré články tejto série používajú ich pojmy a uvádzajú ich ako zdroj.

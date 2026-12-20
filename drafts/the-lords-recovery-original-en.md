@@ -1,8 +1,8 @@
 ---
-title: "The Local Churches (Watchman Nee, Witness Lee, “the Lord’s Recovery”)"
+title: "The Lord’s Recovery"
 description: A movement that recovered much of the New Testament church, and the test it has to pass like everyone else. Can those who speak of the Body act like a denomination?
 category: assessing-the-present
-subcategory: "The Local Churches (Watchman Nee, Witness Lee, “the Lord’s Recovery”)"
+subcategory: "The Lord’s Recovery"
 order: 2
 ---
 

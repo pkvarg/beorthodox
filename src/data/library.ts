@@ -82,12 +82,12 @@ export const LIBRARY: LibraryCategory[] = [
     subcategories: {
       en: [
         "What is missing in today’s Protestantism?",
-        "The Local Churches (Watchman Nee, Witness Lee, “the Lord’s Recovery”)",
+        "The Lord’s Recovery",
         "After conversion: satisfaction, or a 7–10 year cycle?",
       ],
       sk: [
         "Čo chýba dnešnému protestantizmu?",
-        "Miestne cirkvi (Watchman Nee, Witness Lee, „Pánova obnova“)",
+        "Pánova obnova",
         "Po obrátení: spokojnosť, alebo 7- až 10-ročný cyklus?",
       ],
     },

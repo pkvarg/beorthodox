@@ -3,7 +3,7 @@ title: "Po obrátení: spokojnosť, alebo 7- až 10-ročný cyklus?"
 description: Čo sa deje roky potom, ako sa niekto pripojí k starobylej cirkvi alebo k akémukoľvek novému hnutiu? Vzorec, ktorý sme si všimli, ponúknutý ako otázka, a to, čo naozaj vydrží.
 category: assessing-the-present
 subcategory: "Po obrátení: spokojnosť, alebo 7- až 10-ročný cyklus?"
-order: 3
+order: 6
 translationOf: after-conversion
 ---
 
