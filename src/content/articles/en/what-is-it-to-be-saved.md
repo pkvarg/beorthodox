@@ -4,6 +4,7 @@ description: Salvation is not only that God forgives us. It is also that God liv
 category: the-biblical-foundation
 subcategory: What is it to be saved?
 order: 2
+audio: "4:22"
 ---
 
 Ask a Protestant what it means to be saved, and you will usually hear: my sins are forgiven and I will go to heaven. That is true. But it is not the whole of it, and the part that is missing is <span class="article-body_accent">the part many people go looking for elsewhere.</span>

@@ -14,7 +14,7 @@ export const LIBRARY: LibraryCategory[] = [
   {
     key: "who-are-we",
     slug: { en: "who-are-we", sk: "kto-sme" },
-    name: { en: "Who are we?", sk: "Kto sme?" },
+    name: { en: "What is the church?", sk: "Čo je cirkev?" },
     subcategories: { en: [], sk: [] },
   },
   {

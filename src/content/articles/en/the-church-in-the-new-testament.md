@@ -4,6 +4,7 @@ description: How the first Christians met. In homes, as a priesthood of brothers
 category: the-biblical-foundation
 subcategory: The Church in the New Testament
 order: 3
+audio: "6:27"
 ---
 
 If you want to know what the church should look like, the best place to look is the church as it was when the apostles were still alive. Not the church of the fourth century, or the sixteenth, or the one down the road. The church in the New Testament.

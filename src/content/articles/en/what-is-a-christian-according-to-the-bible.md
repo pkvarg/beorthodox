@@ -4,6 +4,7 @@ description: Not someone who accepts a list of councils, but someone born of God
 category: the-biblical-foundation
 subcategory: What is a Christian according to the Bible?
 order: 1
+audio: "5:37"
 ---
 
 “The disciples were called Christians first in Antioch” (Acts 11:26). Before the word was a label, it was a description: people who followed Christ.
