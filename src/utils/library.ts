@@ -68,10 +68,26 @@ export function articleAudioUrl(article: Article): string | undefined {
     : undefined;
 }
 
-/** Lists every article in one language with a recording, in series order. */
-export async function getAudioArticles(locale: Locale): Promise<Article[]> {
+/** Lists every article in one language, in series order. */
+export async function getSeriesArticles(locale: Locale): Promise<Article[]> {
   const perCategory = await Promise.all(
     LIBRARY.map((category) => getCategoryArticles(locale, category.key)),
   );
-  return perCategory.flat().filter((article) => article.data.audio);
+  return perCategory.flat();
+}
+
+/** Lists every article in one language with a recording, in series order. */
+export async function getAudioArticles(locale: Locale): Promise<Article[]> {
+  return (await getSeriesArticles(locale)).filter(
+    (article) => article.data.audio,
+  );
+}
+
+/** The article that follows this one in the series, if any. */
+export async function findNextArticle(
+  article: Article,
+): Promise<Article | undefined> {
+  const series = await getSeriesArticles(articleLocale(article));
+  const index = series.findIndex((candidate) => candidate.id === article.id);
+  return index >= 0 ? series[index + 1] : undefined;
 }

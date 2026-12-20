@@ -11,6 +11,7 @@ import {
   articleAudioUrl,
   articleHref,
   categoryHref,
+  findNextArticle,
   findTranslation,
   getCategoryArticles,
   type Article,
@@ -27,6 +28,7 @@ const backHref =
     ? `${homePath(locale)}#library`
     : categoryHref(locale, category);
 const translation = await findTranslation(article);
+const next = await findNextArticle(article);
 ---
 
 <Layout
@@ -42,6 +44,9 @@ const translation = await findTranslation(article);
         title={article.data.title}
         backLabel={t("article.back")}
         backHref={backHref}
+        nextLabel={t("article.next")}
+        nextHref={next ? articleHref(next) : undefined}
+        nextTitle={next?.data.title}
         audioSrc={articleAudioUrl(article)}
         audioDuration={article.data.audio}
       >

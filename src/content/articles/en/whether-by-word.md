@@ -4,6 +4,7 @@ description: The strongest verse for an unwritten Tradition beside Scripture, wh
 category: the-deviation
 subcategory: "Hierarchy, tradition, Eucharist: where the drift began"
 order: 2
+audio: "6:26"
 ---
 
 “Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle” (2 Thessalonians 2:15).

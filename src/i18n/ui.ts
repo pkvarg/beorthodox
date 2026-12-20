@@ -19,6 +19,7 @@ const en = {
   "consent.accept": "Accept",
   "consent.decline": "Decline",
   "article.back": "Back",
+  "article.next": "Next",
   "article.scriptureNote":
     "Scripture quotations are from the King James Version.",
   "audio.listen": "Listen to this article",
@@ -70,6 +71,7 @@ const sk: Record<UiKey, string> = {
   "consent.accept": "Súhlasím",
   "consent.decline": "Odmietnuť",
   "article.back": "Späť",
+  "article.next": "Ďalej",
   "article.scriptureNote":
     "Biblické citáty sú naším vlastným prekladom anglickej Biblie King James Version (KJV).",
   "audio.listen": "Vypočujte si tento článok",

@@ -4,6 +4,7 @@ description: Sacred buildings, priestly robes and ritual sacrifice belong to the
 category: the-deviation
 subcategory: "Liturgy, temples, vestments: back to the shadows"
 order: 3
+audio: "9:19"
 ---
 
 Step into an ancient church and you feel it at once. Incense, candles, gold, chanting, a priest in robes before an altar, a screen of icons hiding the holy place. For many who come from a bare Protestant hall, it feels like coming home to something deep and old.

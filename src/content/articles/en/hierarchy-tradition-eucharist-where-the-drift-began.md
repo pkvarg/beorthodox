@@ -4,6 +4,7 @@ description: How the simple church of the New Testament began to change within a
 category: the-deviation
 subcategory: "Hierarchy, tradition, Eucharist: where the drift began"
 order: 1
+audio: "7:32"
 ---
 
 The strongest argument of the ancient churches is time. We were there first, they say. Our bishops, our tradition and our liturgy go back almost to the apostles.
