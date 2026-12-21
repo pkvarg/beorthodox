@@ -1,99 +1,75 @@
 ---
 title: "Pánova obnova"
-description: Hnutie, ktoré znovu objavilo veľkú časť cirkvi Novej zmluvy, a skúška, ktorou musí prejsť ako všetci ostatní. Môžu sa tí, ktorí hovoria o Tele, správať ako denominácia?
+description: V každom temnom období mal Pán ľudí, ktorí Ho milovali a praktizovali z cirkvi, čo mohli. V minulom storočí sa to znovu začalo v Číne cez Watchmana Neeho a pokračovalo cez Witnessa Leeho.
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 2
 translationOf: the-lords-recovery
 ---
 
-Veľa z toho, čo táto séria hovorí o cirkvi, povedali skôr a úplnejšie Watchman Nee a Witness Lee. Jedna cirkev v každom meste. Kristus ako život. Každý člen funguje. Spasenie právne aj organické. Viaceré články tejto série používajú ich pojmy a uvádzajú ich ako zdroj.
+<p class="article-body_note"><em>Slovo o autorovi. Už takmer dve desaťročia sa stretávam s jednou z miestnych cirkví, o ktorých tieto články hovoria. Za celý ten čas nič nepostavilo moju myseľ ani moje srdce proti iným kresťanom, ich publikáciám či ich úsiliu. Som vďačný za službu Watchmana Neeho a Witnessa Leeho, ale nečítam ju nekriticky a čítam aj veľa iného. Kristovo telo zahŕňa všetkých veriacich. To, čo nasleduje, je napísané zvnútra, no nie ako obhajoba: rovnaké meradlo, aké táto séria používa pri každej cirkvi, platí aj tu.</em></p>
 
-Práve preto sa musíme na hnutie, ktoré vyrástlo z ich služby, pozrieť s rovnakou úprimnosťou, akú sme použili pri Ríme a Konštantínopole. Meradlo sa nemôže meniť od jednej skupiny k druhej.
+Predchádzajúce články boli k dejinám cirkvi prísne. Rástla hierarchia, tradícia sa postavila vedľa Písma, stôl sa stal oltárom. Ľahko by sa dalo usúdiť, že po väčšinu dvoch tisícročí sa pravda jednoducho stratila.
 
-## Odkiaľ prišlo
+To by nebola pravda.
 
-Watchman Nee začal kázať v Číne v dvadsiatych rokoch dvadsiateho storočia. V knihe, ktorá prvýkrát vyšla v roku 1939 pod názvom _Concerning Our Missions_ (O našich misiách) a neskôr ako _The Normal Christian Church Life_ (Normálny život kresťanskej cirkvi), opísal vzor cirkvi Novej zmluvy: jedna cirkev v každom meste, starší v každej cirkvi a dielo apoštolov oddelené od miestnych cirkví. V roku 1952 ho komunistická vláda uväznila a vo väzení v roku 1972 zomrel.
+## Pán mal vždy tých, ktorí Ho milovali
 
-Jeho spolupracovník Witness Lee preniesol dielo v roku 1949 na Taiwan a v roku 1962 do Spojených štátov. Cirkvi, ktoré z neho vyrástli, sa nazývajú jednoducho „cirkev v“ ich meste a o celom diele hovoria ako o „Pánovej obnove“. Službu oboch mužov vydáva Living Stream Ministry v Kalifornii.
+Keď si Eliáš myslel, že zostal jediný verný, Pán mu odpovedal: „Ponechal som si v Izraeli sedemtisíc, všetky kolená, ktoré sa nesklonili pred Baalom“ (1. Kráľov 19,18). Pavol to vzťahuje na svoju dobu: „Tak teda aj v tomto čase je ostatok podľa vyvolenia milosti“ (Rimanom 11,5).
 
-## Čo je cenné
+Tak to bolo v každom období cirkvi. Akokoľvek temná bola doba a akokoľvek silný bol systém, Pán mal ľudí, ktorí Ho milovali nadovšetko. Nie každé Božie dieťa sa nechalo strhnúť odklonom. V listoch siedmim cirkvám Pán neopúšťa cirkev, ktorá zlyháva. Volá tých, ktorí sú v nej: „Tomu, kto víťazí“ (Zjavenie 2,7).
 
-Bolo by neúprimné obísť to, čo toto hnutie mnohým dalo.
+Takí veriaci robili, čo mohli. Stretávali sa jednoducho, sami čítali Písma, milovali sa navzájom cez všetky hranice a snažili sa žiť ako údy jedného Tela pod jednou Hlavou. O mnohých z nich sa nikdy nepísalo. Iní sa v dejinách objavujú len ako heretici, výtržníci alebo poznámky pod čiarou. Pán ich však poznal.
 
-- <strong class="article-body_accent">Pôda lokality.</strong> Jedna cirkev v jednom meste, bez iného mena než mena mesta. Je to najjednoduchšie čítanie Novej zmluvy (Skutky 8,1; 13,1; Zjavenie 1,11).
-- <strong class="article-body_accent">Kristus ako život.</strong> Nielen Spasiteľ, ktorý odpúšťa, ale osoba, ktorá v nás žije ako oživujúci Duch (1. Korinťanom 15,45; Kolosanom 3,4).
-- <strong class="article-body_accent">Každý člen funguje.</strong> Zhromaždenia, na ktorých sa modlí, hovorí a spieva mnoho ľudí, nielen jeden (1. Korinťanom 14,26).
-- <strong class="article-body_accent">Organické spasenie.</strong> Byť spasený v Jeho živote, premieňaný a pripodobňovaný obrazu Syna (Rimanom 5,10; 2. Korinťanom 3,18; Rimanom 8,29).
+<p class="article-body_highlight">Dejiny zapisujú najmä inštitúciu. Pán si zapisoval tých, ktorí Ho milovali.</p>
 
-Kresťanskí teológovia mimo hnutia ho tiež posúdili ako kresťanské v jeho základnej viere. V roku 2006 to vo vyhlásení uviedol Fuller Theological Seminary a v roku 2009 Christian Research Institute, ktorý hnutie kedysi kritizoval, venoval celé číslo svojho časopisu tomu, že sa v tejto kritike mýlil. Pod názvom „Mýlili sme sa!“ jeho prezident Hank Hanegraaff napísal, že v podstatnom kresťanskom učení stoja s miestnymi cirkvami „bok po boku“, hoci sa stále líšia v menej podstatných veciach, napríklad v niektorých otázkach eschatológie.
+Znova a znova sa niečo obnovilo, alebo sa o obnovu aspoň niekto pokúsil.
 
-<p class="article-body_highlight">Hnutie môže znovu objaviť veľkú časť cirkvi Novej zmluvy. Stále však musí prejsť skúškou Novej zmluvy.</p>
+- <strong class="article-body_accent">Písma a viera.</strong> Reformácia vrátila Bibliu do rúk obyčajných ľudí a kázala ospravedlnenie z viery.
+- <strong class="article-body_accent">Spoločný život.</strong> V roku 1727 sa moravskí bratia v Herrnhute, utečenci z rôznych prostredí, spojili v láske, ktorá ich poslala až na kraj zeme.
+- <strong class="article-body_accent">Jedno Telo.</strong> V 20. rokoch 19. storočia skupiny veriacich v Írsku a Anglicku, neskôr nazývané bratia, opustili svoje denominácie, aby sa jednoducho stretávali okolo Pánovho stola ako údy jedného Tela.
+- <strong class="article-body_accent">Vnútorný život.</strong> Počas všetkých týchto storočí žili veriaci, ktorí písali o poznávaní Krista vnútri, o kríži a o Duchu.
 
-## Nároky, ktoré nás znepokojujú
+Žiadne z týchto hnutí nebolo dokonalé a každé malo svoje zlyhania. Každé však obnovilo niečo, čo cirkev stratila.
 
-Popri pravdách prišli aj nároky, ktoré idú nad ne.
+## Watchman Nee
 
-- <strong class="article-body_accent">Služba veku.</strong> Witness Lee učil, že v každom veku má Pán jednu vedúcu službu a že v tomto veku je to služba, ktorú nesie obnova.
-- <strong class="article-body_accent">Jedna publikácia.</strong> Cirkvi boli vyzývané, aby používali iba publikácie tejto služby, aby všetci hovorili to isté. Brožúra Living Stream Ministry z roku 2005 to vysvetlila a nazvala to spoločenstvom, nie príkazom.
-- <strong class="article-body_accent">Jediné vyjadrenie.</strong> V praxi sa o „obnove“ často hovorí, akoby bola Kristovým Telom na zemi dnes, a o ostatných veriacich ako o tých, ktorí ešte neuvideli.
+V minulom storočí sa toto dielo obnovy znovu pohlo, a to na nečakanom mieste: v Číne.
 
-## Štyri biblické skúšky
+Watchman Nee sa narodil v roku 1903 a spasený bol ako študent v roku 1920. Takmer hneď začal kázať. Cez misionárku a učiteľku Margaret Barberovú spoznal spisy bratov a mnohých kresťanov, ktorí písali o vnútornom živote, a hlboko ich študoval.
 
-Sú to tie isté skúšky, ktoré sme použili pri starobylých cirkvách.
+Nee videl dve veci spolu: Krista ako život veriaceho a cirkev ako Kristovo telo. V knihe, ktorá vyšla v roku 1939 pod názvom _Concerning Our Missions_ a neskôr ako _The Normal Christian Church Life_, opísal vzor cirkvi Novej zmluvy: jedna cirkev v každom meste, starší v každej cirkvi a dielo apoštolov oddelené od miestnych cirkví. Cirkvi, ktoré sa stretávali na tejto pôde, sa rozšírili po celej Číne.
 
-- <strong class="article-body_accent">Schádzame sa okolo služby?</strong> V Korinte niektorí hovorili „ja som Pavlov“, iní „ja Apollov“ (1. Korinťanom 1,12). Pavol neodpovedal, že správna je jeho vlastná služba. Povedal: „Kto je teda Pavol a kto je Apollo, ak nie služobníci, skrze ktorých ste uverili?“ (1. Korinťanom 3,5). Služba, akokoľvek bohatá, je služobníčkou cirkví, nie ich stredom.
-- <strong class="article-body_accent">Sú starší miestni, alebo riadení zvonku?</strong> Pavol a Barnabáš im „ustanovili starších v každej cirkvi“ (Skutky 14,23) a sám Nee učil, že dielo apoštolov musí zostať oddelené od miestnych cirkví. Keď rozhodnutia, výcvik a dokonca aj obsah zhromaždení prichádzajú z jedného centra, miestna cirkev sa stáva pobočkou.
-- <strong class="article-body_accent">Je spoločenstvo vzájomné?</strong> Na zhromaždení „proroci nech hovoria dvaja alebo traja a ostatní nech posudzujú“ (1. Korinťanom 14,29). Keď každý člen opakuje tú istú vytlačenú časť, členovia síce fungujú, no obsah je vopred zabalený.
-- <strong class="article-body_accent">Ako sa zaobchádza s tými, ktorí nesúhlasia?</strong> Odpoveď závisí od toho, o aký nesúhlas ide. Nová zmluva menuje tri rôzne prípady a zaobchádza s nimi veľmi rozdielne.
+V roku 1952 ho komunistická vláda uväznila. Posledných dvadsať rokov života strávil vo väzení a zomrel tam v roku 1972. Lístok nájdený po jeho smrti hovoril, že zomrel, keď si zachoval svoju vieru.
 
-### Tri druhy nesúhlasu
+## Milovaný, ale len sčasti
 
-- <strong class="article-body_accent">Modlárstvo a otvorený hriech.</strong> S bratom, ktorý žije v smilstve, chamtivosti alebo modlárstve, sa nemáme stýkať, kým nečiní pokánie (1. Korinťanom 5,11).
-- <strong class="article-body_accent">Rozdelenie.</strong> „Všímajte si tých, ktorí pôsobia rozdelenia a pohoršenia v rozpore s učením, ktoré ste sa naučili, a vyhýbajte sa im“ (Rimanom 16,17). „Sektára po prvom a druhom napomenutí odmietni“ (Títovi 3,10). Grécke slovo za výrazom „sektár“ znamená človeka, ktorý vytvára strany, ktorý zakladá frakciu.
-- <strong class="article-body_accent">Všetko ostatné.</strong> V sporných veciach sa navzájom prijímame bez toho, aby sme ich najprv dohadovali (Rimanom 14,1). „Prijímajte sa navzájom, ako aj Kristus prijal nás“ (Rimanom 15,7).
+Dnes sa Watchman Nee číta ďaleko za hranicami cirkví, ktoré vyrástli z jeho služby. _Normálny kresťanský život_, _Seď, choď, stoj_, _Duchovný človek_ a _Uvoľnenie ducha_ majú na poličkách protestantskí pastori, biblické školy, ba aj katolíci. Kazatelia ho citujú, často bez toho, aby ho menovali, a mnohí veriaci hovoria, že jeho knihy zmenili ich život.
 
-V priebehu rokov boli niektorí známi spolupracovníci hnutia verejne „daní do karantény“ a cirkvi boli požiadané, aby ich neprijímali. Podľa vysvetlenia vedúcich hnutia to nebolo pre iný názor. Používalo sa to vtedy, keď nesúhlasiaci bratia pracovali na tom, aby cirkvi oddelili od spoločenstva, čo je rozdelenie v zmysle Rimanom 16,17.
+To nie je prekvapujúce. Veľa z toho, čo učil, môže praktizovať ktorýkoľvek veriaci v ktorejkoľvek cirkvi: našu smrť a vzkriesenie s Kristom, život z Kristovho života, a nie z vlastného úsilia, rozdiel medzi duchom a dušou, zlomenie vonkajšieho človeka, modlitbu a kríž v každodennom živote. Tieto pravdy pomáhajú kresťanom, nech sú kdekoľvek.
 
-Ak sa to stalo takto, bola to biblická odpoveď na rozdelenie. Nebezpečenstvo nastáva, keď sa hranica posunie: keď sa s bratom, ktorý spochybní službu, publikáciu alebo rozhodnutie vedenia, zaobchádza ako s rozdeľujúcim iba preto, že sa pýta. Každý prípad treba úprimne zvážiť podľa toho, čo sa naozaj stalo. Nad tým všetkým stojí Pavlovo slovo: „Nie že by sme panovali nad vašou vierou, ale sme pomocníkmi vašej radosti“ (2. Korinťanom 1,24).
+Jednu časť jeho služby však ticho vynechávajú: to, čo učil o cirkvi.
 
-### Keď slová škodia
+<p class="article-body_highlight">Mnohí milujú, čo Nee učil o kresťanskom živote. Málokto nahlas povie, čo učil o cirkvi.</p>
 
-Hnutie sa tiež súdilo s kresťanskými autormi, ktorí ho nazvali sektou. Pre miestne cirkvi to bolo krajné riešenie. V Číne sa kniha napísaná pre štátom podporované Vlastenecké hnutie troch samostatností, ktorá mala ospravedlniť celoštátnu kampaň proti hnutiu, opierala o americkú knihu, ktorá ho nazvala sektou. Viac než dvetisíc členov bolo zatknutých a mnohí dostali dlhé tresty. Členovia po vydaní takých kníh prichádzali aj o prácu. Cirkvi sa obrátili na súd až potom, keď ich pokusy hovoriť s autormi a vydavateľmi boli odmietnuté.
+Dôvod je jednoduchý. Nee učil, že cirkev v meste sú všetci veriaci v tom meste. Nie budova, nie denominácia, nie skupina s vlastným menom, ale všetci, ktorí tam patria Kristovi. A toto učenie ide proti každému rozdeleniu.
 
-Nech si o týchto prípadoch myslíme čokoľvek, poučenie siaha ďaleko za ne. Kresťanský autor v jednej krajine nazval iných veriacich sektou a veriaci v inej krajine za to zaplatili svojou prácou a svojou slobodou.
+Biblia rozdelenia nepodporuje. „Či je Kristus rozdelený?“ pýta sa Pavol Korinťanov, ktorí sa začali nazývať podľa Pavla, Apolla a Kéfasa (1. Korinťanom 1,12–13). „Lebo keď je medzi vami závisť, svár a rozdelenia, či nie ste telesní?“ (1. Korinťanom 3,3). Nová zmluva pozná jedno Telo (Efezanom 4,4) a pozná cirkev v Jeruzaleme, v Antiochii a v Korinte. Nikdy nedáva cirkvi iné meno než meno mesta, v ktorom je.
 
-<p class="article-body_highlight">Kritika nikdy nie sú iba slová. To, čo píšeme o iných veriacich, ich môže zraniť, a to aj ďaleko.</p>
+Každý kresťan skôr či neskôr pocíti, čo rozdelenie stojí: dvaja veriaci sa stretnú, milujú toho istého Pána, a predsa nemôžu spolu lámať chlieb, pretože patria do rôznych skupín. V tomto mal Nee pravdu a Biblia je na jeho strane. Preto je jeho učenie o cirkvi nepohodlné a preto sa tak často obchádza.
 
-Dnes môže publikovať ktokoľvek. Príspevok, video alebo komentár môžu čítať tisíce ľudí, môžu ho roky kopírovať, prekladať a citovať ľudia, ktorých nikdy nestretneme, na účely, ktoré sme nikdy nezamýšľali. Zverejniť názor o iných kresťanoch nie je malá vec.
+## Witness Lee
 
-- <strong class="article-body_accent">Každé slovo sa počíta.</strong> „Z každého prázdneho slova, ktoré ľudia povedia, budú vydávať počet v deň súdu“ (Matúš 12,36).
-- <strong class="article-body_accent">Jazyk je oheň.</strong> „Hľa, aký veľký les zapáli malý oheň!“ (Jakub 3,5). „Smrť a život sú v moci jazyka“ (Príslovia 18,21).
-- <strong class="article-body_accent">Najprv choď za bratom.</strong> „Ak sa tvoj brat prehreší proti tebe, choď a pokarhaj ho medzi tebou a ním samým“ (Matúš 18,15). Nie najprv na verejnosť.
-- <strong class="article-body_accent">Hovor, aby si budoval.</strong> „Nech z vašich úst nevychádza nijaké skazené slovo, ale len také, ktoré je dobré na budovanie“ (Efezanom 4,29). „Každý človek nech je rýchly na počúvanie, pomalý na hovorenie“ (Jakub 1,19).
+Neeho služba sa jeho uväznením neskončila.
 
-To platí aj pre túto webovú stránku. V tejto sérii nesúhlasíme, niekedy ostro, s Rímom, s Konštantínopolom, s protestantskou praxou a tu s miestnymi cirkvami. Snažili sme sa predstaviť každú stranu v jej najsilnejšej podobe a posudzovať učenia, nie ľudí. Kde sme zlyhali, chceme byť opravení.
+Witness Lee sa narodil v roku 1905 na severe Číny a spasený bol v roku 1925. Na začiatku 30. rokov začal pracovať s Watchmanom Neem a stal sa jedným z jeho najbližších spolupracovníkov. V roku 1949, keď sa moci ujímali komunisti, ho Nee poslal na Taiwan, kde sa cirkvi rýchlo rozmnožili. V roku 1962 sa presťahoval do Spojených štátov a odtiaľ sa cirkvi rozšírili do mnohých krajín.
 
-<p class="article-body_highlight">Ako Božie deti musíme byť opatrní. Pravda nikdy nie je ospravedlnením pre neopatrnosť voči našim bratom.</p>
+Lee pokračoval v tom, čo Nee začal, a rozvinul to ďalej. Hovoril o Božej ekonómii, Jeho večnom pláne vložiť Seba do človeka; o Kristovi ako životodarnom Duchu; o tom, že funguje každý úd Tela; a o Božom cieli, Novom Jeruzaleme. Veľa písal a hovoril a pripravil Bibliu Recovery Version s poznámkami, ktorú spolu s jeho službou vydáva Living Stream Ministry v Kalifornii. Zomrel v roku 1997.
 
-<p class="article-body_highlight">Koho prijal Kristus, toho prijímame aj my. Toto pravidlo sa nemení, ani keď je ten, s kým nesúhlasíme, bratom v tom istom spoločenstve.</p>
-
-## Hlavná otázka
-
-Môže sa hnutie, ktoré znovu objavilo pravdu o jednom Tele, správať ako denominácia? Môže. Denominácia nie je iba názov na tabuli. Je to každá skupina, ktorá vedie hranicu okolo seba: okolo vlastnej služby, vlastných publikácií, vlastného vedenia, a s tými, ktorí sú mimo tejto hranice, zaobchádza, akoby neboli celkom cirkvou.
-
-Nee varoval práve pred tým. Pôdou cirkvi je mesto, nie dielo, služba ani hnutie. Keď sa dielo stane pôdou, stalo sa tým, čo chcelo opustiť.
-
-<p class="article-body_highlight">Pôdou cirkvi je mesto a Kristus, Hlava, nie služba, akokoľvek bohatá.</p>
-
-## To isté meradlo pre všetkých
-
-Nič z toho nepíšeme preto, aby sme odmietli službu Neeho a Leeho. Veľa z nej je bohaté a táto séria z nej otvorene čerpala.
-
-Skúška, ktorá platí pre Rím, pre Konštantínopol a pre každú protestantskú denomináciu, však platí aj tu. Cirkev sú veriaci v meste, spojení s Kristom, Hlavou, ktorí sa navzájom prijímajú, ako ich prijal Kristus. Každé hnutie je len také zdravé, nakoľko je ochotné nechať sa týmto merať.
+Cirkvi, ktoré vyrástli zo služby týchto dvoch mužov, sa nazývajú jednoducho cirkev vo svojom meste a o celom diele hovoria ako o Pánovej obnove: Pán na konci tohto veku obnovuje to, čo sa stratilo na jeho začiatku.
 
 ## Zdroje
 
-- [Hank Hanegraaff, „We Were Wrong!“, Christian Research Journal 32:6 (2009)](https://www.equip.org/articles/we-were-wrong/) (anglicky)
-- [Spory okolo miestnych cirkví](https://en.wikipedia.org/wiki/Local_Church_controversies) (Wikipédia, anglicky)
-- [Miestne cirkvi](<https://en.wikipedia.org/wiki/Local_churches_(affiliation)>), [Watchman Nee](https://en.wikipedia.org/wiki/Watchman_Nee), [Witness Lee](https://en.wikipedia.org/wiki/Witness_Lee), [Living Stream Ministry](https://en.wikipedia.org/wiki/Living_Stream_Ministry) (Wikipédia, anglicky)
+- [Moravská cirkev](https://en.wikipedia.org/wiki/Moravian_Church), [Herrnhut](https://en.wikipedia.org/wiki/Herrnhut), [Plymouthskí bratia](https://en.wikipedia.org/wiki/Plymouth_Brethren) (Wikipédia, anglicky)
+- [Watchman Nee](https://en.wikipedia.org/wiki/Watchman_Nee), [Margaret E. Barber](https://en.wikipedia.org/wiki/Margaret_E._Barber), [The Normal Christian Life](https://en.wikipedia.org/wiki/The_Normal_Christian_Life) (Wikipédia, anglicky)
+- [Witness Lee](https://en.wikipedia.org/wiki/Witness_Lee), [Recovery Version](https://en.wikipedia.org/wiki/Recovery_Version_of_the_Bible), [Living Stream Ministry](https://en.wikipedia.org/wiki/Living_Stream_Ministry) (Wikipédia, anglicky)

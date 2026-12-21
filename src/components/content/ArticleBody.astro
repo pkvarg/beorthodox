@@ -18,8 +18,6 @@ type Props = HTMLAttributes<"article"> & {
   nextLabel?: string;
   /** Address of the next article in the series. Omit for the last one. */
   nextHref?: string;
-  /** Title of the next article. */
-  nextTitle?: string;
   /** Address of the spoken recording. Omit for articles without one. */
   audioSrc?: string;
   /** Length of the recording, e.g. `4:15`. */
@@ -35,7 +33,6 @@ const {
   backHref,
   nextLabel,
   nextHref,
-  nextTitle,
   audioSrc,
   audioDuration,
   scriptureNote = true,
@@ -49,9 +46,16 @@ const t = useTranslations(localeFromUrl(Astro.url));
 
 {render && title && content && (
   <article class:list={["article-body_wrap", className]} {...rest}>
-    <a class="article-body_back text-style-small" href={backHref} data-back>
-      {backLabel}
-    </a>
+    <nav class="article-body_pager is-top">
+      <a class="article-body_back text-style-small" href={backHref} data-back>
+        {backLabel}
+      </a>
+      {nextHref && (
+        <a class="article-body_next text-style-small" href={nextHref} rel="next">
+          {nextLabel} →
+        </a>
+      )}
+    </nav>
     <h1 class="article-body_title text-style-h3">{title}</h1>
     {audioSrc && (
       <figure class="article-body_audio">
@@ -82,11 +86,8 @@ const t = useTranslations(localeFromUrl(Astro.url));
         {backLabel}
       </a>
       {nextHref && (
-        <a class="article-body_next" href={nextHref} rel="next">
-          <span class="article-body_next-label text-style-small">
-            {nextLabel} →
-          </span>
-          <span class="article-body_next-title">{nextTitle}</span>
+        <a class="article-body_next text-style-small" href={nextHref} rel="next">
+          {nextLabel} →
         </a>
       )}
     </nav>
@@ -151,36 +152,28 @@ const t = useTranslations(localeFromUrl(Astro.url));
 
     .article-body_pager {
       display: flex;
-      flex-wrap: wrap;
-      align-items: start;
+      align-items: center;
       justify-content: space-between;
       gap: var(--space-4);
       margin-top: var(--space-4);
       padding-top: var(--space-6);
       border-top: var(--border-width) solid var(--brand-500);
-    }
-
-    .article-body_next {
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-1);
-      max-width: 22rem;
-      margin-inline-start: auto;
-      text-align: end;
-      text-decoration: none;
-      &:hover .article-body_next-title,
-      &:focus-visible .article-body_next-title {
-        text-decoration: underline;
-        text-underline-offset: 0.3em;
+      &.is-top {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: none;
       }
     }
 
-    .article-body_next-label {
+    .article-body_next {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      margin-inline-start: auto;
       color: var(--brand-500);
-    }
-
-    .article-body_next-title {
-      text-wrap: balance;
+      text-decoration: underline;
+      text-underline-offset: 0.3em;
+      text-decoration-thickness: var(--border-width);
     }
 
     .article-body_highlight {
@@ -225,6 +218,9 @@ const t = useTranslations(localeFromUrl(Astro.url));
     }
 
     .article-body_title {
+      font-size: min(var(--h3), 8vw);
+      overflow-wrap: normal;
+      hyphens: manual;
       text-wrap: balance;
     }
   }

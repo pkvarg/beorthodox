@@ -46,7 +46,6 @@ const next = await findNextArticle(article);
         backHref={backHref}
         nextLabel={t("article.next")}
         nextHref={next ? articleHref(next) : undefined}
-        nextTitle={next?.data.title}
         audioSrc={articleAudioUrl(article)}
         audioDuration={article.data.audio}
       >

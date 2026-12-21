@@ -78,6 +78,14 @@ const note = await slotContent(Astro.slots, "note");
       &.is-narrow {
         max-width: 54rem;
       }
+      @media (width < 40rem) {
+        width: calc(100% + var(--site-margin) * 2 - 1.5rem);
+        margin-inline-start: calc(var(--site-margin) * -1 + 0.5rem);
+        padding: 1.5rem 1.125rem;
+        box-shadow:
+          0.25rem 0.25rem 0 var(--leaf-500),
+          0.5rem 0.5rem 0 var(--leaf-700);
+      }
     }
 
     .leaf_margin {
