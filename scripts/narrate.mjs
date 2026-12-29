@@ -1,7 +1,9 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { homedir } from "node:os";
+import { homedir, tmpdir } from "node:os";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFileSync } from "node:child_process";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_OUT = join(ROOT, "..", "beortho-audio");
@@ -192,7 +194,68 @@ async function synthesize(key, { voice, model, format }, parts) {
     if (requestId) requestIds.push(requestId);
     audio.push(Buffer.from(await response.arrayBuffer()));
   }
-  return Buffer.concat(audio);
+  return audio.length === 1
+    ? audio[0]
+    : joinParts(
+        Buffer.concat(
+          audio.map((part, i) => (i === 0 ? part : bareFrames(part))),
+        ),
+      );
+}
+
+const BITRATES = [
+  0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320,
+];
+const SAMPLE_RATES = [44100, 48000, 32000];
+
+function frameLength(buffer, offset) {
+  if (offset + 4 > buffer.length) return 0;
+  const header = buffer.readUInt32BE(offset);
+  if (header >>> 21 !== 0x7ff) return 0;
+  const bitrate = BITRATES[(header >>> 12) & 15];
+  const rate = SAMPLE_RATES[(header >>> 10) & 3];
+  if (!bitrate || !rate) return 0;
+  return Math.floor((144000 * bitrate) / rate) + ((header >>> 9) & 1);
+}
+
+function bareFrames(part) {
+  let start = 0;
+  if (part.subarray(0, 3).toString("latin1") === "ID3") {
+    start = 10 + ((part[6] << 21) | (part[7] << 14) | (part[8] << 7) | part[9]);
+  }
+  const first = frameLength(part, start);
+  const frame = part.subarray(start, start + first).toString("latin1");
+  if (first && (frame.includes("Info") || frame.includes("Xing"))) {
+    start += first;
+  }
+  return part.subarray(start);
+}
+
+function joinParts(joined) {
+  const folder = mkdtempSync(join(tmpdir(), "narrate-"));
+  const input = join(folder, "parts.mp3");
+  const output = join(folder, "joined.mp3");
+  try {
+    writeFileSync(input, joined);
+    execFileSync("ffmpeg", [
+      "-v",
+      "error",
+      "-i",
+      input,
+      "-map",
+      "0:a",
+      "-c",
+      "copy",
+      "-map_metadata",
+      "-1",
+      "-write_xing",
+      "1",
+      output,
+    ]);
+    return readFileSync(output);
+  } finally {
+    rmSync(folder, { recursive: true, force: true });
+  }
 }
 
 const key = await apiKey();
