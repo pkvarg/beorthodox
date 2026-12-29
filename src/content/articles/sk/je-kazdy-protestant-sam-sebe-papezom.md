@@ -21,7 +21,7 @@ Tento verš teda otázku nerieši. Na výčitku treba stále odpovedať.
 
 Veľa z nej je pravda a treba to priznať ako prvé.
 
-Mnohí veriaci naozaj žijú podľa hesla „ja a moja Biblia“. Mnohé zbory sú postavené okolo jedného obdarovaného muža, ktorého slovo je konečné, pápeža vo všetkom okrem mena. Skupiny sa rozdeľujú pre krst, pre posledné časy, pre hudbu. A mnohí z tých, čo hovoria „iba Biblia“, si potichu požičiavajú staré vyznania viery bez toho, aby vedeli, odkiaľ pochádzajú.
+Mnohí veriaci naozaj žijú podľa hesla „ja a moja Biblia“. Mnohé zbory sú postavené okolo jedného obdarovaného muža, ktorého slovo je konečné, pápeža vo všetkom okrem mena. Skupiny sa rozdeľujú kvôli otázke krstu, posledných časov, či hudby. A mnohí z tých, čo hovoria „iba Biblia“, si potichu požičiavajú staré vyznania viery bez toho, aby vedeli, odkiaľ pochádzajú.
 
 <p class="article-body_highlight">Človek sám so svojou Bibliou, ktorý sa nikomu nezodpovedá, je naozaj sám sebe pápežom.</p>
 

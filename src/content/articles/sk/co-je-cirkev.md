@@ -6,7 +6,7 @@ order: 1
 translationOf: what-is-the-church
 ---
 
-Mnohí ľudia dnes hľadajú cirkev. Ale ktorú vlastne hľadajú: najstaršiu inštitúciu, alebo pôvodný vzor daný v Písme?
+Mnohí ľudia dnes hľadajú cirkev. Ale čo vlastne hľadajú: najstaršiu inštitúciu, alebo pôvodný vzor daný v Písme?
 
 My by sme začali inde.
 

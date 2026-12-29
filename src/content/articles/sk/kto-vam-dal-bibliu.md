@@ -9,7 +9,7 @@ translationOf: who-gave-you-the-bible
 
 Takmer každý príbeh niekoho, kto odchádza do Ríma alebo do Konštantínopolu, dospeje k tej istej chvíli. Niekto sa spýta: „Kto vám dal Bibliu?“ a odpovie za vás: „Cirkev.“
 
-Argument znie takto. Cirkev rozhodla, ktoré knihy patria do Biblie. Teda cirkev stojí nad Bibliou, alebo aspoň vedľa nej. Teda musíte prijať, čo cirkev učí, vrátane toho, čo učila neskôr.
+Argument znie takto. Cirkev rozhodla, ktoré knihy patria do Biblie. Teda cirkev stojí nad Bibliou, alebo aspoň vedľa nej. Musíte teda prijať, čo cirkev učí, vrátane toho, čo prišlo neskôr.
 
 Je to vážny argument a zaslúži si vážnu odpoveď. Skutočným cieľom je posledný krok: prijmite našu autoritu a s ňou aj naše neskoršie učenia.
 

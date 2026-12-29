@@ -29,7 +29,7 @@ Zároveň je menšie, než naznačujú titulky. Pew Research Center zistilo, že
 - <strong class="article-body_accent">Autorita.</strong> Vidia tisíce denominácií, každú s vlastným výkladom, a chcú cirkev, ktorá dokáže povedať, čo je pravda. Rozdelenie a individualizmus sú skutočné.
 - <strong class="article-body_accent">Bohoslužba.</strong> Chcú úctu a krásu namiesto zábavy a pódia. Veľká časť protestantských bohoslužieb je plytká a robená pre konzumentov.
 - <strong class="article-body_accent">Pánov stôl.</strong> Chcú skutočné stretnutie s Kristom, nie symbol prijímaný niekoľkokrát do roka. Na mnohých miestach bol Pánov stôl odsunutý na okraj.
-- <strong class="article-body_accent">Hĺbka.</strong> Chcú vieru, ktorá človeka premieňa, nie iba lístok do neba. Protestantské učenie sa často zastaví pri odpustení.
+- <strong class="article-body_accent">Hĺbka.</strong> Chcú vieru, ktorá človeka premieňa, nie iba lístok do neba. Protestantské učenie sa často zastaví pri odpustení hriechov.
 
 ## Čo majú spoločné
 
@@ -47,7 +47,7 @@ Otázka teda znie: je odpoveďou na tento hlad
 
 Viera bola raz navždy odovzdaná svätým (Júda 3). Písmo je dostatočné, aby bol Boží človek dokonalý (2. Timotejovi 3,16–17). Prví veriaci vytrvávali v učení apoštolov a v spoločenstve, v lámaní chleba a v modlitbách (Skutky 2,42). To je meradlo.
 
-Neútočíme na nikoho, kto urobil tento krok, a nepochybujeme o jeho úprimnosti. Mnohí z nich reagujú na skutočné zlyhania a to treba najprv vypočuť. Chceme hovoriť pravdu v láske (Efezanom 4,15), s miernosťou a úctou (1. Petra 3,15).
+Neútočíme na nikoho, kto urobil tento krok, a nepochybujeme o jeho úprimnosti. Mnohí z nich reagujú na skutočné zlyhania a tie treba najprv vypočuť. Chceme hovoriť pravdu v láske (Efezanom 4,15), s miernosťou a úctou (1. Petra 3,15).
 
 Ak ste pocítili príťažlivosť starobylej cirkvi, čo presne ste hľadali?
 
