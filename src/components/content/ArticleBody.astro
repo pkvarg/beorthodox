@@ -22,6 +22,8 @@ type Props = HTMLAttributes<"article"> & {
   audioSrc?: string;
   /** Length of the recording, e.g. `4:15`. */
   audioDuration?: string;
+  /** Language and slug the view and plays are counted under. */
+  statsTarget?: { locale: string; slug: string };
   /** Show the note on which Bible translation is quoted. */
   scriptureNote?: boolean;
 };
@@ -36,6 +38,7 @@ const {
   audioSrc,
   audioDuration,
   scriptureNote = true,
+  statsTarget,
   class: className,
   ...rest
 } = Astro.props;
@@ -45,13 +48,22 @@ const t = useTranslations(localeFromUrl(Astro.url));
 ---
 
 {render && title && content && (
-  <article class:list={["article-body_wrap", className]} {...rest}>
+  <article
+    class:list={["article-body_wrap", className]}
+    data-stats-locale={statsTarget?.locale}
+    data-stats-slug={statsTarget?.slug}
+    {...rest}
+  >
     <nav class="article-body_pager is-top">
       <a class="article-body_back text-style-small" href={backHref} data-back>
         {backLabel}
       </a>
       {nextHref && (
-        <a class="article-body_next text-style-small" href={nextHref} rel="next">
+        <a
+          class="article-body_next text-style-small"
+          href={nextHref}
+          rel="next"
+        >
           {nextLabel} →
         </a>
       )}
@@ -86,7 +98,11 @@ const t = useTranslations(localeFromUrl(Astro.url));
         {backLabel}
       </a>
       {nextHref && (
-        <a class="article-body_next text-style-small" href={nextHref} rel="next">
+        <a
+          class="article-body_next text-style-small"
+          href={nextHref}
+          rel="next"
+        >
           {nextLabel} →
         </a>
       )}
@@ -95,6 +111,18 @@ const t = useTranslations(localeFromUrl(Astro.url));
 )}
 
 <script>
+  import { countEvent, trackAudio } from "@/scripts/stats.ts";
+
+  document
+    .querySelectorAll<HTMLElement>("[data-stats-slug]")
+    .forEach((article) => {
+      const { statsLocale: locale, statsSlug: slug } = article.dataset;
+      if (!locale || !slug) return;
+      countEvent("view", { locale, slug });
+      const audio = article.querySelector<HTMLAudioElement>("audio");
+      if (audio) trackAudio(audio, () => ({ locale, slug }));
+    });
+
   const cameFromThisSite =
     document.referrer !== "" &&
     new URL(document.referrer).origin === window.location.origin;

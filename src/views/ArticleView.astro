@@ -10,6 +10,7 @@ import { useTranslations } from "@/i18n/ui.ts";
 import {
   articleAudioUrl,
   articleHref,
+  articleSlug,
   categoryHref,
   findNextArticle,
   findTranslation,
@@ -48,6 +49,7 @@ const next = await findNextArticle(article);
         nextHref={next ? articleHref(next) : undefined}
         audioSrc={articleAudioUrl(article)}
         audioDuration={article.data.audio}
+        statsTarget={{ locale, slug: articleSlug(article) }}
       >
         <Content />
       </ArticleBody>

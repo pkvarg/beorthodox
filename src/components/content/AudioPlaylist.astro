@@ -6,6 +6,7 @@ import { useTranslations } from "@/i18n/ui.ts";
 import {
   articleAudioUrl,
   articleHref,
+  articleSlug,
   getAudioArticles,
 } from "@/utils/library.ts";
 
@@ -23,6 +24,7 @@ const tracks = (await getAudioArticles(locale)).map((article) => ({
   duration: article.data.audio,
   src: articleAudioUrl(article),
   href: articleHref(article),
+  slug: articleSlug(article),
   category: findCategory(article.data.category)?.name[locale] ?? "",
 }));
 const [firstTrack] = tracks;
@@ -49,6 +51,7 @@ const [firstTrack] = tracks;
             data-playlist-track={index}
             data-src={track.src}
             data-title={track.title}
+            data-slug={track.slug}
             aria-current={index === 0 ? "true" : undefined}
           >
             <span class="audio-playlist_number">{index + 1}</span>
@@ -72,6 +75,8 @@ const [firstTrack] = tracks;
 )}
 
 <script>
+  import { trackAudio } from "@/scripts/stats.ts";
+
   document
     .querySelectorAll<HTMLElement>(".audio-playlist_wrap")
     .forEach((playlist) => {
@@ -85,6 +90,13 @@ const [firstTrack] = tracks;
       if (!audio || !now || tracks.length === 0) return;
 
       let current = 0;
+      const locale = document.documentElement.lang.startsWith("sk")
+        ? "sk"
+        : "en";
+      trackAudio(audio, () => {
+        const slug = tracks[current]?.dataset.slug;
+        return slug ? { locale, slug } : undefined;
+      });
 
       const select = (index: number, play: boolean) => {
         const track = tracks[index];
