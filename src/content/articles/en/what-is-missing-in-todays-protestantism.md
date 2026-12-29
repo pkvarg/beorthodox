@@ -4,6 +4,7 @@ description: The Reformation recovered the gospel but left the church largely as
 category: assessing-the-present
 subcategory: What is missing in today’s Protestantism?
 order: 1
+audio: "6:01"
 ---
 
 So far this series has looked hard at the ancient churches. It would be unfair to stop there. People do not leave Protestant churches for no reason. If thousands of sincere believers walk out, something is missing in the place they walk out of.
