@@ -34,7 +34,7 @@ Witness Lee nazval tieto dve stránky právnou a organickou stránkou spasenia 
 Spasenie má minulosť, prítomnosť aj budúcnosť.
 
 - <strong class="article-body_accent">Boli sme spasení.</strong> „Milosťou ste spasení skrze vieru“ (Efezanom 2,8) hovorí o niečom, čo sa už stalo.
-- <strong class="article-body_accent">Sme spasovaní.</strong> „S bázňou a chvením uskutočňujte svoje spasenie. Lebo je to Boh, ktorý vo vás pôsobí“ (Filipanom 2,12–13).
+- <strong class="article-body_accent">Sme spasení.</strong> „S bázňou a chvením uskutočňujte svoje spasenie. Lebo je to Boh, ktorý vo vás pôsobí“ (Filipanom 2,12–13).
 - <strong class="article-body_accent">Budeme spasení.</strong> „Teraz je naše spasenie bližšie, ako keď sme uverili“ (Rimanom 13,11). Sme „strážení Božou mocou skrze vieru pre spasenie, pripravené zjaviť sa v posledný čas“ (1. Petra 1,5).
 
 <p class="article-body_highlight">Odpustenie je dokonané. Rast sa len začal.</p>
@@ -43,7 +43,7 @@ Spasenie má minulosť, prítomnosť aj budúcnosť.
 
 Ten, kto nás spasil, nás aj zachováva. „Ja im dávam večný život a nikdy nezahynú, ani ich nikto nevytrhne z mojej ruky“ (Ján 10,28). Môže ich „spasiť dokonale“, pretože „vždy žije, aby sa za nich prihováral“ (Hebrejom 7,25).
 
-A spasuje nás deň za dňom, z našej slabosti aj z našich ťažkostí, „skrze vašu modlitbu a prísun Ducha Ježiša Krista“ (Filipanom 1,19).
+A spasí nás tiež deň za dňom, z našej slabosti aj z našich ťažkostí, „skrze vašu modlitbu a prísun Ducha Ježiša Krista“ (Filipanom 1,19).
 
 Či sa dá spasenie stratiť a čo znamenajú ťažké miesta v Liste Hebrejom, je samostatná otázka. Venujeme sa jej v článku o raste v Kristovi.
 

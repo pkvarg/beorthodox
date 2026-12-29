@@ -13,7 +13,7 @@ It is true that some of these things are very old. But being old is not the same
 
 ## The first signs
 
-Even while the apostles lived, some wanted to stand above their brothers. John writes: “Diotrephes, who loveth to have the preeminence among them, receiveth us not” (3 John 9). He put out of the church those who would not follow him (3 John 10).
+Even while the apostles lived, some wanted to stand above their brothers. John writes: “Diotrephes, who loveth to have the preeminence among them, receiveth us not” (3 John 9). He would not receive the brethren himself, and those who wanted to, he forbade and cast out of the church (3 John 10).
 
 In Corinth the danger came from the other side. The believers lined up behind their favourite servants. “Every one of you saith, I am of Paul; and I of Apollos; and I of Cephas” (1 Corinthians 1:12). Paul’s answer was sharp: “Who then is Paul, and who is Apollos, but ministers by whom ye believed?” (1 Corinthians 3:5).
 

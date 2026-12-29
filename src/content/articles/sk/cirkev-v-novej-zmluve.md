@@ -51,11 +51,11 @@ Ignác bol medzi autormi svojej doby osamotený. Ostatní stále hovorili o doz
 
 Predstavte si zhromaždenie z Novej zmluvy. „Keď sa schádzate, <span class="article-body_accent">každý z vás má</span> žalm, má učenie, má jazyk, má zjavenie, má výklad. Všetko nech sa deje na budovanie“ (1. Korinťanom 14,26). „Lebo všetci môžete jeden po druhom prorokovať, aby sa všetci učili a všetci boli potešení“ (1. Korinťanom 14,31).
 
-Telo rastie tým, čo „poskytuje každý kĺb“ (Efezanom 4,16). <span class="article-body_accent">Učitelia a pastieri sú dané na to, aby vystrojili svätých, aby samotní svätí konali dielo (Efezanom 4,11–12).</span>
+Telo rastie tým, čo „poskytuje každý kĺb“ (Efezanom 4,16). <span class="article-body_accent">Učitelia a pastieri sú daní na to, aby vystrojili svätých, aby samotní svätí konali dielo (Efezanom 4,11–12).</span>
 
-<p class="article-body_highlight">Budovanie Tela nie je dielom niekoľkých obdarovaných mužov vpredu. Je dielom <u>každého údu</u>, ktorý prispieva „na budovanie seba samého v láske“ (Efezanom 4,16).</p>
+<p class="article-body_highlight">Budovanie Tela nie je dielom niekoľkých obdarovaných mužov vpredu. Je dielom <u>každého údu</u>: cez to, čím prispieva každý úd, telo rastie „na budovanie seba samého v láske“ (Efezanom 4,16).</p>
 
-Mnohí pastori dnes slúžia verne a vyčerpávajú sa. Problém nie je v ľuďoch. Je vo vzore, v ktorom jeden muž robí to, čo malo robiť celé telo, kým všetci ostatní počúvajú.
+Mnohí pastori dnes slúžia verne a vyčerpávajú sa. Problém nie je v ľuďoch. Je vo vzore, v ktorom jeden muž robí to, čo malo robiť celé telo, kým ostatní počúvajú.
 
 <p class="article-body_highlight">V Novej zmluve nikto neprišiel na zhromaždenie iba sa pozerať.</p>
 

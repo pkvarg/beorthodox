@@ -6,7 +6,7 @@ subcategory: "The Lord’s Recovery"
 order: 2
 ---
 
-<p class="article-body_note"><em>A word about the author. I meet with one of the local churches described in these articles, and have done so for almost two decades. In all that time nothing has ever set my mind or my heart against other Christians, their publications or their efforts. I am grateful for the ministry of Watchman Nee and Witness Lee, but I do not read it uncritically, and I read widely beyond it. The Body of Christ includes all the believers. What follows is written from the inside, but not as an advocate: the same measure this series applies to every church applies here too.</em></p>
+<p class="article-body_note"><em>A word about the author. I have met with one of the local churches described in these articles for almost two decades. In all that time my heart has not turned against other Christians, their publications or their work. I am grateful for the books of Watchman Nee and Witness Lee, but I do not read them uncritically, and I read widely beyond them. The Body of Christ includes all the believers. I am in regular contact with believers from many Christian groups. My aim is neither proselytising nor church tourism. It is the reality of the church, as far as by God’s grace we are willing to experience it. What follows is written from the inside. I try to apply the same measure this series applies to every church.</em></p>
 
 The articles before this one have been hard on the history of the church. Hierarchy grew, tradition was placed beside Scripture, the table became an altar. It would be easy to conclude that for most of two thousand years the truth was simply lost.
 

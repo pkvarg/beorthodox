@@ -53,7 +53,7 @@ Picture a New Testament meeting. “When ye come together, <span class="article-
 
 The body grows as “every joint supplieth” (Ephesians 4:16). <span class="article-body_accent">Teachers and shepherds are given to equip the saints, so that the saints themselves do the work (Ephesians 4:11–12).</span>
 
-<p class="article-body_highlight">The building of the Body is not the work of a few gifted men at the front. It is the work of <u>every member</u>, built up “unto the edifying of itself in love” (Ephesians 4:16).</p>
+<p class="article-body_highlight">The building of the Body is not the work of a few gifted men at the front. It is the work of <u>every member</u>: through what every part supplies, the body grows “unto the edifying of itself in love” (Ephesians 4:16).</p>
 
 Many pastors today serve faithfully and wear themselves out. The problem is not the people. It is a pattern in which one man does what the whole body was meant to do, while everyone else listens.
 

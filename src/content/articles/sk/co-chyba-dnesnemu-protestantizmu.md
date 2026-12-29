@@ -29,7 +29,7 @@ Hlbšou otázkou nie je veľkosť miestnosti. Máme pocit, že zhromaždenie je 
 
 Zhromaždenie, na ktorom sa zapája každý, potrebuje ľudí, ktorí prichádzajú s niečím. Keď Pavol hovorí „každý z vás má žalm, má učenie“ (1. Korinťanom 14,26), predpokladá, že si to priniesli z domu. „Kristovo slovo nech vo vás bohato prebýva … učte a napomínajte sa navzájom“ (Kolosanom 3,16). Slovo v nás musí prebývať skôr, než z nás môže vytekať.
 
-<p class="article-body_highlight">Aby sme mali také zhromaždenie, musíme byť pripravení: oživení v duchu, tráviť osobný čas s Pánom, v Biblii a usilovať sa o pravdu.</p>
+<p class="article-body_highlight">Aby sme mali také zhromaždenie, musíme byť pripravení: oživení v duchu, tráviť osobný čas s Pánom, v Biblii a hľadať pravdu.</p>
 
 ## Čo dnes chýba
 
@@ -45,7 +45,7 @@ Zhromaždenie, na ktorom sa zapája každý, potrebuje ľudí, ktorí prichádza
 
 ## Správna diagnóza, nesprávny liek
 
-Preto všetkých päť dôvodov, ktoré konvertiti uvádzajú a ktoré sme počuli v [prvom článku](/sk/kniznica/fenomen/preco-protestanti-prechadzaju-k-pravoslaviu-a-katolicizmu), znie pravdivo. Túžia po dejinách, po autorite, po úctivej bohoslužbe, po Pánovom stole, po hlbšom živote. Každý z týchto hladov ukazuje na niečo, čo protestantizmu naozaj chýba.
+Preto všetkých päť dôvodov, ktoré konvertiti uvádzajú a ktoré sme počuli v [prvom článku](/sk/kniznica/fenomen/preco-protestanti-prechadzaju-k-pravoslaviu-a-katolicizmu), znie pravdivo. Túžia po dejinách, po autorite, po úctivej bohoslužbe, po Pánovom stole, po hlbšom živote. Každý z týchto bodov ukazuje na niečo, čo protestantizmu naozaj chýba.
 
 Rím a Konštantínopol však na tento hlad neodpovedajú cirkvou Novej zmluvy. Odpovedajú staršou verziou toho istého problému: duchovenstvom nad ľudom, svätyňou namiesto živého tela, obradom namiesto vzájomného života. Z protestantského pastora sa stal „kňaz light“. Návrat k samotnému kňazovi to nevylieči.
 

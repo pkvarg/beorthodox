@@ -9,7 +9,7 @@ translationOf: whether-by-word
 
 „Preto, bratia, stojte pevne a držte sa podaní, ktorým ste boli naučení, či už slovom, alebo naším listom“ (2. Tesaloničanom 2,15).
 
-Pre rímskych katolíkov aj pravoslávnych je to jeden z najsilnejších veršov v Biblii. Zaslúži si starostlivú odpoveď, nie rýchlu.
+Pre rímskych katolíkov aj pravoslávnych je to jeden z najsilnejších veršov v Biblii. Zaslúži si starostlivú odpoveď, nie však rýchlu.
 
 ## Argument
 

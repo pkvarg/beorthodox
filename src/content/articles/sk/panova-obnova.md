@@ -7,7 +7,7 @@ order: 2
 translationOf: the-lords-recovery
 ---
 
-<p class="article-body_note"><em>Slovo o autorovi. Už takmer dve desaťročia sa stretávam s jednou z miestnych cirkví, o ktorých tieto články hovoria. Za celý ten čas nič nepostavilo moju myseľ ani moje srdce proti iným kresťanom, ich publikáciám či ich úsiliu. Som vďačný za službu Watchmana Neeho a Witnessa Leeho, ale nečítam ju nekriticky a čítam aj veľa iného. Kristovo telo zahŕňa všetkých veriacich. To, čo nasleduje, je napísané zvnútra, no nie ako obhajoba: rovnaké meradlo, aké táto séria používa pri každej cirkvi, platí aj tu.</em></p>
+<p class="article-body_note"><em>Slovo autora: Už takmer dve desaťročia sa stretávam s jednou z miestnych cirkví, o ktorých tieto články hovoria. Za celý ten čas sa moje srdce neobrátilo proti iným kresťanom, ich publikáciám či ich práci. Som vďačný za knihy Watchmana Nee a Witnessa Lee, ale nečítam ich nekriticky a čítam aj veľa iného. Kristovo telo zahŕňa všetkých veriacich. Mám pravidelný kontakt s veriacimi z rôznych kresťanských skupín. Mojím úsilím nie je prozelytovanie ani cirkevný turizmus. Je ním realita cirkvi v takej miere, v akej sme z Božej milosti ochotní ju zakúšať. To, čo nasleduje, je napísané zvnútra. Snažím sa použiť rovnaké meradlo, aké táto séria používa pri každej cirkvi.</em></p>
 
 Predchádzajúce články boli k dejinám cirkvi prísne. Rástla hierarchia, tradícia sa postavila vedľa Písma, stôl sa stal oltárom. Ľahko by sa dalo usúdiť, že po väčšinu dvoch tisícročí sa pravda jednoducho stratila.
 
@@ -19,7 +19,7 @@ Keď si Eliáš myslel, že zostal jediný verný, Pán mu odpovedal: „Ponecha
 
 Tak to bolo v každom období cirkvi. Akokoľvek temná bola doba a akokoľvek silný bol systém, Pán mal ľudí, ktorí Ho milovali nadovšetko. Nie každé Božie dieťa sa nechalo strhnúť odklonom. V listoch siedmim cirkvám Pán neopúšťa cirkev, ktorá zlyháva. Volá tých, ktorí sú v nej: „Tomu, kto víťazí“ (Zjavenie 2,7).
 
-Takí veriaci robili, čo mohli. Stretávali sa jednoducho, sami čítali Písma, milovali sa navzájom cez všetky hranice a snažili sa žiť ako údy jedného Tela pod jednou Hlavou. O mnohých z nich sa nikdy nepísalo. Iní sa v dejinách objavujú len ako heretici, výtržníci alebo poznámky pod čiarou. Pán ich však poznal.
+Takí veriaci robili, čo mohli. Stretávali sa jednoducho, sami čítali Písma, milovali sa navzájom cez všetky hranice a snažili sa žiť ako údy jedného Tela pod jednou Hlavou. O mnohých z nich sa nikdy nepísalo. Iní sa v dejinách objavujú len ako heretici, výtržníci alebo ako poznámky pod čiarou. Pán ich však poznal.
 
 <p class="article-body_highlight">Dejiny zapisujú najmä inštitúciu. Pán si zapisoval tých, ktorí Ho milovali.</p>
 

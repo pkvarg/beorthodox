@@ -9,7 +9,7 @@ audio: "5:37"
 
 “The disciples were called Christians first in Antioch” (Acts 11:26). Before the word was a label, it was a description: people who followed Christ.
 
-Today the word has many owners. Some say a Christian is someone baptised into the right church. Others say it is someone who accepts the right councils. So it is worth asking the Bible itself.
+Today the word has many owners. Some say a Christian is someone baptised into the right church. Others say it is someone who accepts the right councils or doctrines. So it is worth asking the Bible itself.
 
 ## What the Bible says
 

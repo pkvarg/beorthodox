@@ -28,7 +28,7 @@ The deeper question is not the size of the room. Do we have the sense that the m
 
 A meeting where everyone takes part needs people who come with something. When Paul says “every one of you hath a psalm, hath a doctrine” (1 Corinthians 14:26), he assumes they brought it from home. “Let the word of Christ dwell in you richly … teaching and admonishing one another” (Colossians 3:16). The word has to dwell in us before it can flow out of us.
 
-<p class="article-body_highlight">To have such a meeting, we need to be prepared: revived in spirit, spending personal time with the Lord, in the Bible, and pursuing the truth.</p>
+<p class="article-body_highlight">To have such a meeting, we need to be prepared: revived in spirit, spending personal time with the Lord, in the Bible, and seeking the truth.</p>
 
 ## What is missing today
 
@@ -44,7 +44,7 @@ A meeting where everyone takes part needs people who come with something. When P
 
 ## The right diagnosis, the wrong cure
 
-This is why the five reasons converts give, which we heard in the [first article](/library/the-phenomenon/why-protestants-are-turning-to-orthodoxy-and-catholicism), all ring true. They long for history, for authority, for reverent worship, for the Lord’s Table, for a deeper life. Each of these hungers points at something Protestantism really lacks.
+This is why the five reasons converts give, which we heard in the [first article](/library/the-phenomenon/why-protestants-are-turning-to-orthodoxy-and-catholicism), all ring true. They long for history, for authority, for reverent worship, for the Lord’s Table, for a deeper life. Each of these points to something Protestantism really lacks.
 
 But Rome and Constantinople do not answer that hunger with the church of the New Testament. They answer it with an older version of the same problem: a clergy above the people, a sanctuary instead of a living body, a ritual instead of mutual life. The Protestant pastor became a “priest-lite”. Going back to the priest himself does not cure that.
 

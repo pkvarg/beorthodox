@@ -45,7 +45,7 @@ Väčšinu svojich prvých troch storočí sa cirkev schádzala v domoch. Najst
 
 Áronove rúcha boli zhotovené „na slávu a na ozdobu“ (Exodus 28,2) a každá ich časť zobrazovala Krista. Teraz má ten obraz svoje naplnenie: „Máme veľkého veľkňaza, ktorý prešiel nebesami, Ježiša, Božieho Syna“ (Hebrejom 4,14).
 
-Aj Nová zmluva má odev, no nie je utkaný. „Lebo všetci, ktorí ste boli pokrstení do Krista, obliekli ste si Krista“ (Galaťanom 3,27). „Oblečte si teda … milosrdné srdce, láskavosť, pokoru mysle“ (Kolosanom 3,12). Jemné plátno nevesty „je spravodlivosť svätých“ (Zjavenie 19,8).
+Aj Nová zmluva má odev, no nie je utkaný. „Lebo všetci, ktorí ste boli pokrstení do Krista, obliekli ste si Krista“ (Galaťanom 3,27). „Oblečte si teda … milosrdné srdce, láskavosť, pokoru mysle“ (Kolosanom 3,12). Jemné ľanové rúcho nevesty „je spravodlivosť svätých“ (Zjavenie 19,8).
 
 <p class="article-body_highlight">Každý veriaci je kňaz a každý veriaci je oblečený do Krista. Neexistuje žiadna vrstva v rúchach.</p>
 

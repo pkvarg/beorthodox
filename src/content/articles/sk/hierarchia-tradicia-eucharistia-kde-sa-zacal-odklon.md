@@ -13,7 +13,7 @@ Je pravda, že niektoré z týchto vecí sú veľmi staré. No byť starý nezn
 
 ## Prvé znaky
 
-Už za života apoštolov chceli niektorí stáť nad svojimi bratmi. Ján píše: „Diotrefes, ktorý rád má medzi nimi prvenstvo, nás neprijíma“ (3. Jána 9). Tých, ktorí ho nechceli nasledovať, vyháňal z cirkvi (3. Jána 10).
+Už za života apoštolov chceli niektorí stáť nad svojimi bratmi. Ján píše: „Diotrefes, ktorý rád má medzi nimi prvenstvo, nás neprijíma“ (3. Jána 9). Sám neprijímal bratov a tým, ktorí ich chceli prijať, v tom bránil a vyháňal ich z cirkvi (3. Jána 10).
 
 V Korinte prišlo nebezpečenstvo z opačnej strany. Veriaci sa zoradili za svojich obľúbených služobníkov. „Každý z vás hovorí: Ja som Pavlov, ja Apollov, ja Kéfasov“ (1. Korinťanom 1,12). Pavlova odpoveď bola ostrá: „Kto je teda Pavol a kto je Apollo, ak nie služobníci, skrze ktorých ste uverili?“ (1. Korinťanom 3,5).
 

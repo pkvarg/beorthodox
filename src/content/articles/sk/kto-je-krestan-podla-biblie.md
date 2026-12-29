@@ -9,7 +9,7 @@ translationOf: what-is-a-christian-according-to-the-bible
 
 „Učeníci boli po prvý raz nazvaní kresťanmi v Antiochii“ (Skutky 11,26). Skôr než sa to slovo stalo nálepkou, bolo opisom: ľudia, ktorí nasledovali Krista.
 
-Dnes si to slovo privlastňujú mnohí. Jedni hovoria, že kresťan je ten, kto bol pokrstený do správnej cirkvi. Iní, že je to ten, kto prijíma správne koncily. Preto sa oplatí spýtať samotnej Biblie.
+Dnes si to slovo privlastňujú mnohí. Jedni hovoria, že kresťan je ten, kto bol pokrstený do správnej cirkvi. Iní, že je to ten, kto prijíma správne koncily alebo doktríny. Preto sa oplatí spýtať samotnej Biblie.
 
 ## Čo hovorí Biblia
 
@@ -40,7 +40,7 @@ Siedmy koncil v roku 787 vyhlásil, že ikony treba uctievať, a odsúdil týc
 
 Postavte to vedľa Písma. „Neurobíš si nijaký vytesaný obraz … Nebudeš sa im klaňať“ (Exodus 20,4–5). „Dieťatká, chráňte sa pred modlami“ (1. Jána 5,21).
 
-Nech si o ikonách myslí ktokoľvek čokoľvek, tu koncil žiada viac, než žiada Biblia. Ak je jeho prijatie podmienkou toho, aby bol niekto pravým kresťanom, potom by <span class="article-body_accent">neobstáli ani samotní apoštoli.</span> Nikto z nich nikdy neuctieval ikonu.
+Nech si o ikonách myslí ktokoľvek čokoľvek, tu koncil žiada viac, než žiada Biblia. Ak je jeho prijatie podmienkou toho, aby bol niekto pravým kresťanom, potom by <span class="article-body_accent">neobstáli ani samotní apoštoli.</span> Nikto z nich nikdy neuctieval ikony.
 
 ## Plot a dvere
 
@@ -70,4 +70,4 @@ Sú aj kresťania, na ktorých je ovocie ťažko vidieť. Niektorí sa vrátili 
 
 <p class="article-body_highlight">Rast učeníka patrí k tomu, čo znamená byť kresťanom. Nie je podmienkou spasenia.</p>
 
-K týmto otázkam sa vrátime v neskoršom článku: znaky nového života, učeníctvo, odpadnutie, či sa dá spasenie stratiť a čo musíme naozaj veriť.
+K týmto otázkam sa vrátime v neskoršom článku: znaky nového života, učeníctvo, odpadnutie, či sa dá spasenie stratiť a čomu musíme naozaj veriť.
