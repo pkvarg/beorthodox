@@ -88,7 +88,7 @@ Nee varoval práve pred tým. Pôdou cirkvi je mesto, nie dielo, služba ani hnu
 
 ## To isté meradlo pre všetkých
 
-Nič z toho nepíšeme preto, aby sme odmietli službu Neeho a Leeho. Veľa z nej je bohaté a táto séria z nej otvorene čerpala.
+Nič z toho nepíšeme preto, aby sme odmietli službu Nee a Lee. Veľa z nej je bohaté a táto séria z nej otvorene čerpala.
 
 Skúška, ktorá platí pre Rím, pre Konštantínopol a pre každú protestantskú denomináciu, však platí aj tu. Cirkev sú veriaci v meste, spojení s Kristom, Hlavou, ktorí sa navzájom prijímajú, ako ich prijal Kristus. Každé hnutie je len také zdravé, nakoľko je ochotné nechať sa týmto merať.
 

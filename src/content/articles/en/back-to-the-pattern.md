@@ -8,7 +8,7 @@ order: 2
 
 This series began with a question. Many people today are hungry for the church. Is the answer to that hunger the oldest institution, or the original pattern given in Scripture?
 
-We have looked at the ancient churches, at Protestantism, and at a movement that set out to recover the New Testament church. We found the same thing again and again: real hunger, real failures, and the temptation to answer them with something other than Christ and His word.
+We have looked at the ancient churches, at Protestantism, and at the Lord’s recovery, which seeks to return to the New Testament church. We found the same thing again and again: real hunger, real failures, and the temptation to answer them with something other than Christ and His word.
 
 So what does it look like to go back to the pattern, not in theory, but this week?
 
@@ -54,6 +54,7 @@ You do not need to wait for anyone.
 3. Open your home, or go to theirs. Read the Bible together and pray.
 4. As you meet, learn from the Scriptures to remember the Lord at His Table, as the first believers did: not as a private group, but as an expression of the one Body, in fellowship with other believers in your city and, where you can, with the help of more experienced brothers and sisters.
 5. Keep your door open to every believer, and your heart open wider still.
+6. Remember that this is the Lord’s work, not a human work. Do not refuse help from those with more experience.
 
 That is how Anna, Tom and Maria became a church to one another. It is how the church in Jerusalem lived, from house to house. It can be how you live, starting this week.
 

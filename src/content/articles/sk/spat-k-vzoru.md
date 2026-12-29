@@ -9,7 +9,7 @@ translationOf: back-to-the-pattern
 
 Táto séria sa začala otázkou. Mnohí ľudia dnes túžia po cirkvi. Je odpoveďou na tento hlad najstaršia inštitúcia, alebo pôvodný vzor daný v Písme?
 
-Pozreli sme sa na starobylé cirkvi, na protestantizmus a na hnutie, ktoré sa usilovalo znovu objaviť cirkev Novej zmluvy. Stále znova sme nachádzali to isté: skutočný hlad, skutočné zlyhania a pokušenie odpovedať na ne niečím iným než Kristom a Jeho slovom.
+Pozreli sme sa na starobylé cirkvi, na protestantizmus a na Pánovu obnovu, ktorá sa usiluje vrátiť k cirkvi Novej zmluvy. Stále znova sme nachádzali to isté: skutočný hlad, skutočné zlyhania a pokušenie odpovedať na ne niečím iným než Kristom a Jeho slovom.
 
 Ako teda vyzerá návrat k vzoru, nie v teórii, ale ešte tento týždeň?
 
@@ -50,11 +50,12 @@ Preto prijímame každého veriaceho, ako Kristus prijal nás (Rimanom 15,7): br
 
 Nemusíte na nikoho čakať.
 
-1. Trávte sami čas s Pánom, v Jeho slove a v modlitbe, každý deň.
-2. Nájdite jedného alebo dvoch ďalších veriacich vo svojom okolí: suseda, kolegu, priateľa.
-3. Otvorte svoj domov alebo choďte k nim. Čítajte spolu Bibliu a modlite sa.
-4. Keď sa schádzate, učte sa z Písma pripomínať si Pána pri Jeho stole, ako to robili prví veriaci: nie ako uzavretá skupina, ale ako vyjadrenie jedného Tela, v spoločenstve s ďalšími veriacimi vo vašom meste, a kde sa dá, s pomocou skúsenejších bratov a sestier.
-5. Majte dvere otvorené pre každého veriaceho a srdce otvorené ešte viac.
+1. Trávte sami čas s Pánom, v Jeho slove a v modlitbe, každý deň.
+2. Nájdite jedného alebo dvoch ďalších veriacich vo svojom okolí: suseda, kolegu, priateľa.
+3. Otvorte svoj domov alebo choďte k nim. Čítajte spolu Bibliu a modlite sa.
+4. Keď sa schádzate, učte sa z Písma pripomínať si Pána pri Jeho stole, ako to robili prví veriaci: nie ako uzavretá skupina, ale ako vyjadrenie jedného Tela, v spoločenstve s ďalšími veriacimi vo vašom meste, a kde sa dá, s pomocou skúsenejších bratov a sestier.
+5. Majte dvere otvorené pre každého veriaceho a srdce otvorené ešte viac.
+6. Pamätajte, že ide o dielo Pána, nie o ľudské dielo. Nebráňte sa prijímať pomoc od skúsenejších.
 
 Tak sa Anna, Tomáš a Mária stali jeden pre druhého cirkvou. Tak žila cirkev v Jeruzaleme, z domu do domu. Tak môžete žiť aj vy, počnúc týmto týždňom.
 

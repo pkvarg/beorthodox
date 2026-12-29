@@ -7,7 +7,7 @@ order: 4
 translationOf: a-century-old-and-still-unknown
 ---
 
-Prví veriaci v Číne sa začali stretávať ako cirkev vo svojom meste na začiatku 20. rokov minulého storočia. Miestne cirkvi pod službou Watchmana Neeho a Witnessa Leeho teda existujú asi sto rokov. Dnes sú v mnohých krajinách na všetkých kontinentoch.
+Prví veriaci v Číne sa začali stretávať ako cirkev vo svojom meste na začiatku 20. rokov minulého storočia. Miestne cirkvi pod službou Watchmana Nee a Witnessa Lee teda existujú asi sto rokov. Dnes sú v mnohých krajinách na všetkých kontinentoch.
 
 A predsa o nich mnohí kresťania nikdy nepočuli. Znie im to ako niečo nové, možno trochu zvláštne.
 
@@ -16,7 +16,7 @@ A predsa o nich mnohí kresťania nikdy nepočuli. Znie im to ako niečo nové
 Tí, ktorí o týchto cirkvách počuli, zvyčajne počuli jedno z mála vecí.
 
 - <strong class="article-body_accent">„Je to sekta.“</strong> Skupinu, ktorá sa stretáva sama a nemá známe meno, rýchlo nazvú sektárskou.
-- <strong class="article-body_accent">„Nasledujú človeka.“</strong> Hovorí sa o nich, že nasledujú Watchmana Neeho alebo Witnessa Leeho, hoci obaja zomreli pred desaťročiami.
+- <strong class="article-body_accent">„Nasledujú človeka.“</strong> Hovorí sa o nich, že nasledujú Watchmana Nee alebo Witnessa Lee, hoci obaja zomreli pred desaťročiami.
 - <strong class="article-body_accent">„Propagujú jednu službu.“</strong> Kritizujú ich za to, že čítajú, citujú a šíria knihy týchto dvoch bratov viac než všetky ostatné.
 
 Niektoré z týchto otázok sú oprávnené a ďalšie články sa na ne úprimne pozrú. Jedna vec je však jednoducho nedorozumenie: nie je to nič nové. Je to staré sto rokov. Nové je to len pre tých, ktorí sa s tým nikdy nestretli.
@@ -33,7 +33,7 @@ To môže sťažiť rozhovor. Mladý veriaci, ktorý počul len to, že denomin�
 
 Aj slovo „kresťanstvo“ sa niekedy používa takto: nie pre ľudí, ktorí veria v Krista, ale pre upadnutý náboženský systém, mŕtvy a organizovaný. V týchto článkoch sa snažíme tie dve veci držať od seba. Kritizujeme systémy, ale naši bratia a sestry sú všade: vo farnostiach, v slobodných cirkvách, v domácich skupinkách aj v kláštoroch.
 
-<p class="article-body_highlight">Aby sme vedeli, prečo je obnova potrebná, pomáha poznať kresťanov, ktorým mala slúžiť.</p>
+<p class="article-body_highlight">Kto chce pochopiť, prečo je obnova potrebná, musí poznať kresťanov, ktorým má slúžiť.</p>
 
 Aj preto sa táto séria pozerá tak široko na to, čo sa deje medzi kresťanmi: nie aby obhajovala nejaký systém, ale aby nikto nesúdil Boží ľud podľa počutia.
 
@@ -88,7 +88,7 @@ Mnohí majú skutočné bremeno kázať evanjelium: susedom, kolegom, rodinám a
 
 Nie je tu členstvo. Nie je zoznam, ktorý treba podpísať, kurz, ktorý treba absolvovať, kým niekam patríte, ani obrad prijatia.
 
-Dôvod je jednoduchý. Koho prijal Kristus, ten už do cirkvi patrí, či niekedy príde na zhromaždenie, alebo nie. „Pán pridával k cirkvi denne tých, ktorí mali byť spasení“ (Skutky 2,47). Nikto iný nikoho nepridáva. „Preto prijímajte jeden druhého, ako aj Kristus prijal nás“ (Rimanom 15,7).
+Dôvod je jednoduchý. Koho prijal Kristus, ten už do cirkvi patrí, či niekedy príde na zhromaždenie, alebo nie. „Pán pridával k cirkvi denne tých, ktorí mali byť spasení“ (Skutky 2,47). Pridáva Pán, nie my. „Preto prijímajte jeden druhého, ako aj Kristus prijal nás“ (Rimanom 15,7).
 
 Keď sa teda niekto spýta: „Do ktorej cirkvi chodíš?“, veriaci z miestnych cirkví môže trochu nemotorne odpovedať: „Do cirkvi nechodíme. My sme cirkev.“
 

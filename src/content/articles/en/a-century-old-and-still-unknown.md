@@ -32,7 +32,7 @@ That can make conversation hard. A young believer who has only heard that the de
 
 Even the word “Christianity” is sometimes used this way: not for the people who believe in Christ, but for a degraded religious system, dead and organised. In these articles we try to keep the two apart. We are critical of systems, but our brothers and sisters are found everywhere: in parishes, in free churches, in house groups and in monasteries.
 
-<p class="article-body_highlight">To know why the recovery is needed, it helps to know the Christians it was meant to serve.</p>
+<p class="article-body_highlight">Whoever wants to understand why the recovery is needed must know the Christians it is meant to serve.</p>
 
 That is one reason this series looks so widely at what happens among Christians: not to defend a system, but so that no one judges the people of God from hearsay.
 
@@ -87,7 +87,7 @@ To an outsider this can look like recruitment, as though a new movement wants ev
 
 There is no membership. There is no list to sign, no course to complete before you belong, and no ceremony of acceptance.
 
-The reason is simple. Whoever Christ has received already belongs to the church, whether or not he ever comes to a meeting. “The Lord added to the church daily such as should be saved” (Acts 2:47). No one else adds anyone. “Wherefore receive ye one another, as Christ also received us” (Romans 15:7).
+The reason is simple. Whoever Christ has received already belongs to the church, whether or not he ever comes to a meeting. “The Lord added to the church daily such as should be saved” (Acts 2:47). The Lord adds, not we. “Wherefore receive ye one another, as Christ also received us” (Romans 15:7).
 
 So when someone asks, “Which church do you go to?”, a believer in the local churches may answer, a little awkwardly: “We don’t go to church. We are the church.”
 

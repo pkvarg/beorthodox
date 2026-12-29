@@ -7,7 +7,7 @@ order: 5
 translationOf: when-good-things-go-too-far
 ---
 
-Tento článok nie je útok. Povedali sme, čo si na službe Watchmana Neeho a Witnessa Leeho vážime, a myslíme to vážne. Séria, ktorá meria Rím, Konštantínopol aj protestantské cirkvi Novou zmluvou, však nemôže prestať merať, keď príde k ľuďom, ktorých miluje.
+Tento článok nie je útok. Povedali sme, čo si na službe Watchmana Nee a Witnessa Lee vážime, a myslíme to vážne. Séria, ktorá meria Rím, Konštantínopol aj protestantské cirkvi Novou zmluvou, však nemôže prestať merať, keď príde k ľuďom, ktorých miluje.
 
 To, čo nasleduje, sa nedeje v každej miestnej cirkvi a nikto nie je povinný tomu veriť. Môže sa to však stať, a keď sa to stane, môže to napáchať skutočnú škodu.
 
@@ -16,8 +16,8 @@ To, čo nasleduje, sa nedeje v každej miestnej cirkvi a nikto nie je povinný
 Za tie roky sa v miestnych cirkvách ustálili niektoré spôsoby vyjadrovania. Za každým je pravda. Každý sa dá povedať aj tak, že vylúči druhých.
 
 - <strong class="article-body_accent">Služba veku.</strong> Witness Lee učil, že v každom veku má Pán jednu vedúcu službu a že v tomto veku je to služba nesená v obnove. Ak to človek drží v pokore, je to spôsob, ako povedať: „Táto služba nám pomohla vidieť Pánov súčasný pohyb.“ Ak to povie výlučne, stane sa z toho: „Kto nenasleduje túto službu, nenasleduje Pána.“
-- <strong class="article-body_accent">Jedna publikácia.</strong> Cirkvi boli povzbudzované používať publikácie tejto jednej služby, aby všetci hovorili to isté. Brožúra Living Stream Ministry z roku 2005 to vysvetlila a nazvala to spoločenstvom, nie príkazom. Ak sa to berie ako spoločenstvo, je to voľba. Ak sa to berie ako pravidlo, robí to podozrivou každú inú kresťanskú knihu.
-- <strong class="article-body_accent">Jediný výraz.</strong> O obnove sa niekedy hovorí, akoby ona sama bola dnes Kristovým telom na zemi, a o iných veriacich ako o tých, ktorí „ešte nevideli“. Pravdou za tým je, že cirkev je jedna. Ak sa to povie výlučne, z jednej cirkvi sa potichu stane jedna skupina.
+- <strong class="article-body_accent">Jedna publikácia.</strong> Cirkvi boli povzbudzované používať publikácie tejto jednej služby, aby všetci hovorili to isté. Brožúra Living Stream Ministry z roku 2005 to vysvetlila a nazvala to spoločenstvom, nie príkazom. Ak sa to berie ako spoločenstvo, je to voľba. Ak sa to berie ako pravidlo, robí to každú inú kresťanskú knihu podozrivou.
+- <strong class="article-body_accent">Jedno vyjadrenie.</strong> O obnove sa niekedy hovorí, akoby ona sama bola dnes Kristovým telom na zemi, a o iných veriacich ako o tých, ktorí „ešte neuvideli“. Pravdou za tým je, že cirkev je jedna. Ak sa to povie výlučne, z jednej cirkvi sa potichu stane jedna skupina.
 
 <p class="article-body_highlight">Pravda držaná v pokore pomáha. Tá istá pravda držaná výlučne rozdeľuje.</p>
 
@@ -43,7 +43,7 @@ To, čo si ctíme, však nesmie byť nikdy vnucované. Žiadny výraz, žiadna p
 
 ## Keď slová škodia
 
-Je tu aj varovanie pre všetkých zvonku.
+Je tu však aj neslávne smutná história.
 
 Miestne cirkvi sa niekedy súdili s kresťanskými autormi, ktorí ich nazvali sektou. Bolo to posledné východisko, keď boli pokusy hovoriť s autormi a vydavateľmi odmietnuté. A malo to svoj dôvod. V Číne sa kniha, ktorá mala ospravedlniť celoštátnu kampaň proti týmto cirkvám, opierala o americkú knihu, ktorá ich nazvala sektou. Členovia prišli o prácu, viac než dvetisíc ich zatkli a mnohí dostali dlhé tresty väzenia.
 

@@ -1,19 +1,19 @@
 ---
-title: "Bližší pohľad na službu Watchmana Neeho a Witnessa Leeho"
-description: Čo prináša služba Watchmana Neeho a Witnessa Leeho dnešnej cirkvi a prečo je také ťažké pomenovať cirkvi, ktoré ju nasledujú.
+title: "Bližší pohľad na službu Watchmana Nee a Witnessa Lee"
+description: Čo prináša služba Watchmana Nee a Witnessa Lee dnešnej cirkvi a prečo je také ťažké pomenovať cirkvi, ktoré ju nasledujú.
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 3
 translationOf: the-ministry-of-watchman-nee-and-witness-lee
 ---
 
-Pozrime sa bližšie na to, čo nám prináša služba Watchmana Neeho a Witnessa Leeho. Najprv však praktická otázka, na ktorú skôr či neskôr narazí každý, kto sa s týmito cirkvami stretáva: ako ich nazvať?
+Pozrime sa bližšie na to, čo nám prináša služba Watchmana Nee a Witnessa Lee. Najprv však praktická otázka, na ktorú skôr či neskôr narazí každý, kto sa s týmito cirkvami stretáva: ako ich nazvať?
 
 ## Cirkev bez mena
 
 Cirkvi, ktoré nasledujú túto službu, nemajú vlastné meno. Každá sa nazýva jednoducho cirkev vo svojom meste: cirkev v New Yorku, cirkev v Londýne, cirkev v Bratislave. Keď hovoria o celom diele, hovoria, že sú v Pánovej obnove.
 
-V praxi je to ťažšie, než sa zdá. Predstavte si člena jednej z týchto cirkví, ktorý sa prvý raz stretne s inými kresťanmi.
+V praxi je to ťažšie, než sa zdá. Predstavte si veriaceho z jednej z týchto cirkví, ktorý sa prvý raz stretne s inými kresťanmi.
 
 „Do ktorej cirkvi patríš?“
 
@@ -27,9 +27,9 @@ Takú odpoveď neprijmú, pretože sme si všetci zvykli na mená a denomináci
 
 Ani to neprijmú. Skôr či neskôr niekto nájde na knihách meno Living Stream Ministry. „To nie je meno našej cirkvi,“ vysvetľuje veriaci. „To je vydavateľ služby, ktorú nasledujeme.“
 
-„Takže je to cirkev Watchmana Neeho. Cirkev Witnessa Leeho.“
+„Takže je to cirkev Watchmana Nee. Cirkev Witnessa Lee.“
 
-„Nie je to cirkev Watchmana Neeho ani cirkev Witnessa Leeho. Je to Kristova cirkev.“
+„Nie je to cirkev Watchmana Nee ani cirkev Witnessa Lee. Je to Kristova cirkev.“
 
 <p class="article-body_highlight">Zdá sa, že v mysliach ľudí nikto neunikne nálepke.</p>
 
@@ -37,7 +37,7 @@ Ak veriaci prizná, že nasleduje túto službu, ďalšia nálepka je pripraven�
 
 Ľudia sa teda zhodnú na „hnutí miestnych cirkví“. Ani za hnutie sa miestne cirkvi nepovažujú. Povedali by, že sú jednoducho cirkev, ktorá sa stretáva na pôde mesta.
 
-Aby sme však o nich vôbec mohli písať, aj v týchto článkoch, potrebujeme nejako povedať, koho máme na mysli. Budeme preto hovoriť o <span class="article-body_accent">miestnych cirkvách pod službou Watchmana Neeho a Witnessa Leeho</span>. Nie je to meno cirkvi. Je to len spôsob, ako jasne povedať, o kom hovoríme.
+Aby sme však o nich vôbec mohli písať, aj v týchto článkoch, potrebujeme nejako povedať, koho máme na mysli. Budeme preto hovoriť o <span class="article-body_accent">miestnych cirkvách pod službou Watchmana Nee a Witnessa Lee</span>. Nie je to meno cirkvi. Je to len spôsob, ako jasne povedať, o kom hovoríme.
 
 ## Čo nám táto služba prináša
 

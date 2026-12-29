@@ -93,7 +93,7 @@ Sem patria ťažké miesta z Listu Hebrejom. „Nemožné je tých, ktorí boli
 
 ### Dar a prázdna ruka
 
-Stojí za to všimnúť si jeden vzorec. Tí, ktorí učia, že sa spasenie dá stratiť, často skončia pri budovaní niečoho, čím by si ho udržali: systému vlastných pravidiel alebo života závislého od sviatostí a od toho, čo povie kňaz. Spasenie sa stáva niečím, čo treba udržiavať.
+Stojí za to všimnúť si jeden vzorec. Tí, ktorí učia, že sa spasenie dá stratiť, často skončia pri budovaní niečoho, čím by si ho udržali: systému vlastných pravidiel alebo života závislého od sviatostí a od toho, čo povie kňaz alebo pastor. Spasenie sa stáva niečím, čo treba udržiavať.
 
 Často sa to predstavuje ako pokora. „Kto som ja, aby som povedal, že som spasený?“ Môže to však byť opak pokory. Zaobchádza sa s Božím darom ako s mzdou, ktorú si treba stále zarábať.
 

@@ -42,7 +42,7 @@ But what is honoured must never be forced. No phrase, no publication and no view
 
 ## When words do damage
 
-There is also a warning here for everyone outside.
+But there is also a sad and inglorious history.
 
 The local churches have at times gone to court against Christian authors who called them a cult. That was a last resort, after attempts to speak with the authors and publishers had been rebuffed. And it had a reason. In China, a book written to justify a nationwide campaign against these churches drew on an American book that called them a cult. Members lost their jobs, more than two thousand were arrested, and many received long prison sentences.
 

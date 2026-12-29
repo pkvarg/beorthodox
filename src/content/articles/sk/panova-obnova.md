@@ -1,6 +1,6 @@
 ---
 title: "Pánova obnova"
-description: V každom temnom období mal Pán ľudí, ktorí Ho milovali a praktizovali z cirkvi, čo mohli. V minulom storočí sa to znovu začalo v Číne cez Watchmana Neeho a pokračovalo cez Witnessa Leeho.
+description: V každom temnom období mal Pán ľudí, ktorí Ho milovali a praktizovali z cirkvi, čo mohli. V minulom storočí sa to znovu začalo v Číne cez Watchmana Nee a pokračovalo cez Witnessa Lee.
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 2
@@ -60,7 +60,7 @@ Každý kresťan skôr či neskôr pocíti, čo rozdelenie stojí: dvaja veriaci
 
 ## Witness Lee
 
-Neeho služba sa jeho uväznením neskončila.
+Nee služba sa jeho uväznením neskončila.
 
 Witness Lee sa narodil v roku 1905 na severe Číny a spasený bol v roku 1925. Na začiatku 30. rokov začal pracovať s Watchmanom Neem a stal sa jedným z jeho najbližších spolupracovníkov. V roku 1949, keď sa moci ujímali komunisti, ho Nee poslal na Taiwan, kde sa cirkvi rýchlo rozmnožili. V roku 1962 sa presťahoval do Spojených štátov a odtiaľ sa cirkvi rozšírili do mnohých krajín.
 

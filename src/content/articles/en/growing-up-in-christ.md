@@ -92,7 +92,7 @@ The hard passages in Hebrews belong here. “It is impossible for those who were
 
 ### The gift and the empty hand
 
-There is a pattern worth noticing. Those who teach that salvation can be lost often end up building something to hold on to it: a system of rules of their own, or a life dependent on sacraments and on what a priest says. Salvation becomes something to be maintained.
+There is a pattern worth noticing. Those who teach that salvation can be lost often end up building something to hold on to it: a system of rules of their own, or a life dependent on sacraments and on what a priest or pastor says. Salvation becomes something to be maintained.
 
 It is often presented as humility. “Who am I to say that I am saved?” But it can be the opposite of humility. It treats God’s gift as a wage that must keep being earned.
 
