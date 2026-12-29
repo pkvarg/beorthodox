@@ -4,6 +4,7 @@ description: Čo prináša služba Watchmana Nee a Witnessa Lee dnešnej cirkvi
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 3
+audio: "4:36"
 translationOf: the-ministry-of-watchman-nee-and-witness-lee
 ---
 

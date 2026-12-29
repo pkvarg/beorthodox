@@ -4,6 +4,7 @@ description: Čo sa deje roky potom, ako sa niekto pripojí k starobylej cirkvi
 category: assessing-the-present
 subcategory: "Po obrátení: spokojnosť, alebo 7- až 10-ročný cyklus?"
 order: 6
+audio: "5:55"
 translationOf: after-conversion
 ---
 

@@ -4,6 +4,7 @@ description: Môže Biblia bez pápeža znamenať čokoľvek, čo chceme? Písmo
 category: the-question-of-authority
 subcategory: Má Biblia hranicu a riadiacu víziu?
 order: 3
+audio: "5:27"
 translationOf: is-there-a-boundary-and-a-governing-vision-in-the-bible
 ---
 

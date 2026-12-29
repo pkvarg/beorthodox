@@ -4,6 +4,7 @@ description: Spasenie nie je len to, že nám Boh odpúšťa. Je to aj to, že B
 category: the-biblical-foundation
 subcategory: Čo znamená byť spasený?
 order: 2
+audio: "5:33"
 translationOf: what-is-it-to-be-saved
 ---
 

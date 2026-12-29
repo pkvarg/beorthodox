@@ -4,6 +4,7 @@ description: Nie ten, kto prijíma zoznam koncilov, ale ten, kto sa narodil z B
 category: the-biblical-foundation
 subcategory: Kto je kresťan podľa Biblie?
 order: 1
+audio: "7:24"
 translationOf: what-is-a-christian-according-to-the-bible
 ---
 

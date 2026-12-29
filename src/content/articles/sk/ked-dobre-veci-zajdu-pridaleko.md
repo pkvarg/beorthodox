@@ -4,6 +4,7 @@ description: Nie útok, ale úprimné slovo. Niektoré tvrdenia, ktoré zaznieva
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 5
+audio: "6:31"
 translationOf: when-good-things-go-too-far
 ---
 

@@ -4,6 +4,7 @@ description: Najsilnejší verš v prospech nepísanej Tradície vedľa Písma,
 category: the-deviation
 subcategory: "Hierarchia, tradícia, eucharistia: kde sa začal odklon"
 order: 2
+audio: "8:23"
 translationOf: whether-by-word
 ---
 

@@ -4,6 +4,7 @@ description: Výčitka súkromného výkladu, čo je na nej pravdivé a prečo 
 category: the-question-of-authority
 subcategory: Je každý protestant sám sebe pápežom?
 order: 2
+audio: "5:22"
 translationOf: is-every-protestant-his-own-pope
 ---
 

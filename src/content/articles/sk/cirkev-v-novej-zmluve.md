@@ -4,6 +4,7 @@ description: Ako sa schádzali prví kresťania. Po domoch, ako kňazstvo bratov
 category: the-biblical-foundation
 subcategory: Cirkev v Novej zmluve
 order: 3
+audio: "8:30"
 translationOf: the-church-in-the-new-testament
 ---
 

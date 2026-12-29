@@ -4,6 +4,7 @@ description: Miestne cirkvi sa stretávajú už sto rokov, a predsa o nich mno
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 4
+audio: "9:27"
 translationOf: a-century-old-and-still-unknown
 ---
 

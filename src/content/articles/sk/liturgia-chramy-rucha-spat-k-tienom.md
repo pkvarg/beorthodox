@@ -4,6 +4,7 @@ description: Posvätné budovy, kňazské rúcha a obradné obete patria k tie
 category: the-deviation
 subcategory: "Liturgia, chrámy, rúcha: späť k tieňom"
 order: 3
+audio: "11:11"
 translationOf: liturgy-temples-vestments-back-to-the-shadows
 ---
 

@@ -3,6 +3,7 @@ title: Čo je cirkev?
 description: Nie najstaršia inštitúcia, ale živí ľudia spojení s Kristom, v univerzálnej cirkvi aj v cirkvi svojho mesta.
 category: who-are-we
 order: 1
+audio: "2:54"
 translationOf: what-is-the-church
 ---
 

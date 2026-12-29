@@ -4,6 +4,7 @@ description: Znaky nového života, prečo toľko veriacich nikdy nedorastie, č
 category: the-way-forward
 subcategory: "Rast v Kristovi: znaky, učeníctvo, odpadnutie a istota"
 order: 1
+audio: "16:27"
 translationOf: growing-up-in-christ
 ---
 

@@ -4,6 +4,7 @@ description: Reformácia znovu objavila evanjelium, no cirkev nechala väčšino
 category: assessing-the-present
 subcategory: Čo chýba dnešnému protestantizmu?
 order: 1
+audio: "7:12"
 translationOf: what-is-missing-in-todays-protestantism
 ---
 

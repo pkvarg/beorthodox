@@ -4,6 +4,7 @@ description: Cirkev Písma prijala a uznala. Nenapísala ich a nestojí nad ni
 category: the-question-of-authority
 subcategory: „Kto vám dal Bibliu? Cirkev!“
 order: 1
+audio: "6:09"
 translationOf: who-gave-you-the-bible
 ---
 

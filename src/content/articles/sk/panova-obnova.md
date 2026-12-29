@@ -4,6 +4,7 @@ description: V každom temnom období mal Pán ľudí, ktorí Ho milovali a pr
 category: assessing-the-present
 subcategory: "Pánova obnova"
 order: 2
+audio: "9:25"
 translationOf: the-lords-recovery
 ---
 

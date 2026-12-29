@@ -4,6 +4,7 @@ description: Prečo veriaci opúšťajú protestantské cirkvi a odchádzajú d
 category: the-phenomenon
 subcategory: Prečo protestanti prechádzajú k pravosláviu a katolicizmu
 order: 1
+audio: "5:36"
 translationOf: why-protestants-are-turning-to-orthodoxy-and-catholicism
 ---
 

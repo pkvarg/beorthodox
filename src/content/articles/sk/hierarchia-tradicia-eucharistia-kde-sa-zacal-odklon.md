@@ -4,6 +4,7 @@ description: Ako sa jednoduchá cirkev Novej zmluvy začala meniť už jednu gen
 category: the-deviation
 subcategory: "Hierarchia, tradícia, eucharistia: kde sa začal odklon"
 order: 1
+audio: "8:59"
 translationOf: hierarchy-tradition-eucharist-where-the-drift-began
 ---
 

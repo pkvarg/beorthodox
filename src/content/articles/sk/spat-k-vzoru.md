@@ -4,6 +4,7 @@ description: Posledný článok série. Nie nová denominácia, ale veriaci v m
 category: the-way-forward
 subcategory: "Späť k vzoru: jedna cirkev z domu do domu dnes"
 order: 2
+audio: "7:33"
 translationOf: back-to-the-pattern
 ---
 
