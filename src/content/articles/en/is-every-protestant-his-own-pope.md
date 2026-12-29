@@ -27,7 +27,7 @@ Many believers do live by “me and my Bible”. Many congregations are built ar
 
 But that was never the teaching that Scripture is the highest authority. It is a caricature of it. Scripture alone as the final judge is one thing. A believer alone as the final judge is another. The Reformers quoted the early teachers of the church constantly.
 
-<p class="article-body_highlight">What they rejected was not history, but the claim that any tradition cannot err.</p>
+<p class="article-body_highlight">What they rejected was not history, but the claim that an unwritten tradition cannot err.</p>
 
 ## Scripture sets its own priorities
 
@@ -53,7 +53,7 @@ Someone who leaves for Rome or Constantinople has also made a choice. He read, c
 
 Nor does it end there. The decrees of councils and popes are also texts, and they also need interpreting. And the ancient churches do not agree among themselves: not about the pope, not about the creed, not even about the calendar.
 
-<p class="article-body_highlight">The cure for every man being his own pope is not one pope for all. It is the Body under its Head.</p>
+<p class="article-body_highlight">The cure for every man being his own pope is not one pope for all. It is the Body with Christ as its Head.</p>
 
 Christ is the Head, the Scriptures are His word, and we learn to hear them together.
 

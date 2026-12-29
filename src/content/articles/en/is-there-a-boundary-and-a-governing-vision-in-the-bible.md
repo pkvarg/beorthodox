@@ -8,7 +8,7 @@ audio: "4:15"
 audioFile: is-there-a-boundary-and-a-governing-vision-in-the-Bible.mp3
 ---
 
-If there is no pope and no council to give the final word, is everyone free to make the Bible say whatever he likes?
+If there is no pope and no council to give the final word, is everyone free to interpret the Bible however he likes?
 
 <p class="article-body_highlight">No. Scripture has its own boundaries, its own centre and its own purpose.</p>
 

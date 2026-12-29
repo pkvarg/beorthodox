@@ -25,9 +25,9 @@ Mnohí veriaci naozaj žijú podľa hesla „ja a moja Biblia“. Mnohé zbory 
 
 <p class="article-body_highlight">Človek sám so svojou Bibliou, ktorý sa nikomu nezodpovedá, je naozaj sám sebe pápežom.</p>
 
-To však nikdy nebolo učenie, že Písmo je najvyššou autoritou. Je to jeho karikatúra. Písmo samo ako konečný sudca je jedna vec. Veriaci sám ako konečný sudca je niečo iné. Reformátori neustále citovali raných učiteľov cirkvi.
+Takýto postoj však nie je učenie o najvyššej autorite Písma, ale jeho skreslenie. Písmo samo ako konečný sudca je jedna vec. Veriaci sám ako konečný sudca je niečo iné. Reformátori neustále citovali raných učiteľov cirkvi.
 
-<p class="article-body_highlight">Neodmietali dejiny, ale tvrdenie, že nejaká tradícia sa nemôže mýliť.</p>
+<p class="article-body_highlight">Neodmietali dejiny, ale tvrdenie, že nejaká nepísaná tradícia sa nemôže mýliť.</p>
 
 ## Písmo samo určuje, čo je prvoradé
 
@@ -53,7 +53,7 @@ Aj ten, kto odchádza do Ríma alebo do Konštantínopolu, sa rozhodol. Čítal,
 
 Ani tým sa to nekončí. Dekréty koncilov a pápežov sú tiež texty a tiež potrebujú výklad. A starobylé cirkvi sa nezhodnú ani medzi sebou: ani o pápežovi, ani o vyznaní viery, dokonca ani o kalendári.
 
-<p class="article-body_highlight">Liekom na to, že je každý sám sebe pápežom, nie je jeden pápež pre všetkých. Je ním Telo pod svojou Hlavou.</p>
+<p class="article-body_highlight">Liekom na to, že je každý sám sebe pápežom, nie je jeden pápež pre všetkých. Je ním Telo s Kristom ako svojou Hlavou.</p>
 
 Kristus je Hlava, Písma sú Jeho slovo a učíme sa ich počúvať spolu.
 

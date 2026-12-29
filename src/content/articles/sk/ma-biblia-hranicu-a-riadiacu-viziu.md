@@ -7,7 +7,7 @@ order: 3
 translationOf: is-there-a-boundary-and-a-governing-vision-in-the-bible
 ---
 
-Ak nie je pápež ani koncil, ktorý by povedal posledné slovo, môže si každý vykladať Bibliu, ako sa mu zachce?
+Ak niet pápeža ani koncilu, ktorý by mal posledné slovo, môže potom každý vykladať Bibliu tak ako sa mu páči?
 
 <p class="article-body_highlight">Nie. Písmo má vlastné hranice, vlastný stred a vlastný cieľ.</p>
 
@@ -36,7 +36,7 @@ Mojžiš, proroci aj žalmy hovorili o Ňom (Lukáš 24,44). Boh, ktorý mnohor
 
 Biblia nám hovorí aj to, kam všetko smeruje. Boh dal poznať tajomstvo Svojej vôle: zhrnúť všetko v Kristovi ako v Hlave (Efezanom 1,9–10). A podľa Svojho večného zámeru chce skrze cirkev ukázať Svoju mnohorakú múdrosť (Efezanom 3,9–11).
 
-Pavol to stavia proti „nekonečným rodokmeňom“, ktoré vyvolávajú skôr otázky ako Božie vlastné riadenie, <span class="article-body_accent">Jeho ekonómiu</span>, ktorá je vo viere (1. Timotejovi 1,4). Slovo ekonómia, grécky oikonomia, je Pavlovo vlastné. Raní grécky hovoriaci kresťania z neho urobili bežné pomenovanie Božieho plánu v Kristovi a pravoslávna cirkev ho zachovala dodnes. V našej dobe ho Witness Lee postavil do popredia ako víziu, ktorá riadi celú Bibliu, a za to mu patrí uznanie.
+Pavol to stavia proti „nekonečným rodokmeňom“, ktoré vyvolávajú skôr otázky ako Božiu správu, <span class="article-body_accent">Jeho ekonómiu</span>, ktorá je vo viere (1. Timotejovi 1,4). Slovo ekonómia, grécky oikonomia, je Pavlovo vlastné. Raní grécky hovoriaci kresťania z neho urobili bežné pomenovanie Božieho plánu v Kristovi a pravoslávna cirkev ho zachovala dodnes. V našej dobe ho Witness Lee postavil do popredia ako víziu, ktorá riadi celú Bibliu.
 
 Celá Biblia sa nesie po tejto línii. Začína sa stromom života v záhrade (Genezis 2,9) a končí sa stromom života v meste (Zjavenie 22,2). Začína sa človekom stvoreným na Boží obraz (Genezis 1,26) a končí sa nevestou, telom a mestom naplneným Jeho slávou (Zjavenie 21).
 
