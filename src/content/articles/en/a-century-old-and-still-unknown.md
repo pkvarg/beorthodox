@@ -4,6 +4,7 @@ description: The local churches have met for a hundred years, yet many Christian
 category: assessing-the-present
 subcategory: "The Lord’s Recovery"
 order: 4
+audio: "8:12"
 ---
 
 The first believers in China began to meet as the church in their city in the early 1920s. The local churches under the ministry of Watchman Nee and Witness Lee have therefore existed for about a hundred years. They are found today in many countries on every continent.

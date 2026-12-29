@@ -4,6 +4,7 @@ description: The marks of new life, why so many believers never grow up, what ha
 category: the-way-forward
 subcategory: "Growing up in Christ: marks, discipleship, backsliding and assurance"
 order: 1
+audio: "13:40"
 ---
 
 In [What is a Christian according to the Bible?](/library/the-biblical-foundation/what-is-a-christian-according-to-the-bible) we said that a Christian is someone born of God, and that the marks of a Christian are the fruit of salvation, not its price. We promised to come back to it. This is that article.

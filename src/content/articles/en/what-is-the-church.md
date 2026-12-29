@@ -3,6 +3,7 @@ title: What is the church?
 description: Not the oldest institution, but living people joined to Christ, in the universal church and in the church of their city.
 category: who-are-we
 order: 1
+audio: "2:25"
 ---
 
 Many people today are searching for the Church. But which one are they looking for: the oldest institution, or the original pattern given in Scripture?

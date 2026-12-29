@@ -4,6 +4,7 @@ description: The last article in the series. Not a new denomination, but believe
 category: the-way-forward
 subcategory: "Back to the pattern: one Church from house to house today"
 order: 2
+audio: "6:37"
 ---
 
 This series began with a question. Many people today are hungry for the church. Is the answer to that hunger the oldest institution, or the original pattern given in Scripture?

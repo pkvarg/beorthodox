@@ -4,6 +4,7 @@ description: What the ministry of Watchman Nee and Witness Lee brings to the chu
 category: assessing-the-present
 subcategory: "The Lord’s Recovery"
 order: 3
+audio: "4:01"
 ---
 
 Let us look more closely at what the ministry of Watchman Nee and Witness Lee brings us. First, though, a practical question that every member of these churches meets sooner or later: what do you call them?

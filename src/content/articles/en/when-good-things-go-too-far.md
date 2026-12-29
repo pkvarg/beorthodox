@@ -4,6 +4,7 @@ description: Not an attack, but an honest word. Some claims heard in the local c
 category: assessing-the-present
 subcategory: "The Lord’s Recovery"
 order: 5
+audio: "5:37"
 ---
 
 This article is not an attack. We have said what we value in the ministry of Watchman Nee and Witness Lee, and we mean it. But a series that has measured Rome, Constantinople and the Protestant churches by the New Testament cannot stop measuring when it comes to people it loves.
