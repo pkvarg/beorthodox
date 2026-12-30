@@ -4,7 +4,7 @@ export interface SeoProps {
   title?: string;
   /** Page and social description. Defaults to the site description in the page's language. */
   description?: string;
-  /** Social image. Defaults to `/og-image.jpg`. */
+  /** Social image. Defaults to `/og-image.jpg`, or `/og-image-sk.jpg` on Slovak pages. */
   image?: string;
   /** Open Graph type. */
   type?: "website" | "article";
